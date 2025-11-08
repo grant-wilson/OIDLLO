@@ -41,6 +41,3 @@ uv.lock
 .DS_Store
 Thumbs.db
 
-# Generated docs
-docs/*.md
-docs/**/*.md

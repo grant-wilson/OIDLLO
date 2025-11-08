@@ -1,0 +1,39 @@
+SNA perform an OK
+
+Platform:
+Parameters:
+Syntax:
+
+All
+
+Reversible:
+
+NO
+
+Flag affected:
+
+NO
+
+None
+
+SNA perform an OK
+
+This command terminates enter data mode by performing an OK.
+
+If you execute this command, then issue a Close top window command, the window control procedure
+detects the #OK event.
+
+In the following example, the window control procedure detects the user tabbing out of field 8 and performs
+an OK.
+If #AFTER & #EF=8
+
+Yes/No message {Save now?}
+If flag true
+
+SNA perform an OK
+Quit to enter data
+
+End If
+
+End If
+
