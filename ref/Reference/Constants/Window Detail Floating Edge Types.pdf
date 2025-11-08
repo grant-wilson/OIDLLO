@@ -1,0 +1,453 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
+>>
+endobj
+2 0 obj
+<<
+/Producer (PyPDF2)
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F4 5 0 R
+/F6 7 0 R
+>>
+/ProcSet 8 0 R
+>>
+/Annots 9 0 R
+/Contents 16 0 R
+/Rotate 90
+/Thumb 17 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F4
+/BaseFont /Helvetica-Bold
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Type /Encoding
+/Differences [ 0 /grave /acute /circumflex /tilde /macron /breve /dotaccent /dieresis /ring /cedilla /hungarumlaut /ogonek /caron /dotlessi 39 /quotesingle 96 /grave 127 /bullet /bullet /bullet /quotesinglbase /florin /quotedblbase /ellipsis /dagger /daggerdbl /circumflex /perthousand /Scaron /guilsinglleft /OE /bullet /bullet /bullet /bullet /quoteleft /quoteright /quotedblleft /quotedblright /bullet /endash /emdash /tilde /trademark /scaron /guilsinglright /oe /bullet /bullet /Ydieresis /space 164 /currency 166 /brokenbar 168 /dieresis /copyright /ordfeminine 172 /logicalnot /hyphen /registered /macron /degree /plusminus /twosuperior /threesuperior /acute /mu 183 /periodcentered /cedilla /onesuperior /ordmasculine 188 /onequarter /onehalf /threequarters 192 /Agrave /Aacute /Acircumflex /Atilde /Adieresis /Aring /AE /Ccedilla /Egrave /Eacute /Ecircumflex /Edieresis /Igrave /Iacute /Icircumflex /Idieresis /Eth /Ntilde /Ograve /Oacute /Ocircumflex /Otilde /Odieresis /multiply /Oslash /Ugrave /Uacute /Ucircumflex /Udieresis /Yacute /Thorn /germandbls /agrave /aacute /acircumflex /atilde /adieresis /aring /ae /ccedilla /egrave /eacute /ecircumflex /edieresis /igrave /iacute /icircumflex /idieresis /eth /ntilde /ograve /oacute /ocircumflex /otilde /odieresis /divide /oslash /ugrave /uacute /ucircumflex /udieresis /yacute /thorn /ydieresis ]
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F6
+/BaseFont /Times-Roman
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+8 0 obj
+[ /PDF /Text /ImageB /ImageC ]
+endobj
+9 0 obj
+[ 10 0 R ]
+endobj
+10 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 117 187 107 229 ]
+/Border [ 0 0 0 ]
+/Dest [ 11 0 R /Fit ]
+>>
+endobj
+11 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F6 7 0 R
+>>
+/ProcSet 8 0 R
+>>
+/Contents 12 0 R
+/Rotate 90
+/Thumb 13 0 R
+/MediaBox [ 0 0 421 595 ]
+>>
+endobj
+12 0 obj
+<<
+/Length 3024
+>>
+stream
+0 G
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F6 1 Tf
+0 10.08 -10.08 0 66.115 99.485 Tm
+-0.0078 Tc
+0 Tw
+($forecolor)Tj
+8.6667 0 Td
+0 Tc
+(YES)Tj
+4 0 Td
+(foreground color of the object: number between 1 and 16 corresponding to)Tj
+0 -1.1905 Td
+(the color table entry or one of the color constants)Tj
+-12.6667 -1.1905 Td
+-0.0069 Tc
+($backcolor)Tj
+8.6667 0 Td
+0 Tc
+(YES)Tj
+4 0 Td
+-0.0015 Tc
+(background color of the object or window: number between 1 and 16)Tj
+0 -1.1905 Td
+0 Tc
+(corresponding to the color table entry or one of the color constants)Tj
+-12.6667 -1.1905 Td
+($font)Tj
+8.6667 0 Td
+(YES)Tj
+4 0 Td
+(font for the text)Tj
+-12.6667 -1.1905 Td
+($fontsize)Tj
+8.6667 0 Td
+(YES)Tj
+4 0 Td
+(font size for the text)Tj
+-12.6667 -1.1905 Td
+-0.0079 Tc
+($fontstyle)Tj
+8.6667 0 Td
+0 Tc
+(YES)Tj
+4 0 Td
+0.0022 Tc
+(font style for the text; this is a constant or the sum of constants: kPla)Tj
+27.5476 0 Td
+0.0217 Tc
+(in,)Tj
+-27.5476 -1.1905 Td
+0.002 Tc
+(kBold, kItalic, kUnderline, kOutline, kShadow)Tj
+-12.6667 -1.1905 Td
+0.0095 Tc
+($align)Tj
+8.6667 0 Td
+0 Tc
+(YES)Tj
+4 0 Td
+0.001 Tc
+(alignment or justification of the object: kLeft, kRight, or kCenter)Tj
+-12.6667 -1.1905 Td
+0 Tc
+($backpattern)Tj
+8.6667 0 Td
+(YES)Tj
+4 0 Td
+-0.0013 Tc
+(background pattern of the object or window)Tj
+-12.6667 -1.1905 Td
+0 Tc
+($linestyle)Tj
+8.6667 0 Td
+(YES)Tj
+4 0 Td
+(line style for drawing the object border)Tj
+-12.6667 -1.1905 Td
+-0.006 Tc
+($edgefloat)Tj
+8.6667 0 Td
+0 Tc
+(YES)Tj
+4 0 Td
+0.0024 Tc
+(floating edge attribute for the object; this is a constant: kEFnone, kEFr,)Tj
+0 -1.1905 Td
+0.0036 Tc
+(kEFlr, kEFb, kEFtb, kEFrb, kEFrtb, kEFlrb, or kEFall)Tj
+-12.6667 -1.1905 Td
+-0.0042 Tc
+($bordercolor)Tj
+9.119 0 Td
+0 Tc
+(NO)Tj
+3.5476 0 Td
+(foreground co)Tj
+5.5952 0 Td
+(lor of the object: number between 1 and 16 corresponding to)Tj
+-5.5952 -1.1905 Td
+(the color table entry or one of the color constants)Tj
+-12.6667 -1.1905 Td
+($textcolor)Tj
+9.119 0 Td
+(NO)Tj
+3.5476 0 Td
+(text color of the object: number between 1 and 16 corresponding to the color)Tj
+0 -1.1905 Td
+(table entry or one of the color constants)Tj
+-12.6667 -1.1905 Td
+($desgroup)Tj
+8.6667 0 Td
+(YES)Tj
+4 0 Td
+(identifier of the head object of this group)Tj
+-12.6667 -1.1905 Td
+-0.0079 Tc
+($deslock)Tj
+8.6667 0 Td
+0 Tc
+(YES)Tj
+4 0 Td
+(true if this object is locked in design mode)Tj
+-12.6667 -1.1905 Td
+($drag)Tj
+8.6667 0 Td
+(YES)Tj
+4 0 Td
+(drag mode of the object, one of the following constants: kNoDragging,)Tj
+0 -1.1905 Td
+0.0018 Tc
+(kDragData, kDragObject, or kDragDuplicate)Tj
+-12.6667 -1.1905 Td
+0 Tc
+($drop)Tj
+8.6667 0 Td
+(YES)Tj
+4 0 Td
+-0.0019 Tc
+(drop mode of the object, one of the following constants: kNoDrop,)Tj
+0 -1.1905 Td
+0.0012 Tc
+(kDropEdit, kDropButton, kDropStdList, kDropPicture, kDropDroplists,)Tj
+0 -1.1905 Td
+-0.0023 Tc
+(kDropPopMenu, kDropComboBox, kDropTable, kDropAll)Tj
+ET
+
+endstream
+endobj
+13 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 14 0 R
+/BitsPerComponent 8
+/Length 414
+>>
+stream
+J,g]g3$]7K#D>EP:q/Ub!<7jC@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?:?iVtfn:*MK.jPG;JTMOcN):YrupnUf%<4ZWf<A^+C@l4O_/os(Nen\9q
+eP]=6U"F/pf^4!]B8Kcc'SsH.f0$NG,*o4A3j1WI>bX/MeB7#VWn&\F4=(c&0"+]`
+=I`tA974Isn!N@q<lLE1d&aL@Ad7dZcHC5G*>Xh`PFkTjfpu_a];E=+p(KRN!qDo0
+DKaVpS]bTXPO37sH[XK(a5_2[I#GH)JPtCsj4F-/'90TGA,91HO)Cj6m-8W&h^+&m
+hT:(,0og-thq6:frE<QuYIeZ6@sMF^O&,'<5O*UtPeQW*@07d:/-c>D0Ot+f5,`!<
+$,Ve(#(N9g~>
+endstream
+endobj
+14 0 obj
+[ /Indexed /DeviceRGB 255 15 0 R ]
+endobj
+15 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 548
+>>
+stream
+J,g]_#S7%CJ:^&En7Y35JD=N]R83t0<W<5\^Z+`2ciQ!AO:'o7:]XTfJ<DCXNEIM*
+86(6kTT*%urXu5oc4CYC<8jl;J'J$'=Y13d6rd)&Zq('+Wu"#iePULkDG)X7'k[\R
+FC%KgP?8A3"]^,S@"6fYnnEcG<Et_\V"/4f,./hf;rmueI&_BoPu$Z8WZ7I18$,E5
+FSTHnj"Qg!l]UJ]RLM<Q;ud!17WQO2c<9EmaXj/pFh_AHf3-lQBi0Oj,nhkHp5^u%
+bjQJ7gsVNdRRa1fD1t`G2N:Gm1E#9uV43_Wk$9Jh-`(OZhfa%?9ktu?Qu+b2RG?MA
+gmLrd;u3$XLOkk?-hP!?r]Madd!`<*SH]5:\1b.RTrO(*=;@]p6HZ.@$VHqT.uV:H
+`?iY_%bIWD4+*MH$"M&PVluljV(k^9k,#%lC7(;9XomshWiBf;R]$R'2O=S]ZuWIO
+Z-(Lu/kNAR`[U8K%+VkKb%Tk99T.-n.Bi$7!]"XSP8,<7XGWsT.09-e'EnM.L8r>k
+0T;dK!WIV"~>
+endstream
+endobj
+16 0 obj
+<<
+/Length 1358
+>>
+stream
+0 G
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F4 1 Tf
+0 18 -18 0 81.715 57.005 Tm
+0.0013 Tc
+0 Tw
+(Window Detail Floating Edge Types)Tj
+/F6 1 Tf
+0 10.08 -10.08 0 101.875 99.485 Tm
+0.0014 Tc
+(A window detail can have a number of floating edge attributes that affect the field's position and size when)Tj
+0 -1.1905 Td
+-0.0035 Tc
+(you size the window \()Tj
+1 0 0 rg
+8.7619 0 Td
+-0.006 Tc
+($edgefloat)Tj
+0 g
+4.1667 0 Td
+0 Tc
+(\):)Tj
+ET
+1 0 0 rg
+115.075 187.805 0.24 41.76 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 128.995 99.485 Tm
+(kEFnone)Tj
+9.1429 0 Td
+(no floating edges)Tj
+-9.1429 -1.1905 Td
+(kEFr)Tj
+9.1429 0 Td
+0.0036 Tc
+(right edge floating)Tj
+-9.1429 -1.1905 Td
+0 Tc
+(kEFlr)Tj
+9.1429 0 Td
+0.0032 Tc
+(left and right edges floating)Tj
+-9.1429 -1.1905 Td
+0 Tc
+(kEFb)Tj
+9.1429 0 Td
+-0.0025 Tc
+(bottom edge floating)Tj
+-9.1429 -1.1905 Td
+0 Tc
+(kEFtb)Tj
+9.1429 0 Td
+(top and bottom edges floating)Tj
+-9.1429 -1.1905 Td
+(kEFrb)Tj
+9.1429 0 Td
+0.0021 Tc
+(right and bottom edges floating)Tj
+-9.1429 -1.1905 Td
+0 Tc
+(kEFrtb)Tj
+9.1429 0 Td
+0.0021 Tc
+(right, top and bottom edges floating)Tj
+-9.1429 -1.1905 Td
+0 Tc
+(kEFlrb)Tj
+9.1429 0 Td
+0.0018 Tc
+(left, right and bottom edges floating)Tj
+-9.1429 -1.1905 Td
+0 Tc
+(kEFall)Tj
+9.1429 0 Td
+(all edges floating)Tj
+ET
+
+endstream
+endobj
+17 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 18 0 R
+/BitsPerComponent 8
+/Length 329
+>>
+stream
+J,g]g3$]7K#D>EP:q/Ub!<7jC@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?=!eho:6^*cjijS"!dTKX^OM;7697\N[n<-hgsR7!HCB(;lpk,hXb<U3YR
+j_haJS5cRf.*XNl6@@L(1b0PT_]Q9iXg[Pdf&%(7`Mb^tS_j/q^L-*4)R\kDCr'O6
+;Ogc?97`hVBJ]O'2]X9he0>d"Q(F,1c=XC=*4CkhV:.nV)Ogr:?)uRG2B*L!cY6qE
+bkF3$gllTahsEBb*ZhqOXQ/Sk3c88bS!iI$qDdo70<9rdn"H;dkBFT@J&";~>
+endstream
+endobj
+18 0 obj
+[ /Indexed /DeviceRGB 255 19 0 R ]
+endobj
+19 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 548
+>>
+stream
+J,g]_#S7%CJ:^&En7Y35JD=N]R83t0<W<5\^Z+`2ciQ!AO:'o7:]XTfJ<DCXNEIM*
+86(6kTT*%urXu5oc4CYC<8jl;J'J$'=Y13d6rd)&Zq('+Wu"#iePULkDG)X7'k[\R
+FC%KgP?8A3"]^,S@"6fYnnEcG<Et_\V"/4f,./hf;rmueI&_BoPu$Z8WZ7I18$,E5
+FSTHnj"Qg!l]UJ]RLM<Q;ud!17WQO2c<9EmaXj/pFh_AHf3-lQBi0Oj,nhkHp5^u%
+bjQJ7gsVNdRRa1fD1t`G2N:Gm1E#9uV43_Wk$9Jh-`(OZhfa%?9ktu?Qu+b2RG?MA
+gmLrd;u3$XLOkk?-hP!?r]Madd!`<*SH]5:\1b.RTrO(*=;@]p6HZ.@$VHqT.uV:H
+`?iY_%bIWD4+*MH$"M&PVluljV(k^9k,#%lC7(;9XomshWiBf;R]$R'2O=S]ZuWIO
+Z-(Lu/kNAR`[U8K%+VkKb%Tk99T.-n.Bi$7!]"XSP8,<7XGWsT.09-e'EnM.L8r>k
+0T;dK!WIV"~>
+endstream
+endobj
+xref
+0 20
+0000000000 65535 f 
+0000000015 00000 n 
+0000000074 00000 n 
+0000000114 00000 n 
+0000000163 00000 n 
+0000000356 00000 n 
+0000000484 00000 n 
+0000001880 00000 n 
+0000002005 00000 n 
+0000002051 00000 n 
+0000002077 00000 n 
+0000002193 00000 n 
+0000002349 00000 n 
+0000005426 00000 n 
+0000005990 00000 n 
+0000006041 00000 n 
+0000006679 00000 n 
+0000008090 00000 n 
+0000008569 00000 n 
+0000008620 00000 n 
+trailer
+<<
+/Size 20
+/Root 3 0 R
+/Info 2 0 R
+>>
+startxref
+9258
+%%EOF

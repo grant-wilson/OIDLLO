@@ -1,0 +1,452 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Type /Pages
+/Count 2
+/Kids [ 4 0 R 14 0 R ]
+>>
+endobj
+2 0 obj
+<<
+/Producer (PyPDF2)
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F4 5 0 R
+/F6 7 0 R
+/F10 8 0 R
+>>
+/ProcSet 9 0 R
+>>
+/Contents 10 0 R
+/Rotate 90
+/Thumb 11 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F4
+/BaseFont /Helvetica-Bold
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Type /Encoding
+/Differences [ 0 /grave /acute /circumflex /tilde /macron /breve /dotaccent /dieresis /ring /cedilla /hungarumlaut /ogonek /caron /dotlessi 39 /quotesingle 96 /grave 127 /bullet /bullet /bullet /quotesinglbase /florin /quotedblbase /ellipsis /dagger /daggerdbl /circumflex /perthousand /Scaron /guilsinglleft /OE /bullet /bullet /bullet /bullet /quoteleft /quoteright /quotedblleft /quotedblright /bullet /endash /emdash /tilde /trademark /scaron /guilsinglright /oe /bullet /bullet /Ydieresis /space 164 /currency 166 /brokenbar 168 /dieresis /copyright /ordfeminine 172 /logicalnot /hyphen /registered /macron /degree /plusminus /twosuperior /threesuperior /acute /mu 183 /periodcentered /cedilla /onesuperior /ordmasculine 188 /onequarter /onehalf /threequarters 192 /Agrave /Aacute /Acircumflex /Atilde /Adieresis /Aring /AE /Ccedilla /Egrave /Eacute /Ecircumflex /Edieresis /Igrave /Iacute /Icircumflex /Idieresis /Eth /Ntilde /Ograve /Oacute /Ocircumflex /Otilde /Odieresis /multiply /Oslash /Ugrave /Uacute /Ucircumflex /Udieresis /Yacute /Thorn /germandbls /agrave /aacute /acircumflex /atilde /adieresis /aring /ae /ccedilla /egrave /eacute /ecircumflex /edieresis /igrave /iacute /icircumflex /idieresis /eth /ntilde /ograve /oacute /ocircumflex /otilde /odieresis /divide /oslash /ugrave /uacute /ucircumflex /udieresis /yacute /thorn /ydieresis ]
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F6
+/BaseFont /Times-Roman
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+8 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F10
+/BaseFont /Times-Bold
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+9 0 obj
+[ /PDF /Text /ImageB /ImageC ]
+endobj
+10 0 obj
+<<
+/Length 2531
+>>
+stream
+0 G
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F4 1 Tf
+0 18 -18 0 81.715 57.005 Tm
+0 Tc
+0 Tw
+(Report Header)Tj
+/F6 1 Tf
+0 10.08 -10.08 0 101.875 99.485 Tm
+(Notation)Tj
+5.619 0 Td
+-0.0046 Tc
+([$root.$libs.LIBRARYNAME.])Tj
+0 -1.2143 Td
+0 Tc
+($reports.REPORTNAME.$head.)Tj
+/F10 1 Tf
+13.1905 0 Td
+(Attribute)Tj
+/F6 1 Tf
+-18.8095 -1.8095 Td
+(Attribute)Tj
+5.619 0 Td
+(a )Tj
+0.7143 0 Td
+0.0035 Tc
+(report format header attribute)Tj
+-6.3333 -1.8095 Td
+0.0032 Tc
+(A report header stores the complete definition of a report: the margin settings, the label parameters \(if the)Tj
+0 -1.1905 Td
+0.0023 Tc
+(report is a label report\), a list of sort fields, and so on. Attributes)Tj
+25.881 0 Td
+0.0073 Tc
+( that return a measurement are in inches or)Tj
+-25.881 -1.1905 Td
+0 Tc
+(centimeters depending on $root.$prefs.$usecms.)Tj
+/F10 1 Tf
+0 -1.5238 Td
+(Attribute)Tj
+9.4524 0 Td
+(Can assign)Tj
+6.0238 0 Td
+(Description)Tj
+/F6 1 Tf
+-15.4762 -1.1667 Td
+0.0062 Tc
+($topmargin)Tj
+10.7857 0 Td
+0 Tc
+(YES)Tj
+4.6905 0 Td
+0.006 Tc
+(report top margin)Tj
+-15.4762 -1.1905 Td
+0.0048 Tc
+($leftmargin)Tj
+10.7857 0 Td
+0 Tc
+(YES)Tj
+4.6905 0 Td
+0.0052 Tc
+(report left margin)Tj
+-15.4762 -1.1905 Td
+0 Tc
+($bottommargin)Tj
+10.7857 0 Td
+(YES)Tj
+4.6905 0 Td
+0.0034 Tc
+(report bottom margin)Tj
+-15.4762 -1.1905 Td
+0 Tc
+($recordspacing)Tj
+10.7857 0 Td
+(YES)Tj
+4.6905 0 Td
+0.0025 Tc
+(report record spacing)Tj
+-15.4762 -1.1905 Td
+0 Tc
+($repeatfactor)Tj
+10.7857 0 Td
+(YES)Tj
+4.6905 0 Td
+(report repeat factor)Tj
+-15.4762 -1.1905 Td
+($islabel)Tj
+10.7857 0 Td
+(YES)Tj
+4.6905 0 Td
+0.0023 Tc
+(true for a label report)Tj
+-15.4762 -1.1905 Td
+0 Tc
+($labelcount)Tj
+10.7857 0 Td
+(YES)Tj
+4.6905 0 Td
+(number of labels across the page)Tj
+-15.4762 -1.1905 Td
+($labelwidth)Tj
+10.7857 0 Td
+(YES)Tj
+4.6905 0 Td
+(width of each label)Tj
+-15.4762 -1.1905 Td
+($isexport)Tj
+10.7857 0 Td
+(YES)Tj
+4.6905 0 Td
+0.0036 Tc
+(true if you print the report using an export format)Tj
+-15.4762 -1.1905 Td
+0 Tc
+($exportformat)Tj
+10.7857 0 Td
+(YES)Tj
+4.6905 0 Td
+(export format used by the report: kEXdif, kEXsylk, kEXdBase,)Tj
+0 -1.1905 Td
+(kEXlotus, kEXcommas \(comma-delimited\), kEXtabs \(tab-delimited\),)Tj
+0 -1.1905 Td
+0.0029 Tc
+(kEXopl \(one field per line\), or kEXodt \(Omnis data transfer\))Tj
+-15.4762 -1.1905 Td
+0 Tc
+($islist)Tj
+10.7857 0 Td
+(YES)Tj
+4.6905 0 Td
+0.0033 Tc
+(true if the report uses data from a list)Tj
+ET
+
+endstream
+endobj
+11 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 12 0 R
+/BitsPerComponent 8
+/Length 371
+>>
+stream
+J,g]g3$]7K#D>EP:q/Ub!<7jC@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?=!eho:6^*cjijS!F?S5/6'WZ0rU5EsGB'Y+omNCJ_&k;>;c8sp?h<Tj%B
+`<s:HYLTTeb1+SU;5r8![7b(sRr5*+lk_^2dZ7hKh6.M`[@Z>-^KU,-bT7Q,LUG;U
+ZeT.NI:^0#kqS]U:EPP:A?:'VhGWZ9b?AgB/FIOoOjciR=cBcZMiQ'IAibp9G6=Rs
+=KpKg51X)JhaTJEaK5fENo"]!3"B:O(J!9EYBR.HIW*K(Fu",F7sDYg`HJ&I%hqOU
+jd:?O?E[_A4m2D64C9_me$0>ZIXb_7)u]m~>
+endstream
+endobj
+12 0 obj
+[ /Indexed /DeviceRGB 255 13 0 R ]
+endobj
+13 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 548
+>>
+stream
+J,g]_#S7%CJ:^&En7Y35JD=N]R83t0<W<5\^Z+`2ciQ!AO:'o7:]XTfJ<DCXNEIM*
+86(6kTT*%urXu5oc4CYC<8jl;J'J$'=Y13d6rd)&Zq('+Wu"#iePULkDG)X7'k[\R
+FC%KgP?8A3"]^,S@"6fYnnEcG<Et_\V"/4f,./hf;rmueI&_BoPu$Z8WZ7I18$,E5
+FSTHnj"Qg!l]UJ]RLM<Q;ud!17WQO2c<9EmaXj/pFh_AHf3-lQBi0Oj,nhkHp5^u%
+bjQJ7gsVNdRRa1fD1t`G2N:Gm1E#9uV43_Wk$9Jh-`(OZhfa%?9ktu?Qu+b2RG?MA
+gmLrd;u3$XLOkk?-hP!?r]Madd!`<*SH]5:\1b.RTrO(*=;@]p6HZ.@$VHqT.uV:H
+`?iY_%bIWD4+*MH$"M&PVluljV(k^9k,#%lC7(;9XomshWiBf;R]$R'2O=S]ZuWIO
+Z-(Lu/kNAR`[U8K%+VkKb%Tk99T.-n.Bi$7!]"XSP8,<7XGWsT.09-e'EnM.L8r>k
+0T;dK!WIV"~>
+endstream
+endobj
+14 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F6 7 0 R
+>>
+/ProcSet 9 0 R
+>>
+/Contents 15 0 R
+/Rotate 90
+/Thumb 16 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+15 0 obj
+<<
+/Length 1446
+>>
+stream
+0 G
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F6 1 Tf
+0 10.08 -10.08 0 66.115 99.485 Tm
+0 Tc
+0 Tw
+($mainfile)Tj
+10.7857 0 Td
+(YES)Tj
+4.6905 0 Td
+0.0033 Tc
+(name of the main file)Tj
+-15.4762 -1.1905 Td
+0.0078 Tc
+($mainlist)Tj
+10.7857 0 Td
+0 Tc
+(YES)Tj
+4.6905 0 Td
+0.0069 Tc
+(report main list)Tj
+-15.4762 -1.1905 Td
+0 Tc
+($sorts)Tj
+11.2381 0 Td
+(NO)Tj
+4.2381 0 Td
+(group of report sort fields)Tj
+-15.4762 -1.1905 Td
+($showgrid)Tj
+10.7857 0 Td
+(YES)Tj
+4.6905 0 Td
+(true if show grid is enabled)Tj
+-15.4762 -1.1905 Td
+0.0058 Tc
+($aligntogrid)Tj
+10.7857 0 Td
+0 Tc
+(YES)Tj
+4.6905 0 Td
+0.0039 Tc
+(true if align to grid is enabled)Tj
+-15.4762 -1.1905 Td
+0 Tc
+($sizetogrid)Tj
+10.7857 0 Td
+(YES)Tj
+4.6905 0 Td
+0.0022 Tc
+(true if size to grid is enabled)Tj
+-15.4762 -1.1905 Td
+0.008 Tc
+($horzgrid)Tj
+10.7857 0 Td
+0 Tc
+(YES)Tj
+4.6905 0 Td
+0.0059 Tc
+(horizontal grid size)Tj
+-15.4762 -1.1905 Td
+0 Tc
+($vertgrid)Tj
+10.7857 0 Td
+(YES)Tj
+4.6905 0 Td
+0.0029 Tc
+(vertical grid size)Tj
+-15.4762 -1.1905 Td
+0 Tc
+($showprinterpagesize)Tj
+10.7857 0 Td
+(YES)Tj
+4.6905 0 Td
+0.0028 Tc
+(true if design mode shows the width of the printer page, after taking)Tj
+0 -1.1905 Td
+0.0046 Tc
+(margins into account)Tj
+-15.4762 -1.1905 Td
+0 Tc
+($horzpages)Tj
+10.7857 0 Td
+(YES)Tj
+4.6905 0 Td
+0.0049 Tc
+(true if the report is to print horizontal pages)Tj
+ET
+
+endstream
+endobj
+16 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 17 0 R
+/BitsPerComponent 8
+/Length 342
+>>
+stream
+J,g]g3$]7K#D>EP:q/Ub!<7jC@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?:?iVtg)c/LNnjQ_(ILs7-)MBrmN7YjoU;i1]MKh\L7.Iel=As#$KenL<d
+SPjSjVGD#,l>:^>;6s:R'tN.Lf5I\>CR&X7*lD0_cn./&e^EPHX55?">G\odDReWl
+(X-GO2.N93.5jkS;_=8mhW1%T<R2VDc"H-a*>GDCV3:*9&q+(>>D1VcFu(^Nc82l_
+Ap6$/`pT\;QLB&4*ZV57`T-I`4:Y]pS%IkOH96#9c`=>:lh`a"hQOPin*+8P5:;fB
+"+S*O~>
+endstream
+endobj
+17 0 obj
+[ /Indexed /DeviceRGB 255 18 0 R ]
+endobj
+18 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 548
+>>
+stream
+J,g]_#S7%CJ:^&En7Y35JD=N]R83t0<W<5\^Z+`2ciQ!AO:'o7:]XTfJ<DCXNEIM*
+86(6kTT*%urXu5oc4CYC<8jl;J'J$'=Y13d6rd)&Zq('+Wu"#iePULkDG)X7'k[\R
+FC%KgP?8A3"]^,S@"6fYnnEcG<Et_\V"/4f,./hf;rmueI&_BoPu$Z8WZ7I18$,E5
+FSTHnj"Qg!l]UJ]RLM<Q;ud!17WQO2c<9EmaXj/pFh_AHf3-lQBi0Oj,nhkHp5^u%
+bjQJ7gsVNdRRa1fD1t`G2N:Gm1E#9uV43_Wk$9Jh-`(OZhfa%?9ktu?Qu+b2RG?MA
+gmLrd;u3$XLOkk?-hP!?r]Madd!`<*SH]5:\1b.RTrO(*=;@]p6HZ.@$VHqT.uV:H
+`?iY_%bIWD4+*MH$"M&PVluljV(k^9k,#%lC7(;9XomshWiBf;R]$R'2O=S]ZuWIO
+Z-(Lu/kNAR`[U8K%+VkKb%Tk99T.-n.Bi$7!]"XSP8,<7XGWsT.09-e'EnM.L8r>k
+0T;dK!WIV"~>
+endstream
+endobj
+xref
+0 19
+0000000000 65535 f 
+0000000015 00000 n 
+0000000081 00000 n 
+0000000121 00000 n 
+0000000170 00000 n 
+0000000360 00000 n 
+0000000488 00000 n 
+0000001884 00000 n 
+0000002009 00000 n 
+0000002134 00000 n 
+0000002180 00000 n 
+0000004764 00000 n 
+0000005285 00000 n 
+0000005336 00000 n 
+0000005974 00000 n 
+0000006144 00000 n 
+0000007643 00000 n 
+0000008135 00000 n 
+0000008186 00000 n 
+trailer
+<<
+/Size 19
+/Root 3 0 R
+/Info 2 0 R
+>>
+startxref
+8824
+%%EOF

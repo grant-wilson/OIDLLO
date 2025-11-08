@@ -1,0 +1,36 @@
+; Export_WindowProcedures(refnum, winRef)
+Parameter refnum (Long integer)
+Parameter winRef (Item reference)
+
+Local variable PList (List)
+Local variable PName (Character 255)
+Local variable firstProc (Long integer)
+
+Begin reversible block
+  Set current list PList
+End reversible block
+Define list {PName}
+Call method winRef.$procs.$makelist ($ref.$name)
+
+Call procedure JSON/2 (refnum,',"procedures":[')
+Calculate firstProc as 1
+
+For #1 from 1 to #LM step 1
+  Calculate PName as lst(PList,#1,PName)
+  If firstProc=0
+    Call procedure JSON/2 (refnum,',')
+  Else
+    Calculate firstProc as 0
+  End If
+
+  Local Variable PREF (Item reference)
+  Set reference PREF to winRef.$procs.[PName]
+  Call procedure JSON/2 (refnum,'{')
+  Call procedure JSON/4 (refnum,'name',PREF.$name)
+  Call procedure JSON/2 (refnum,',')
+  Call procedure JSON/4 (refnum,'text',PREF.$proctext)
+  Call procedure JSON/2 (refnum,'}')
+End For
+
+Call procedure JSON/2 (refnum,']')
+Quit procedure

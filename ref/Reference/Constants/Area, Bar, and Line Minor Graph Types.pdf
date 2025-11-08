@@ -1,0 +1,251 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
+>>
+endobj
+2 0 obj
+<<
+/Producer (PyPDF2)
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F2 5 0 R
+/F4 7 0 R
+>>
+/ProcSet 8 0 R
+>>
+/Contents 9 0 R
+/Rotate 90
+/Thumb 10 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F2
+/BaseFont /Helvetica-Bold
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Type /Encoding
+/Differences [ 0 /grave /acute /circumflex /tilde /macron /breve /dotaccent /dieresis /ring /cedilla /hungarumlaut /ogonek /caron /dotlessi 39 /quotesingle 96 /grave 127 /bullet /bullet /bullet /quotesinglbase /florin /quotedblbase /ellipsis /dagger /daggerdbl /circumflex /perthousand /Scaron /guilsinglleft /OE /bullet /bullet /bullet /bullet /quoteleft /quoteright /quotedblleft /quotedblright /bullet /endash /emdash /tilde /trademark /scaron /guilsinglright /oe /bullet /bullet /Ydieresis /space 164 /currency 166 /brokenbar 168 /dieresis /copyright /ordfeminine 172 /logicalnot /hyphen /registered /macron /degree /plusminus /twosuperior /threesuperior /acute /mu 183 /periodcentered /cedilla /onesuperior /ordmasculine 188 /onequarter /onehalf /threequarters 192 /Agrave /Aacute /Acircumflex /Atilde /Adieresis /Aring /AE /Ccedilla /Egrave /Eacute /Ecircumflex /Edieresis /Igrave /Iacute /Icircumflex /Idieresis /Eth /Ntilde /Ograve /Oacute /Ocircumflex /Otilde /Odieresis /multiply /Oslash /Ugrave /Uacute /Ucircumflex /Udieresis /Yacute /Thorn /germandbls /agrave /aacute /acircumflex /atilde /adieresis /aring /ae /ccedilla /egrave /eacute /ecircumflex /edieresis /igrave /iacute /icircumflex /idieresis /eth /ntilde /ograve /oacute /ocircumflex /otilde /odieresis /divide /oslash /ugrave /uacute /ucircumflex /udieresis /yacute /thorn /ydieresis ]
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F4
+/BaseFont /Times-Roman
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+8 0 obj
+[ /PDF /Text ]
+endobj
+9 0 obj
+<<
+/Length 1798
+>>
+stream
+0 G
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F2 1 Tf
+0 18 -18 0 81.715 57.005 Tm
+0 Tc
+0 Tw
+(Area)Tj
+2.2133 0 Td
+(, Bar)Tj
+2.2267 0 Td
+0.0028 Tc
+(, and Line)Tj
+4.6933 0 Td
+0 Tc
+( Minor Graph Types)Tj
+/F4 1 Tf
+0 10.08 -10.08 0 101.875 99.485 Tm
+0.0021 Tc
+(The following minor graph types are available for kGraphArea)Tj
+25.2857 0 Td
+0.0066 Tc
+(, kGraphBars)Tj
+5.4048 0 Td
+0.0068 Tc
+(, and kGraphLines)Tj
+7.5238 0 Td
+0.0073 Tc
+( major graph)Tj
+-38.2143 -1.1905 Td
+0 Tc
+(types only. Each type applies to a different kind of graph:)Tj
+0 -1.5 Td
+-0.0079 Tc
+(kAbsolute)Tj
+11.9524 0 Td
+-0.0068 Tc
+(absolute)Tj
+-11.9524 -1.1905 Td
+-0.0048 Tc
+(kAbsoluteDualY)Tj
+11.9524 0 Td
+0 Tc
+(absolute Dual Y)Tj
+-11.9524 -1.1905 Td
+-0.0048 Tc
+(kAbsoluteBiPolar)Tj
+11.9524 0 Td
+0 Tc
+(absolute BiPolar)Tj
+-11.9524 -1.1905 Td
+-0.0036 Tc
+(kAbsoluteDualYBiPolar)Tj
+11.9524 0 Td
+0 Tc
+(absolute Dual Y BiPolar)Tj
+-11.9524 -1.1905 Td
+(kStacked)Tj
+11.9524 0 Td
+(stacked)Tj
+-11.9524 -1.1905 Td
+(kStackedDualY)Tj
+11.9524 0 Td
+(stacked Dual Y)Tj
+-11.9524 -1.1905 Td
+(kStackedBiPolar)Tj
+11.9524 0 Td
+(stacked BiPolar)Tj
+-11.9524 -1.1905 Td
+(kStackedDualYBiPolar)Tj
+11.9524 0 Td
+(stacked Dual)Tj
+5.1905 0 Td
+( Y BiPolar)Tj
+-17.1429 -1.1905 Td
+-0.0104 Tc
+(kSideBySide)Tj
+11.9524 0 Td
+-0.0072 Tc
+(side by side)Tj
+-11.9524 -1.1905 Td
+-0.0069 Tc
+(kSideBySideDualY)Tj
+11.9524 0 Td
+-0.003 Tc
+(side by side Dual Y)Tj
+-11.9524 -1.1905 Td
+-0.0066 Tc
+(kSideBySideBiPolar)Tj
+11.9524 0 Td
+-0.004 Tc
+(side by side BiPolar)Tj
+-11.9524 -1.1905 Td
+-0.0051 Tc
+(kSideBySideDualYBiPolar)Tj
+11.9524 0 Td
+-0.002 Tc
+(side by side Dual Y BiPolar)Tj
+-11.9524 -1.1905 Td
+0 Tc
+(kPercent)Tj
+11.9524 0 Td
+(percent)Tj
+ET
+
+endstream
+endobj
+10 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 11 0 R
+/BitsPerComponent 8
+/Length 335
+>>
+stream
+J,g]g3$]7K#D>EP:q/Ub!<7jC@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?=!eho:6^*cjijS"!dTMK.jM;7697XS)_<*EiSRn9F!V\<g@;Pt2,:2<ju
+j_hb;YZL0k)RWVj(9>Aff"-R@QVOm@D"DG-c=M-k7;k,!(%Ua7^IrM])U(PT>.NQF
+19=M/B,SD6-eQ(L3_>U[81tb6k"@d)`9(s+.B[Q<'VO?i)G.ZK@tV&G2Ds5IY?_t!
+D<77d?KZSHhf%tr/:S:*_;TDnr2o-<FjAb62;Kis;b>QfFu):_[rWPun9B=e3#hhu~>
+endstream
+endobj
+11 0 obj
+[ /Indexed /DeviceRGB 255 12 0 R ]
+endobj
+12 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 987
+>>
+stream
+J,g]_#S7%CJ:^&En7Y35JD=N]R83t0<IYeb5N=Js'E0j2O%595!sEn"TPuk!&81nb
+%)A6"RIB`@H,0H!2cGVlRQ]FU2nhfJL1qe:2G0_M.,sb'5[lknM<_n?]mM4a*In8r
+f_>M_'EldXP>N`=K`YFD(9hAW,B!rp6^KMBe5LQ.?;($uXn8*4+^df"0E<'m%=p+[
+-kmk:BY@`J&*NNg<;lk&!!@0`6jO>1'n?CZ!R)5XRfEa["IKq:FoW>/$a:b`?FW&H
+g[8W,!*T>qIu$K>_T5P%!%<@'iM04[A7klZ?pbb18cDX"*l>iO34N5Q',EpR&hjmD
+/gQ"j8FoYdE0(Zc5Qs+CN\b5Q*CaYX;$AcqN1a<E(':9K5$3ZX@K$fF-*Rq9&jpoF
+"cFQB=rRr:O^K&YhuQ.E%c[7I7#9l[?m1/V\6;(H">MAh%D`lT:OiP8;?4)Ob]Or!
+VGI7n$Xa6*%[]YWUc8L2:m_D!KLfo<%q6[H80^Pg!'$V5qD'Q6,#Dqu*sQ+`5obI^
+i%u<:#]*fQ5QN]kP/.`J6B@h-8m@F/YdAS3M"m&3"@Up2+W99RKIdHr!N&JRTcq33
+MT)Pm<.G1'hB!*dpom/Si*$%[!!P>eIiLerr[&S:3W9F/iR%FNQ6q,9A#&2u!,n&e
+kc@%5jtMNq(#t,d*#(k6U+)MNq(sj_`_j0oM5U02FH&Uq]UP)taacYt-XfVnT#PLD
+BN>:EZn[^iE'u#]UhH8?M?ACfE[/UcBJb\n^%=[!KXL_QhutG1=^Ztj$u=f+mM'["
+LK5C>iWmIK=VrA<!+1ck1#R9l73XisTB:tM;4(tRDGV"`T^5_i"2R*-OCKG_;@mH.
+U*#+[r)b-R!>n?\Mu[f:()P'U4obd=.C)9q^_#p#Q3P/,.g.F@!#Q:P6"Wq(+9GqY
+*CGAZ.%Vlf>"F[?&GUa>8I>*8'EnM.L80RI2M.^YZ9jTp+9~>
+endstream
+endobj
+xref
+0 13
+0000000000 65535 f 
+0000000015 00000 n 
+0000000074 00000 n 
+0000000114 00000 n 
+0000000163 00000 n 
+0000000341 00000 n 
+0000000469 00000 n 
+0000001865 00000 n 
+0000001990 00000 n 
+0000002020 00000 n 
+0000003870 00000 n 
+0000004355 00000 n 
+0000004406 00000 n 
+trailer
+<<
+/Size 13
+/Root 3 0 R
+/Info 2 0 R
+>>
+startxref
+5483
+%%EOF

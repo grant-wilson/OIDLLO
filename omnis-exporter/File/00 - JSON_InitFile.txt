@@ -1,0 +1,26 @@
+; JSON_InitFile(pPath <in/out>, outRefnum)
+Parameter pPath (Character)
+Parameter outRefnum (Long integer)
+Local variable rc (Long integer)
+If len(pPath)=0
+  PutFile (pPath, 'Save windows export as…', 'windows.json') with return value rc
+  If (rc<>0)|(len(pPath)=0)
+    Calculate outRefnum as 0
+    Quit procedure
+  End If
+End If
+DeleteFile (pPath) with return value rc
+CreateFile (pPath) with return value rc
+If rc<>0
+  OK message {Unable to create file: [pPath] (err [rc])}
+  Calculate outRefnum as 0
+  Quit procedure
+End If
+OpenFile (pPath,outRefnum) with return value rc
+If rc<>0
+  OK message {Unable to open file: [pPath] (err [rc])}
+  Calculate outRefnum as 0
+  Quit procedure
+End If
+Call procedure JSON/1 (outRefnum,'{ "windows": [') {JSON_Write}
+Quit procedure

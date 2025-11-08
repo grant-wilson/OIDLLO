@@ -1,0 +1,6 @@
+; JSON_Write(refnum, chunk)
+Parameter refnum (Long integer)
+Parameter chunk (Character 10000000)
+Local variable rc (Long integer)
+WriteFile (refnum,chunk) with return value rc
+Quit procedure

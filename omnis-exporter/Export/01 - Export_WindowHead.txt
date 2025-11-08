@@ -1,0 +1,77 @@
+; Export_WindowHead(refnum, winRef)
+Parameter refnum (Long integer)
+Parameter winRef (Item reference)
+Local variable H (Item reference)
+Set reference H to winRef.$head
+
+Call procedure JSON/2 (refnum,',"head":{')
+
+; strings
+Call procedure JSON/4 (refnum,'title',H.$title)
+
+; numbers
+Call procedure JSON/2 (refnum,',')
+Call procedure JSON/5 (refnum,'top',H.$top)
+Call procedure JSON/2 (refnum,',')
+Call procedure JSON/5 (refnum,'left',H.$left)
+Call procedure JSON/2 (refnum,',')
+Call procedure JSON/5 (refnum,'height',H.$height)
+Call procedure JSON/2 (refnum,',')
+Call procedure JSON/5 (refnum,'width',H.$width)
+Call procedure JSON/2 (refnum,',')
+Call procedure JSON/5 (refnum,'style',H.$style)
+
+; booleans
+Call procedure JSON/2 (refnum,',')
+Call procedure JSON/6 (refnum,'closebox',H.$closebox)
+Call procedure JSON/2 (refnum,',')
+Call procedure JSON/6 (refnum,'growbox',H.$growbox)
+Call procedure JSON/2 (refnum,',')
+Call procedure JSON/6 (refnum,'zoombox',H.$zoombox)
+Call procedure JSON/2 (refnum,',')
+Call procedure JSON/6 (refnum,'minimizebox',H.$minimizebox)
+Call procedure JSON/2 (refnum,',')
+Call procedure JSON/6 (refnum,'horzscroll',H.$horzscroll)
+Call procedure JSON/2 (refnum,',')
+Call procedure JSON/6 (refnum,'vertscroll',H.$vertscroll)
+Call procedure JSON/2 (refnum,',')
+Call procedure JSON/6 (refnum,'showcommands',H.$showcommands)
+Call procedure JSON/2 (refnum,',')
+Call procedure JSON/6 (refnum,'clickbehind',H.$clickbehind)
+Call procedure JSON/2 (refnum,',')
+Call procedure JSON/6 (refnum,'keepclicks',H.$keepclicks)
+Call procedure JSON/2 (refnum,',')
+Call procedure JSON/6 (refnum,'enablemenu',H.$enablemenu)
+Call procedure JSON/2 (refnum,',')
+Call procedure JSON/6 (refnum,'bringinfront',H.$bringinfront)
+Call procedure JSON/2 (refnum,',')
+Call procedure JSON/6 (refnum,'showgrid',H.$showgrid)
+Call procedure JSON/2 (refnum,',')
+Call procedure JSON/6 (refnum,'aligntogrid',H.$aligntogrid)
+Call procedure JSON/2 (refnum,',')
+Call procedure JSON/6 (refnum,'sizetogrid',H.$sizetogrid)
+Call procedure JSON/2 (refnum,',')
+Call procedure JSON/6 (refnum,'defaultsizes',H.$defaultsizes)
+Call procedure JSON/2 (refnum,',')
+Call procedure JSON/6 (refnum,'showtitle',H.$showtitle)
+Call procedure JSON/2 (refnum,',')
+Call procedure JSON/6 (refnum,'modelessdata',H.$modelessdata)
+
+; numeric extras
+Call procedure JSON/2 (refnum,',')
+Call procedure JSON/5 (refnum,'backcolor',H.$backcolor)
+Call procedure JSON/2 (refnum,',')
+Call procedure JSON/5 (refnum,'backpattern',H.$backpattern)
+Call procedure JSON/2 (refnum,',')
+Call procedure JSON/5 (refnum,'horzgrid',H.$horzgrid)
+Call procedure JSON/2 (refnum,',')
+Call procedure JSON/5 (refnum,'vertgrid',H.$vertgrid)
+
+; strings
+Call procedure JSON/2 (refnum,',')
+Call procedure JSON/4 (refnum,'startfield',H.$startfield)
+Call procedure JSON/2 (refnum,',')
+Call procedure JSON/4 (refnum,'proc',H.$proc)
+
+Call procedure JSON/2 (refnum,'}')
+Quit procedure

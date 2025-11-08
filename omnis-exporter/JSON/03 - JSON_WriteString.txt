@@ -1,0 +1,7 @@
+; JSON_WriteString(refnum, value)
+Parameter refnum (Long integer)
+Parameter value (Character 10000000)
+Local variable esc (Character 10000000)
+Call procedure JSON/1 (value,esc)
+Call procedure JSON/2 (refnum, con('"',esc,'"'))
+Quit procedure

@@ -1,0 +1,8 @@
+; JSON_CloseFile(refnum)
+Parameter refnum (Long integer)
+Local variable rc (Long integer)
+If refnum<>0
+  Call procedure JSON/1 (refnum, ']}') {JSON_Write}
+  CloseFile (refnum) with return value rc
+End If
+Quit procedure

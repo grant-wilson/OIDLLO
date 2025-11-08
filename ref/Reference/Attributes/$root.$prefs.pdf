@@ -1,0 +1,1224 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Type /Pages
+/Count 2
+/Kids [ 4 0 R 38 0 R ]
+>>
+endobj
+2 0 obj
+<<
+/Producer (PyPDF2)
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F4 5 0 R
+/F6 7 0 R
+/F10 8 0 R
+>>
+/ProcSet 9 0 R
+>>
+/Annots 10 0 R
+/Contents 34 0 R
+/Rotate 90
+/Thumb 35 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F4
+/BaseFont /Helvetica-Bold
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Type /Encoding
+/Differences [ 0 /grave /acute /circumflex /tilde /macron /breve /dotaccent /dieresis /ring /cedilla /hungarumlaut /ogonek /caron /dotlessi 39 /quotesingle 96 /grave 127 /bullet /bullet /bullet /quotesinglbase /florin /quotedblbase /ellipsis /dagger /daggerdbl /circumflex /perthousand /Scaron /guilsinglleft /OE /bullet /bullet /bullet /bullet /quoteleft /quoteright /quotedblleft /quotedblright /bullet /endash /emdash /tilde /trademark /scaron /guilsinglright /oe /bullet /bullet /Ydieresis /space 164 /currency 166 /brokenbar 168 /dieresis /copyright /ordfeminine 172 /logicalnot /hyphen /registered /macron /degree /plusminus /twosuperior /threesuperior /acute /mu 183 /periodcentered /cedilla /onesuperior /ordmasculine 188 /onequarter /onehalf /threequarters 192 /Agrave /Aacute /Acircumflex /Atilde /Adieresis /Aring /AE /Ccedilla /Egrave /Eacute /Ecircumflex /Edieresis /Igrave /Iacute /Icircumflex /Idieresis /Eth /Ntilde /Ograve /Oacute /Ocircumflex /Otilde /Odieresis /multiply /Oslash /Ugrave /Uacute /Ucircumflex /Udieresis /Yacute /Thorn /germandbls /agrave /aacute /acircumflex /atilde /adieresis /aring /ae /ccedilla /egrave /eacute /ecircumflex /edieresis /igrave /iacute /icircumflex /idieresis /eth /ntilde /ograve /oacute /ocircumflex /otilde /odieresis /divide /oslash /ugrave /uacute /ucircumflex /udieresis /yacute /thorn /ydieresis ]
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F6
+/BaseFont /Times-Roman
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+8 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F10
+/BaseFont /Times-Bold
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+9 0 obj
+[ /PDF /Text /ImageB /ImageC ]
+endobj
+10 0 obj
+[ 11 0 R 33 0 R ]
+endobj
+11 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 139 141 129 167 ]
+/Border [ 0 0 0 ]
+/Dest [ 12 0 R /Fit ]
+>>
+endobj
+12 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F4 5 0 R
+/F6 7 0 R
+/F10 8 0 R
+>>
+/ProcSet 9 0 R
+>>
+/Annots 13 0 R
+/Contents 29 0 R
+/Rotate 90
+/Thumb 30 0 R
+/MediaBox [ 0 0 421 595 ]
+>>
+endobj
+13 0 obj
+[ 14 0 R 20 0 R 21 0 R 22 0 R 23 0 R ]
+endobj
+14 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 152 118 165 158 ]
+/Border [ 0 0 0 ]
+/Dest [ 15 0 R /Fit ]
+>>
+endobj
+15 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F6 7 0 R
+>>
+/ProcSet 9 0 R
+>>
+/Contents 16 0 R
+/Rotate 90
+/Thumb 17 0 R
+/MediaBox [ 0 0 421 595 ]
+>>
+endobj
+16 0 obj
+<<
+/Length 3281
+>>
+stream
+0 G
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F6 1 Tf
+0 10.08 -10.08 0 66.115 99.485 Tm
+0.0089 Tc
+0 Tw
+($minparms)Tj
+9.119 0 Td
+0 Tc
+(NO)Tj
+3.5476 0 Td
+0.0012 Tc
+(minimum number of parameters when you call the object as a method)Tj
+-12.6667 -1.1905 Td
+0.006 Tc
+($maxparms)Tj
+9.119 0 Td
+0 Tc
+(NO)Tj
+3.5476 0 Td
+0.0009 Tc
+(maximum number of parameters when you call the object as a method)Tj
+-12.6667 -1.1905 Td
+0 Tc
+($assign)Tj
+9.119 0 Td
+(NO)Tj
+3.5476 0 Td
+($assign\(value\) assigns the value to the object)Tj
+-12.6667 -1.1905 Td
+($canassign)Tj
+9.119 0 Td
+(NO)Tj
+3.5476 0 Td
+(true if $assign works for the object, that is, you can change the object's value)Tj
+-12.6667 -1.1905 Td
+($cando)Tj
+9.119 0 Td
+(NO)Tj
+3.5476 0 Td
+0.0018 Tc
+(true if the attribute is a valid attribute for the object)Tj
+-12.6667 -1.1905 Td
+0 Tc
+($ref)Tj
+9.119 0 Td
+(NO)Tj
+3.5476 0 Td
+-0.0036 Tc
+(reference to the object)Tj
+-12.6667 -1.1905 Td
+0 Tc
+($attcount)Tj
+9.119 0 Td
+(NO)Tj
+3.5476 0 Td
+(number of attributes belonging to the object)Tj
+-12.6667 -1.1905 Td
+($att)Tj
+9.119 0 Td
+(NO)Tj
+3.5476 0 Td
+0.004 Tc
+($att\(n\) returns the nth attribute for the object)Tj
+-12.6667 -1.1905 Td
+0 Tc
+($canomit)Tj
+9.119 0 Td
+(NO)Tj
+3.5476 0 Td
+0.0024 Tc
+(true if you can omit this attribute from a dot notation expression. The)Tj
+0 -1.1905 Td
+0.0026 Tc
+(attributes with $canomit set to true are: $root, $clib, $libs, $datas,)Tj
+0 -1.1905 Td
+0.0028 Tc
+($constants, $hashvars, $libvars, $fvars, $lvars, $vals, and $files)Tj
+-12.6667 -1.1905 Td
+0 Tc
+($chaincount)Tj
+9.119 0 Td
+(NO)Tj
+3.5476 0 Td
+(number of objects in the reference chain for a reference variable)Tj
+-12.6667 -1.1905 Td
+0.0097 Tc
+($chain)Tj
+9.119 0 Td
+0 Tc
+(NO)Tj
+3.5476 0 Td
+0.0074 Tc
+($chain\(n\) returns the nth ob)Tj
+11.3095 0 Td
+0.0016 Tc
+(ject in the reference chain for a reference)Tj
+-11.3095 -1.1905 Td
+0 Tc
+(variable)Tj
+-12.6667 -1.1905 Td
+($proc)Tj
+9.119 0 Td
+(NO)Tj
+3.5476 0 Td
+-0.0017 Tc
+(procedure containing the object \(may be empty\))Tj
+-12.6667 -1.1905 Td
+-0.0212 Tc
+($obj)Tj
+9.119 0 Td
+0 Tc
+(NO)Tj
+3.5476 0 Td
+-0.0033 Tc
+(object containing the object \(may be empty\))Tj
+-12.6667 -1.1905 Td
+0 Tc
+($format)Tj
+9.119 0 Td
+(NO)Tj
+3.5476 0 Td
+-0.0013 Tc
+(format containing the object \(may be empty\))Tj
+-12.6667 -1.1905 Td
+0 Tc
+($lib)Tj
+9.119 0 Td
+(NO)Tj
+3.5476 0 Td
+-0.0012 Tc
+(library containing the object \(may be empty\))Tj
+-12.6667 -1.1905 Td
+0 Tc
+($data)Tj
+9.119 0 Td
+(NO)Tj
+3.5476 0 Td
+(open data file containing the object)Tj
+0 7.92 -7.92 0 282.115 369.485 Tm
+( )Tj
+0 10.08 -10.08 0 282.115 371.405 Tm
+-0.0072 Tc
+(\(may be empty\))Tj
+-26.9762 -1.1905 Td
+0 Tc
+($wind)Tj
+9.119 0 Td
+(NO)Tj
+3.5476 0 Td
+(open window containing the object)Tj
+0 7.92 -7.92 0 294.115 368.525 Tm
+( )Tj
+0 10.08 -10.08 0 294.115 370.445 Tm
+-0.0072 Tc
+(\(may be empty\))Tj
+-26.881 -1.1905 Td
+0 Tc
+($group)Tj
+9.119 0 Td
+(NO)Tj
+3.5476 0 Td
+0.0054 Tc
+(group containin)Tj
+6.381 0 Td
+-0.0043 Tc
+(g the object)Tj
+-19.0476 -1.1905 Td
+0 Tc
+($ident)Tj
+9.119 0 Td
+(NO)Tj
+3.5476 0 Td
+0.0018 Tc
+(unique numeric identifier of the object within its group)Tj
+ET
+
+endstream
+endobj
+17 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 18 0 R
+/BitsPerComponent 8
+/Length 401
+>>
+stream
+J,g]g3$]7K#D>EP:q/Ub!<7jC@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?:?iVtfn:*MK.jPG;JTMOcN(sLEKpnUe3FJsm?SPQ1`C/i9f)J*!/<MEIV
+X\u'(Us!OR\b,$N6aT[,<gtX<a&oi>D=`&'*d9`C=Dq91jJM*>]2NM>)jV-HDN*1$
+2bO<H?%9H6k?#jH<uI?ih!jnTeFq-t[HMIl9$G<pVl7YB=hK3i2k?XF1`ANSOuo_r
+9",b-SsmR0QuFYs^(c2C(U%DRI&rA&Mc\nZp@t4rhX@DA=LqE`O)I[JjB;+]4kG!e
+h=F8a)uO&Q)^Y-&@XfJc([HPIr]`UXht-].^[M@-O1p[f$MqR,Or4G>ODGnfTBHO~>
+endstream
+endobj
+18 0 obj
+[ /Indexed /DeviceRGB 255 19 0 R ]
+endobj
+19 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 548
+>>
+stream
+J,g]_#S7%CJ:^&En7Y35JD=N]R83t0<W<5\^Z+`2ciQ!AO:'o7:]XTfJ<DCXNEIM*
+86(6kTT*%urXu5oc4CYC<8jl;J'J$'=Y13d6rd)&Zq('+Wu"#iePULkDG)X7'k[\R
+FC%KgP?8A3"]^,S@"6fYnnEcG<Et_\V"/4f,./hf;rmueI&_BoPu$Z8WZ7I18$,E5
+FSTHnj"Qg!l]UJ]RLM<Q;ud!17WQO2c<9EmaXj/pFh_AHf3-lQBi0Oj,nhkHp5^u%
+bjQJ7gsVNdRRa1fD1t`G2N:Gm1E#9uV43_Wk$9Jh-`(OZhfa%?9ktu?Qu+b2RG?MA
+gmLrd;u3$XLOkk?-hP!?r]Madd!`<*SH]5:\1b.RTrO(*=;@]p6HZ.@$VHqT.uV:H
+`?iY_%bIWD4+*MH$"M&PVluljV(k^9k,#%lC7(;9XomshWiBf;R]$R'2O=S]ZuWIO
+Z-(Lu/kNAR`[U8K%+VkKb%Tk99T.-n.Bi$7!]"XSP8,<7XGWsT.09-e'EnM.L8r>k
+0T;dK!WIV"~>
+endstream
+endobj
+20 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 166 312 156 349 ]
+/Border [ 0 0 0 ]
+/Dest [ 15 0 R /Fit ]
+>>
+endobj
+21 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 165 312 177 336 ]
+/Border [ 0 0 0 ]
+/Dest [ 12 0 R /Fit ]
+>>
+endobj
+22 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 166 396 176 421 ]
+/Border [ 0 0 0 ]
+/Dest [ 12 0 R /Fit ]
+>>
+endobj
+23 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 140 480 154 527 ]
+/Border [ 0 0 0 ]
+/Dest [ 24 0 R /FitR -35 -4 463 599 ]
+>>
+endobj
+24 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F4 5 0 R
+/F6 7 0 R
+/F10 8 0 R
+>>
+/ProcSet 9 0 R
+>>
+/Contents 25 0 R
+/Rotate 90
+/Thumb 26 0 R
+/MediaBox [ 0 0 421 595 ]
+>>
+endobj
+25 0 obj
+<<
+/Length 2440
+>>
+stream
+0 G
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F4 1 Tf
+0 18 -18 0 81.715 57.005 Tm
+0 Tc
+0 Tw
+(Standard)Tj
+4.3467 0 Td
+( attributes)Tj
+/F6 1 Tf
+0 10.08 -10.08 0 102.115 99.485 Tm
+(Notation)Tj
+5.619 0 Td
+([notation.]OBJECT)Tj
+/F10 1 Tf
+7.881 0 Td
+(.Attribute)Tj
+/F6 1 Tf
+-13.5 -1.8095 Td
+(Attribute)Tj
+5.619 0 Td
+0.0064 Tc
+(a standard attribute)Tj
+-5.619 -1.8333 Td
+0.0027 Tc
+(All objects have Standard attributes. The string [notation.]OBJECT)Tj
+/F10 1 Tf
+27.1429 0 Td
+0 Tc
+(.Attribute )Tj
+/F6 1 Tf
+4.5 0 Td
+-0.0019 Tc
+(is valid for any object if the)Tj
+-31.6429 -1.1905 Td
+0.0026 Tc
+(attribute is a standard attribute. For certain objects, certain attributes are not available; you can test for the)Tj
+0 -1.2143 Td
+0.0015 Tc
+(availability of any attribute with the notation [notation.]OBJECT)Tj
+/F10 1 Tf
+26.0952 0 Td
+0 Tc
+(.Attribute.$cando)Tj
+/F6 1 Tf
+7.5238 0 Td
+(.)Tj
+/F10 1 Tf
+-33.619 -1.5238 Td
+(Attribute)Tj
+6.6429 0 Td
+(Can assign)Tj
+6.0238 0 Td
+(Description)Tj
+/F6 1 Tf
+-12.6667 -1.1667 Td
+($name)Tj
+9.119 0 Td
+(NO)Tj
+3.5476 0 Td
+-0.0034 Tc
+(name of the object)Tj
+-12.6667 -1.1905 Td
+0 Tc
+($desc)Tj
+9.119 0 Td
+(NO)Tj
+3.5476 0 Td
+-0.0031 Tc
+(description of the object)Tj
+-12.6667 -1.1905 Td
+0 Tc
+($fullname)Tj
+9.119 0 Td
+(NO)Tj
+3.5476 0 Td
+(full notation for the object)Tj
+-12.6667 -1.1905 Td
+-0.0138 Tc
+($type)Tj
+9.119 0 Td
+0 Tc
+(NO)Tj
+3.5476 0 Td
+0.0024 Tc
+(returns the type of the object as a constant: kCharacter, kInteger, kNumber,)Tj
+0 -1.1905 Td
+0 Tc
+(kDate, kBoolean, kSequence, kPicture, kList, kBinary, kItemref, or)Tj
+0 -1.1905 Td
+(kFieldname)Tj
+-12.6667 -1.1905 Td
+-0.0125 Tc
+($subtype)Tj
+9.119 0 Td
+0 Tc
+(NO)Tj
+3.5476 0 Td
+(returns the subtype of the object as a constant depending on $type)Tj
+0 -1.1905 Td
+0.004 Tc
+(For character fields: kSimplechar, or kNatchar)Tj
+0 -1.1905 Td
+0.0039 Tc
+(For integer fields: kLongint, or kShortint)Tj
+0 -1.1905 Td
+0.0026 Tc
+(For number fields: kFloatdp, k0dp,k1dp, k2dp, k3dp, k4dp, k5dp, k6dp,)Tj
+0 -1.1905 Td
+0.0031 Tc
+(k8dp, k10dp, k12dp, or k14dp)Tj
+0 -1.1905 Td
+0.0015 Tc
+(For date fields: kDate1900, kDate1980, kDate2000, kTime, or kDatetime)Tj
+0 -1.1905 Td
+0 Tc
+(For other types: kFalse is returned)Tj
+-12.6667 -1.1905 Td
+($sublen)Tj
+9.119 0 Td
+(NO)Tj
+3.5476 0 Td
+(field length of an object of type character)Tj
+ET
+
+endstream
+endobj
+26 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 27 0 R
+/BitsPerComponent 8
+/Length 359
+>>
+stream
+J,g]g3$]7K#D>EP:q/Ub!<7jC@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?=!eho:6^*cjijS!pYPJnnjRFMo>7\ij+'8fdJ72hrKiY<?U<iK&r7-Tu*
+"`Ck.Y?0jE)\fm*5."L1<kDoY/SD$0BQlP'f&LtM>qZuXAX8frX'f];/1(l:<Kc8n
+d[Pq',Bg'C/@PtO$S,tqij!`uh0(Ssb@C!e$<Cq(9@MN?2VhrA4/UNnp,4sd+t&YT
+iHJCO*m82.hs_rgg%<$f_7/t]I!EXtoqgbB\XaRu:+aDuEOq>thK-:pn*3"irjPhL
+dIZqB4HEhR)=R?JIS`!$"9~>
+endstream
+endobj
+27 0 obj
+[ /Indexed /DeviceRGB 255 28 0 R ]
+endobj
+28 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 548
+>>
+stream
+J,g]_#S7%CJ:^&En7Y35JD=N]R83t0<W<5\^Z+`2ciQ!AO:'o7:]XTfJ<DCXNEIM*
+86(6kTT*%urXu5oc4CYC<8jl;J'J$'=Y13d6rd)&Zq('+Wu"#iePULkDG)X7'k[\R
+FC%KgP?8A3"]^,S@"6fYnnEcG<Et_\V"/4f,./hf;rmueI&_BoPu$Z8WZ7I18$,E5
+FSTHnj"Qg!l]UJ]RLM<Q;ud!17WQO2c<9EmaXj/pFh_AHf3-lQBi0Oj,nhkHp5^u%
+bjQJ7gsVNdRRa1fD1t`G2N:Gm1E#9uV43_Wk$9Jh-`(OZhfa%?9ktu?Qu+b2RG?MA
+gmLrd;u3$XLOkk?-hP!?r]Madd!`<*SH]5:\1b.RTrO(*=;@]p6HZ.@$VHqT.uV:H
+`?iY_%bIWD4+*MH$"M&PVluljV(k^9k,#%lC7(;9XomshWiBf;R]$R'2O=S]ZuWIO
+Z-(Lu/kNAR`[U8K%+VkKb%Tk99T.-n.Bi$7!]"XSP8,<7XGWsT.09-e'EnM.L8r>k
+0T;dK!WIV"~>
+endstream
+endobj
+29 0 obj
+<<
+/Length 3154
+>>
+stream
+0 G
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F4 1 Tf
+0 18 -18 0 81.715 57.005 Tm
+0 Tc
+0 Tw
+($root)Tj
+2.5067 0 Td
+( attributes)Tj
+/F6 1 Tf
+0 10.08 -10.08 0 102.115 99.485 Tm
+(Notation)Tj
+5.619 0 Td
+([$root.])Tj
+/F10 1 Tf
+3.0238 0 Td
+(Attribute)Tj
+/F6 1 Tf
+-8.6429 -1.8095 Td
+(Attribute)Tj
+5.619 0 Td
+(a root object attribute)Tj
+-5.619 -1.8095 Td
+(The $root object is the object at the base of the entire tree of objects. The root object thus contains all other)Tj
+0 -1.1905 Td
+(objects, and every complete dot notation expression includes $root \(see the standard attributes )Tj
+1 0 0 rg
+37.9048 0 Td
+($fullname)Tj
+ET
+151.795 481.565 0.24 40.8 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 162.595 99.485 Tm
+0.0147 Tc
+(and )Tj
+1 0 0 rg
+1.7381 0 Td
+0 Tc
+($canomit)Tj
+0 g
+3.7381 0 Td
+0.004 Tc
+(\). The order of the attributes that have )Tj
+1 0 0 rg
+15.5714 0 Td
+0 Tc
+($canomit)Tj
+ET
+163.795 117.005 0.24 37.44 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 162.595 349.325 Tm
+0.0042 Tc
+( set to true is important, since this determines)Tj
+ET
+1 0 0 rg
+163.795 311.645 0.24 37.44 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 174.595 99.485 Tm
+0 Tc
+(the precedence of ambiguous notation. For example, )Tj
+1 0 0 rg
+21.2619 0 Td
+($lvars)Tj
+0 g
+2.4524 0 Td
+-0.0075 Tc
+( comes before )Tj
+1 0 0 rg
+5.7619 0 Td
+0 Tc
+($fvars)Tj
+ET
+175.795 313.805 0.24 24.48 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 174.595 421.565 Tm
+(, so local variables are found)Tj
+ET
+1 0 0 rg
+175.795 396.605 0.24 24.72 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 186.595 99.485 Tm
+0.0026 Tc
+(in preference to format variables. $root has all the standard attributes together with the following attributes:)Tj
+/F10 1 Tf
+0 -1.5238 Td
+0 Tc
+(Attribute)Tj
+6.6429 0 Td
+(Can assign)Tj
+6.0238 0 Td
+(Description)Tj
+/F6 1 Tf
+-12.6667 -1.1667 Td
+0.0061 Tc
+($hashvars)Tj
+9.119 0 Td
+0 Tc
+(NO)Tj
+3.5476 0 Td
+(group of hash variables)Tj
+-12.6667 -1.1905 Td
+($hashvardefs)Tj
+9.119 0 Td
+(NO)Tj
+3.5476 0 Td
+0.0015 Tc
+(group of hash variable definitions)Tj
+-12.6667 -1.1905 Td
+0 Tc
+($lvars)Tj
+9.119 0 Td
+(NO)Tj
+3.5476 0 Td
+(group of local variables for the procedure)Tj
+-12.6667 -1.1905 Td
+($fvars)Tj
+9.119 0 Td
+(NO)Tj
+3.5476 0 Td
+(group of format variables)Tj
+-12.6667 -1.1905 Td
+($libvars)Tj
+9.119 0 Td
+(NO)Tj
+3.5476 0 Td
+(group of library variables)Tj
+-12.6667 -1.1905 Td
+($constants)Tj
+9.119 0 Td
+(NO)Tj
+3.5476 0 Td
+0.0009 Tc
+(group of constants; $constants.$makelist\($ref.$name,$ref.$desc\) creates a)Tj
+0 -1.1905 Td
+0.0026 Tc
+(list of constant names and descriptions)Tj
+-12.6667 -1.1905 Td
+0 Tc
+($libs)Tj
+9.119 0 Td
+(NO)Tj
+3.5476 0 Td
+(group of open library files)Tj
+-12.6667 -1.1905 Td
+($datas)Tj
+9.119 0 Td
+(NO)Tj
+3.5476 0 Td
+(group of open data files)Tj
+-12.6667 -1.1905 Td
+($winds)Tj
+9.119 0 Td
+(NO)Tj
+3.5476 0 Td
+-0.0045 Tc
+(group of open windows)Tj
+-12.6667 -1.1905 Td
+0 Tc
+($prefs)Tj
+9.119 0 Td
+(NO)Tj
+3.5476 0 Td
+-0.0066 Tc
+(preference objects)Tj
+-12.6667 -1.1905 Td
+0 Tc
+($modes)Tj
+9.119 0 Td
+(NO)Tj
+3.5476 0 Td
+0.0031 Tc
+(current Omnis modes)Tj
+ET
+
+endstream
+endobj
+30 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 31 0 R
+/BitsPerComponent 8
+/Length 380
+>>
+stream
+J,g]g3$]7K#D>EP:q/Ub!<7jC@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?=!eho:6^*cjijRr%$Pg1XtRFMq"6_I-;1q9pP.7]3D.TFO';QV.DeZ%)e
+Q#=,cY='bh4!g3;B;3jb1g1p.fl*Y@.+^P&rUY6F`[j"B[Gp]m^!:QBR[t:9LO<M!
+fXsZ<f4`63/9gH6r`N::75/g'ITJ\)Z.cCG$kA:jHahJpe4ZX8RAJA(p+ouD\gOZ-
+;C/paS9oOpWnQt7rOt1f9Af4ngo]APF0"Hp-%);K;em3)>^KJRXK/>VM!]L#0$O0u
+hsa<&1/CDmgYMVsIQ]?V1[E3\n39"eBD;?(^^(hWJ:I~>
+endstream
+endobj
+31 0 obj
+[ /Indexed /DeviceRGB 255 32 0 R ]
+endobj
+32 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 548
+>>
+stream
+J,g]_#S7%CJ:^&En7Y35JD=N]R83t0<W<5\^Z+`2ciQ!AO:'o7:]XTfJ<DCXNEIM*
+86(6kTT*%urXu5oc4CYC<8jl;J'J$'=Y13d6rd)&Zq('+Wu"#iePULkDG)X7'k[\R
+FC%KgP?8A3"]^,S@"6fYnnEcG<Et_\V"/4f,./hf;rmueI&_BoPu$Z8WZ7I18$,E5
+FSTHnj"Qg!l]UJ]RLM<Q;ud!17WQO2c<9EmaXj/pFh_AHf3-lQBi0Oj,nhkHp5^u%
+bjQJ7gsVNdRRa1fD1t`G2N:Gm1E#9uV43_Wk$9Jh-`(OZhfa%?9ktu?Qu+b2RG?MA
+gmLrd;u3$XLOkk?-hP!?r]Madd!`<*SH]5:\1b.RTrO(*=;@]p6HZ.@$VHqT.uV:H
+`?iY_%bIWD4+*MH$"M&PVluljV(k^9k,#%lC7(;9XomshWiBf;R]$R'2O=S]ZuWIO
+Z-(Lu/kNAR`[U8K%+VkKb%Tk99T.-n.Bi$7!]"XSP8,<7XGWsT.09-e'EnM.L8r>k
+0T;dK!WIV"~>
+endstream
+endobj
+33 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 154 346 144 386 ]
+/Border [ 0 0 0 ]
+/Dest [ 4 0 R /Fit ]
+>>
+endobj
+34 0 obj
+<<
+/Length 3139
+>>
+stream
+0 G
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F4 1 Tf
+0 18 -18 0 81.715 57.005 Tm
+0 Tc
+0 Tw
+($root.$prefs)Tj
+/F6 1 Tf
+0 10.08 -10.08 0 102.115 99.485 Tm
+(Notation)Tj
+5.619 0 Td
+([$root.]$prefs.)Tj
+/F10 1 Tf
+5.7619 0 Td
+(Attribute)Tj
+/F6 1 Tf
+-11.381 -1.8095 Td
+(Attribute)Tj
+5.619 0 Td
+(an Omnis preference object attribute)Tj
+-5.619 -1.8095 Td
+(The $root.)Tj
+1 0 0 rg
+4.1905 0 Td
+($prefs)Tj
+0 g
+2.4762 0 Td
+0.0024 Tc
+( group contains the Omnis preferences)Tj
+15.5 0 Td
+0.0026 Tc
+(. An Omnis preference is an object that controls the)Tj
+ET
+1 0 0 rg
+139.795 141.725 0.24 24.72 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 150.595 99.485 Tm
+0.0009 Tc
+(behavior of the Omnis environment. For example, the object )Tj
+1 0 0 rg
+24.5238 0 Td
+0 Tc
+($helpfont)Tj
+0 g
+3.8333 0 Td
+0.0026 Tc
+( controls the font used on the Omnis)Tj
+ET
+1 0 0 rg
+151.795 346.685 0.24 38.4 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 162.595 99.485 Tm
+0 Tc
+(Help status bar or Macintosh System 7 Help balloons. Many of the Omnis preferences take a true or false)Tj
+0 -1.1905 Td
+(value that you can set to enable or disable the option.)Tj
+/F10 1 Tf
+0 -1.5238 Td
+(Attribute)Tj
+6.6429 0 Td
+(Can assign)Tj
+6.0238 0 Td
+(Description)Tj
+/F6 1 Tf
+-12.6667 -1.0952 Td
+-0.0031 Tc
+($autonameswindow)Tj
+8.6667 0 Td
+0 Tc
+(YES)Tj
+4 0 Td
+(automatic names window option)Tj
+-12.6667 -1.0952 Td
+($promptforreorg)Tj
+8.6667 0 Td
+(YES)Tj
+4 0 Td
+0.0023 Tc
+(prompt for reorganize option)Tj
+-12.6667 -1.0952 Td
+0 Tc
+($usecms)Tj
+8.6667 0 Td
+(YES)Tj
+4 0 Td
+(use cms for measurements option)Tj
+-12.6667 -1.0952 Td
+0.0037 Tc
+($translateoutput)Tj
+8.6667 0 Td
+0 Tc
+(YES)Tj
+4 0 Td
+0.0083 Tc
+(translate inpu)Tj
+5.5238 0 Td
+0 Tc
+(t/output option)Tj
+-18.1905 -1.0952 Td
+($helpbaron)Tj
+8.6667 0 Td
+(YES)Tj
+4 0 Td
+0.0023 Tc
+(true if the help bar is switched on \(is shown\))Tj
+-12.6667 -1.0952 Td
+0 Tc
+($balloonson)Tj
+9.119 0 Td
+(NO)Tj
+3.5476 0 Td
+0.001 Tc
+(\(Mac only\) true if help balloons are switched on; this is read-only)Tj
+-12.6667 -1.0952 Td
+-0.0066 Tc
+($showhelpcodes)Tj
+8.6667 0 Td
+0 Tc
+(YES)Tj
+4 0 Td
+(true if and only if show help codes is switched on)Tj
+-12.6667 -1.0952 Td
+($helpfont)Tj
+8.6667 0 Td
+(YES)Tj
+4 0 Td
+0.0031 Tc
+(font and point size for the help bar and balloons)Tj
+-12.6667 -1.0952 Td
+0.0036 Tc
+($ansiforascandchr)Tj
+8.6667 0 Td
+0 Tc
+(YES)Tj
+4 0 Td
+(use ANSI values for asc\(\) and chr\(\) option; for Windows platform only)Tj
+-12.6667 -1.0952 Td
+-0.0049 Tc
+($blockcarets)Tj
+8.6667 0 Td
+0 Tc
+(YES)Tj
+4 0 Td
+0.0016 Tc
+(true if Omnis displays the block caret in picture and read-only edit fields)Tj
+-12.6667 -1.0952 Td
+0 Tc
+($toolbar)Tj
+9.119 0 Td
+(NO)Tj
+3.5476 0 Td
+(group of Omnis toolbars)Tj
+-12.6667 -1.0952 Td
+($noomnisdata)Tj
+9.119 0 Td
+(NO)Tj
+3.5476 0 Td
+0.0009 Tc
+(true if access to Omnis data files is prevented by the serial number)Tj
+-12.6667 -1.0952 Td
+0 Tc
+($noadhocs)Tj
+9.119 0 Td
+(NO)Tj
+3.5476 0 Td
+(true if access to the ad hoc report facility is prevented by the serial number)Tj
+ET
+
+endstream
+endobj
+35 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 36 0 R
+/BitsPerComponent 8
+/Length 406
+>>
+stream
+J,g]g3$]7K#D>EP:q/Ub!<7jC@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?=!eho:6^*cjijQ^S7S5/6'l4j5%329A^;5_@p,>G+8W\gZf,,mf-<T^]X
+eAf%)TLNRtRj@^PB=(iZ<Eg2)M/Tk.BQkCAeqJ=X;!jPRrRU9fYLKdV*$u1*Ku@E[
+(&M#iHWS#?,rj$.59Fs@f5`l#/oN`t[bU,p$20PDGc'%D\lbQ1*L3bik1T-dHRX9l
+l>Kjc(@kOkfO_ABr[)55[+`dtH%!\BMp0K1Fdt$Ap@GrQFEohUhf:G`h!k.=4C:]2
+Y1(cI>`S/Tg$OZ93dk9mO6q;hAH+EgJ*rX&4&?#F!C1TJ55r=D6h^aK-tF>'_@VS/J"Rn~>
+endstream
+endobj
+36 0 obj
+[ /Indexed /DeviceRGB 255 37 0 R ]
+endobj
+37 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 548
+>>
+stream
+J,g]_#S7%CJ:^&En7Y35JD=N]R83t0<W<5\^Z+`2ciQ!AO:'o7:]XTfJ<DCXNEIM*
+86(6kTT*%urXu5oc4CYC<8jl;J'J$'=Y13d6rd)&Zq('+Wu"#iePULkDG)X7'k[\R
+FC%KgP?8A3"]^,S@"6fYnnEcG<Et_\V"/4f,./hf;rmueI&_BoPu$Z8WZ7I18$,E5
+FSTHnj"Qg!l]UJ]RLM<Q;ud!17WQO2c<9EmaXj/pFh_AHf3-lQBi0Oj,nhkHp5^u%
+bjQJ7gsVNdRRa1fD1t`G2N:Gm1E#9uV43_Wk$9Jh-`(OZhfa%?9ktu?Qu+b2RG?MA
+gmLrd;u3$XLOkk?-hP!?r]Madd!`<*SH]5:\1b.RTrO(*=;@]p6HZ.@$VHqT.uV:H
+`?iY_%bIWD4+*MH$"M&PVluljV(k^9k,#%lC7(;9XomshWiBf;R]$R'2O=S]ZuWIO
+Z-(Lu/kNAR`[U8K%+VkKb%Tk99T.-n.Bi$7!]"XSP8,<7XGWsT.09-e'EnM.L8r>k
+0T;dK!WIV"~>
+endstream
+endobj
+38 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F6 7 0 R
+>>
+/ProcSet 9 0 R
+>>
+/Contents 39 0 R
+/Rotate 90
+/Thumb 40 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+39 0 obj
+<<
+/Length 810
+>>
+stream
+0 G
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F6 1 Tf
+0 10.08 -10.08 0 65.395 99.485 Tm
+0 Tc
+0 Tw
+($cdrom)Tj
+9.119 0 Td
+(NO)Tj
+3.5476 0 Td
+0.0023 Tc
+(true if the serial number does not allow Omnis to write to data files and)Tj
+0 -1.0952 Td
+0 Tc
+(libraries)Tj
+-12.6667 -1.0952 Td
+($decimalpoint)Tj
+8.6667 0 Td
+(YES)Tj
+4 0 Td
+0.003 Tc
+(decimal point separator)Tj
+-12.6667 -1.0952 Td
+0 Tc
+($thousands)Tj
+8.6667 0 Td
+(YES)Tj
+4 0 Td
+0.0022 Tc
+(thousands separator for decimal numbers)Tj
+-12.6667 -1.0952 Td
+0 Tc
+($functionseparator)Tj
+8.6667 0 Td
+(YES)Tj
+4 0 Td
+0.0037 Tc
+(function parameter separator)Tj
+-12.6667 -1.0952 Td
+0 Tc
+($filedotfieldseparator)Tj
+8.6667 0 Td
+(YES)Tj
+4 0 Td
+(separator for file.fieldname references)Tj
+ET
+
+endstream
+endobj
+40 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 41 0 R
+/BitsPerComponent 8
+/Length 288
+>>
+stream
+J,g]g3$]7K#D>EP:q/Ub!<7jC@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?:?iVtfn:*MK.jPG;JTMOcN(sLE-pnUZ^<*EQc4[u>K@T<](p2a6-enC6#
+V!aFRS5Llg$RI96?)^c)(7JO3feKs?jjtH9Y3C(nh<tt\ea?4^W8DP.r#I^"Kr/<3
+(p%%!kDmUD0%heI;Y-3tjtE.(hK&XfOC@`a/B3l*VTNX/>-*Ib*NmCu0j?1udgNV#
+mP#T\oJ:p1i,E(Bp]p~>
+endstream
+endobj
+41 0 obj
+[ /Indexed /DeviceRGB 255 42 0 R ]
+endobj
+42 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 548
+>>
+stream
+J,g]_#S7%CJ:^&En7Y35JD=N]R83t0<W<5\^Z+`2ciQ!AO:'o7:]XTfJ<DCXNEIM*
+86(6kTT*%urXu5oc4CYC<8jl;J'J$'=Y13d6rd)&Zq('+Wu"#iePULkDG)X7'k[\R
+FC%KgP?8A3"]^,S@"6fYnnEcG<Et_\V"/4f,./hf;rmueI&_BoPu$Z8WZ7I18$,E5
+FSTHnj"Qg!l]UJ]RLM<Q;ud!17WQO2c<9EmaXj/pFh_AHf3-lQBi0Oj,nhkHp5^u%
+bjQJ7gsVNdRRa1fD1t`G2N:Gm1E#9uV43_Wk$9Jh-`(OZhfa%?9ktu?Qu+b2RG?MA
+gmLrd;u3$XLOkk?-hP!?r]Madd!`<*SH]5:\1b.RTrO(*=;@]p6HZ.@$VHqT.uV:H
+`?iY_%bIWD4+*MH$"M&PVluljV(k^9k,#%lC7(;9XomshWiBf;R]$R'2O=S]ZuWIO
+Z-(Lu/kNAR`[U8K%+VkKb%Tk99T.-n.Bi$7!]"XSP8,<7XGWsT.09-e'EnM.L8r>k
+0T;dK!WIV"~>
+endstream
+endobj
+xref
+0 43
+0000000000 65535 f 
+0000000015 00000 n 
+0000000081 00000 n 
+0000000121 00000 n 
+0000000170 00000 n 
+0000000375 00000 n 
+0000000503 00000 n 
+0000001899 00000 n 
+0000002024 00000 n 
+0000002149 00000 n 
+0000002195 00000 n 
+0000002229 00000 n 
+0000002345 00000 n 
+0000002537 00000 n 
+0000002592 00000 n 
+0000002708 00000 n 
+0000002864 00000 n 
+0000006198 00000 n 
+0000006749 00000 n 
+0000006800 00000 n 
+0000007438 00000 n 
+0000007554 00000 n 
+0000007670 00000 n 
+0000007786 00000 n 
+0000007918 00000 n 
+0000008095 00000 n 
+0000010588 00000 n 
+0000011097 00000 n 
+0000011148 00000 n 
+0000011786 00000 n 
+0000014993 00000 n 
+0000015523 00000 n 
+0000015574 00000 n 
+0000016212 00000 n 
+0000016327 00000 n 
+0000019519 00000 n 
+0000020075 00000 n 
+0000020126 00000 n 
+0000020764 00000 n 
+0000020934 00000 n 
+0000021796 00000 n 
+0000022234 00000 n 
+0000022285 00000 n 
+trailer
+<<
+/Size 43
+/Root 3 0 R
+/Info 2 0 R
+>>
+startxref
+22923
+%%EOF

@@ -1,0 +1,181 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
+>>
+endobj
+2 0 obj
+<<
+/Producer (PyPDF2)
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F4 5 0 R
+/F6 7 0 R
+>>
+/ProcSet 8 0 R
+>>
+/Contents 9 0 R
+/Rotate 90
+/Thumb 10 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F4
+/BaseFont /Helvetica-Bold
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Type /Encoding
+/Differences [ 0 /grave /acute /circumflex /tilde /macron /breve /dotaccent /dieresis /ring /cedilla /hungarumlaut /ogonek /caron /dotlessi 39 /quotesingle 96 /grave 127 /bullet /bullet /bullet /quotesinglbase /florin /quotedblbase /ellipsis /dagger /daggerdbl /circumflex /perthousand /Scaron /guilsinglleft /OE /bullet /bullet /bullet /bullet /quoteleft /quoteright /quotedblleft /quotedblright /bullet /endash /emdash /tilde /trademark /scaron /guilsinglright /oe /bullet /bullet /Ydieresis /space 164 /currency 166 /brokenbar 168 /dieresis /copyright /ordfeminine 172 /logicalnot /hyphen /registered /macron /degree /plusminus /twosuperior /threesuperior /acute /mu 183 /periodcentered /cedilla /onesuperior /ordmasculine 188 /onequarter /onehalf /threequarters 192 /Agrave /Aacute /Acircumflex /Atilde /Adieresis /Aring /AE /Ccedilla /Egrave /Eacute /Ecircumflex /Edieresis /Igrave /Iacute /Icircumflex /Idieresis /Eth /Ntilde /Ograve /Oacute /Ocircumflex /Otilde /Odieresis /multiply /Oslash /Ugrave /Uacute /Ucircumflex /Udieresis /Yacute /Thorn /germandbls /agrave /aacute /acircumflex /atilde /adieresis /aring /ae /ccedilla /egrave /eacute /ecircumflex /edieresis /igrave /iacute /icircumflex /idieresis /eth /ntilde /ograve /oacute /ocircumflex /otilde /odieresis /divide /oslash /ugrave /uacute /ucircumflex /udieresis /yacute /thorn /ydieresis ]
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F6
+/BaseFont /Times-Roman
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+8 0 obj
+[ /PDF /Text /ImageB /ImageC ]
+endobj
+9 0 obj
+<<
+/Length 1441
+>>
+stream
+BT
+0 Tr
+0 g
+/F6 1 Tf
+0 10.08 -10.08 0 66.115 99.485 Tm
+0.0053 Tc
+0 Tw
+(The same menu can be installed either on the menu bar, as a hierarchical menu, or as a popup menu, and as)Tj
+0 -1.1905 Td
+0.0017 Tc
+(many times as is required. However, there is a limit of about 190 menus which can be in use at one time. If)Tj
+0 -1.1905 Td
+0.0036 Tc
+(a menu is installed more than once, then it only counts once towards the limit.)Tj
+/F4 1 Tf
+0 12 -12 0 110.515 99.485 Tm
+0 Tc
+(Initialization procedure)Tj
+/F6 1 Tf
+0 10.08 -10.08 0 126.115 99.485 Tm
+0.0032 Tc
+(The first procedure line of a menu format is called Procedure 0 or the "initialization procedure". It is run)Tj
+0 -1.1905 Td
+0.004 Tc
+(automatically as a menu is installed on the menu bar.)Tj
+/F4 1 Tf
+0 12 -12 0 158.515 99.485 Tm
+0 Tc
+(STARTUP menu)Tj
+/F6 1 Tf
+0 10.08 -10.08 0 174.115 99.485 Tm
+0.0018 Tc
+(A menu format named STARTUP is installed automatically when a library is launched. The STARTUP)Tj
+0 -1.1905 Td
+0.0022 Tc
+(menu can be used to install other menus, open windows, and generally initialize the library ready for use.)Tj
+0 -1.1905 Td
+0.0012 Tc
+(To stop the STARTUP menu being installed the Alt key in Windows or the Option key on the Macintosh)Tj
+0 -1.1905 Td
+0.001 Tc
+(must be held down when the library is launched. This is useful if procedure zero of the STARTUP menu)Tj
+0 -1.1905 Td
+0.0055 Tc
+(contains a fatal error.)Tj
+ET
+
+endstream
+endobj
+10 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 11 0 R
+/BitsPerComponent 8
+/Length 204
+>>
+stream
+J3Vsg3$]7K#D>EP:q1$o*=mro@So+\<\5,H7Uo<*jE<[.O?h\6q&G\l-^./6'"LuM
+=Y#?C-;uq#enm@9:1k1WjDoB-TM;>k3[Bl@18<32;#3=5SN!Cp@C5jT9!(7Kea$58
+V08>4YZPCUlQj3fB:%8Q<k*iqfl+B*DHAorf'R[o?>ioWjnAY&^gM+`4=1jRLW!Y8YRg~>
+endstream
+endobj
+11 0 obj
+[ /Indexed /DeviceRGB 255 12 0 R ]
+endobj
+12 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 548
+>>
+stream
+J,g]_#S7%CJ:^&En7Y35JD=N]R83t0<W<5\^Z+`2ciQ!AO:'o7:]XTfJ<DCXNEIM*
+86(6kTT*%urXu5oc4CYC<8jl;J'J$'=Y13d6rd)&Zq('+Wu"#iePULkDG)X7'k[\R
+FC%KgP?8A3"]^,S@"6fYnnEcG<Et_\V"/4f,./hf;rmueI&_BoPu$Z8WZ7I18$,E5
+FSTHnj"Qg!l]UJ]RLM<Q;ud!17WQO2c<9EmaXj/pFh_AHf3-lQBi0Oj,nhkHp5^u%
+bjQJ7gsVNdRRa1fD1t`G2N:Gm1E#9uV43_Wk$9Jh-`(OZhfa%?9ktu?Qu+b2RG?MA
+gmLrd;u3$XLOkk?-hP!?r]Madd!`<*SH]5:\1b.RTrO(*=;@]p6HZ.@$VHqT.uV:H
+`?iY_%bIWD4+*MH$"M&PVluljV(k^9k,#%lC7(;9XomshWiBf;R]$R'2O=S]ZuWIO
+Z-(Lu/kNAR`[U8K%+VkKb%Tk99T.-n.Bi$7!]"XSP8,<7XGWsT.09-e'EnM.L8r>k
+0T;dK!WIV"~>
+endstream
+endobj
+xref
+0 13
+0000000000 65535 f 
+0000000015 00000 n 
+0000000074 00000 n 
+0000000114 00000 n 
+0000000163 00000 n 
+0000000341 00000 n 
+0000000469 00000 n 
+0000001865 00000 n 
+0000001990 00000 n 
+0000002036 00000 n 
+0000003529 00000 n 
+0000003883 00000 n 
+0000003934 00000 n 
+trailer
+<<
+/Size 13
+/Root 3 0 R
+/Info 2 0 R
+>>
+startxref
+4572
+%%EOF

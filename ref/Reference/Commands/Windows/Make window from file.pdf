@@ -1,0 +1,403 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Type /Pages
+/Count 2
+/Kids [ 4 0 R 18 0 R ]
+>>
+endobj
+2 0 obj
+<<
+/Producer (PyPDF2)
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font 5 0 R
+/ProcSet 13 0 R
+>>
+/Contents 14 0 R
+/Rotate 90
+/Thumb 15 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+5 0 obj
+<<
+/F4 6 0 R
+/F6 8 0 R
+/F8 9 0 R
+/F10 10 0 R
+/F12 11 0 R
+/F24 12 0 R
+>>
+endobj
+6 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F4
+/BaseFont /Helvetica-Bold
+/FirstChar 0
+/LastChar 255
+/Encoding 7 0 R
+>>
+endobj
+7 0 obj
+<<
+/Type /Encoding
+/Differences [ 0 /grave /acute /circumflex /tilde /macron /breve /dotaccent /dieresis /ring /cedilla /hungarumlaut /ogonek /caron /dotlessi 39 /quotesingle 96 /grave 127 /bullet /bullet /bullet /quotesinglbase /florin /quotedblbase /ellipsis /dagger /daggerdbl /circumflex /perthousand /Scaron /guilsinglleft /OE /bullet /bullet /bullet /bullet /quoteleft /quoteright /quotedblleft /quotedblright /bullet /endash /emdash /tilde /trademark /scaron /guilsinglright /oe /bullet /bullet /Ydieresis /space 164 /currency 166 /brokenbar 168 /dieresis /copyright /ordfeminine 172 /logicalnot /hyphen /registered /macron /degree /plusminus /twosuperior /threesuperior /acute /mu 183 /periodcentered /cedilla /onesuperior /ordmasculine 188 /onequarter /onehalf /threequarters 192 /Agrave /Aacute /Acircumflex /Atilde /Adieresis /Aring /AE /Ccedilla /Egrave /Eacute /Ecircumflex /Edieresis /Igrave /Iacute /Icircumflex /Idieresis /Eth /Ntilde /Ograve /Oacute /Ocircumflex /Otilde /Odieresis /multiply /Oslash /Ugrave /Uacute /Ucircumflex /Udieresis /Yacute /Thorn /germandbls /agrave /aacute /acircumflex /atilde /adieresis /aring /ae /ccedilla /egrave /eacute /ecircumflex /edieresis /igrave /iacute /icircumflex /idieresis /eth /ntilde /ograve /oacute /ocircumflex /otilde /odieresis /divide /oslash /ugrave /uacute /ucircumflex /udieresis /yacute /thorn /ydieresis ]
+>>
+endobj
+8 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F6
+/BaseFont /Times-Roman
+/FirstChar 0
+/LastChar 255
+/Encoding 7 0 R
+>>
+endobj
+9 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F8
+/BaseFont /Times-Italic
+/FirstChar 0
+/LastChar 255
+/Encoding 7 0 R
+>>
+endobj
+10 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F10
+/BaseFont /Times-Bold
+/FirstChar 0
+/LastChar 255
+/Encoding 7 0 R
+>>
+endobj
+11 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F12
+/BaseFont /Courier
+/FirstChar 0
+/LastChar 255
+/Encoding 7 0 R
+>>
+endobj
+12 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F24
+/BaseFont /Times-BoldItalic
+/FirstChar 0
+/LastChar 255
+/Encoding 7 0 R
+>>
+endobj
+13 0 obj
+[ /PDF /Text /ImageB /ImageC ]
+endobj
+14 0 obj
+<<
+/Length 2222
+>>
+stream
+BT
+0 Tr
+0 g
+/F4 1 Tf
+0 13.92 -13.92 0 77.635 99.485 Tm
+-0.0024 Tc
+0 Tw
+(Make window from file)Tj
+0 10.08 -10.08 0 95.635 99.485 Tm
+0 Tc
+(Platform:)Tj
+/F6 1 Tf
+7.0238 0 Td
+(All)Tj
+/F4 1 Tf
+7.0476 0 Td
+(Reversible:)Tj
+/F6 1 Tf
+7.0238 0 Td
+(NO)Tj
+/F4 1 Tf
+7.0238 0 Td
+(Flag affected:)Tj
+/F6 1 Tf
+9.8571 0 Td
+(YES)Tj
+/F4 1 Tf
+-37.9762 -1.5 Td
+-0.0066 Tc
+(Parameters:)Tj
+/F6 1 Tf
+14.0714 0 Td
+0 Tc
+(File format name)Tj
+0 -1.1905 Td
+(Window format name)Tj
+/F4 1 Tf
+-14.0714 -1.5 Td
+(Syntax:)Tj
+/F6 1 Tf
+8.4286 0 Td
+-0.0029 Tc
+(Make window from file )Tj
+/F24 1 Tf
+9.7143 0 Td
+0 Tc
+({file-name)Tj
+/F6 1 Tf
+4.3333 0 Td
+([/)Tj
+/F8 1 Tf
+0.619 0 Td
+-0.009 Tc
+(new-window-name)Tj
+/F6 1 Tf
+7.4286 0 Td
+0 Tc
+(])Tj
+/F24 1 Tf
+0.3333 0 Td
+(})Tj
+/F6 1 Tf
+-30.8571 -1.8095 Td
+0.0027 Tc
+(This command creates a window automatically using a file format as the template. The parameter takes the)Tj
+0 -1.1905 Td
+0.0012 Tc
+(name of the Omnis file format to be used as the template and the name of the window format to be created,)Tj
+0 -1.1905 Td
+0 Tc
+(for example)Tj
+/F12 1 Tf
+0 -1.4286 Td
+-0.005 Tc
+(Make window from file)Tj
+12.5 0 Td
+( {F_CUSTOMERS/W_CUST})Tj
+/F6 1 Tf
+-12.5 -1.6429 Td
+0.0035 Tc
+(Square bracket notation can be used in the parameter string, for example)Tj
+/F12 1 Tf
+0 -1.4286 Td
+-0.0049 Tc
+(Calculate #S1 as 'F_CUSTOMERS')Tj
+0 -1.2619 Td
+-0.005 Tc
+(Calculate #S2 as 'W_CUST')Tj
+0 -1.2619 Td
+-0.005 Tc
+(Make window from file)Tj
+12.5 0 Td
+-0.0051 Tc
+( {[#S1]/[#S2]})Tj
+-12.5 -1.2619 Td
+-0.0051 Tc
+(Open window [#S2])Tj
+/F6 1 Tf
+0 -1.6429 Td
+0.0008 Tc
+(The command displays a dialog in which the layout of the new window can be chosen by the user. When the)Tj
+/F10 1 Tf
+0 -1.2143 Td
+0 Tc
+(OK)Tj
+/F6 1 Tf
+1.5714 0 Td
+( button is selected, the new window is created. If you omit the name of the window format from the)Tj
+-1.5714 -1.1905 Td
+0.0032 Tc
+(command, the user can enter the name of the new window format in the dialog.)Tj
+0 -1.8095 Td
+0.0019 Tc
+(If the window format name given already exists, the format is overwritten. If the existing format is not a)Tj
+0 -1.1905 Td
+0 Tc
+(window, an error occurs.)Tj
+ET
+
+endstream
+endobj
+15 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 16 0 R
+/BitsPerComponent 8
+/Length 233
+>>
+stream
+J3Vsg3$]7K#D>EP:q1$o*=mro@So+\<\5,H7Uo<*jE<[.O@WnYQc,1a-^72uEk,_h
+>q_R4,qk'Rc:]m^:1ghH]]snbPJO/]3ZS-Y%\cj8<4Q!MSPP):l*UkoY%^seegjah
+j_h>'YX0g?3k^]_AsHP92S3K`R8^QLDGb0AG3=('g+QK2jdu?`^#-"*qlU_%L;[N\
+(Aq^h#EQr1.6/BF="Tc_Aoh+fk'#he~>
+endstream
+endobj
+16 0 obj
+[ /Indexed /DeviceRGB 255 17 0 R ]
+endobj
+17 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 548
+>>
+stream
+J,g]_#S7%CJ:^&En7Y35JD=N]R83t0<W<5\^Z+`2ciQ!AO:'o7:]XTfJ<DCXNEIM*
+86(6kTT*%urXu5oc4CYC<8jl;J'J$'=Y13d6rd)&Zq('+Wu"#iePULkDG)X7'k[\R
+FC%KgP?8A3"]^,S@"6fYnnEcG<Et_\V"/4f,./hf;rmueI&_BoPu$Z8WZ7I18$,E5
+FSTHnj"Qg!l]UJ]RLM<Q;ud!17WQO2c<9EmaXj/pFh_AHf3-lQBi0Oj,nhkHp5^u%
+bjQJ7gsVNdRRa1fD1t`G2N:Gm1E#9uV43_Wk$9Jh-`(OZhfa%?9ktu?Qu+b2RG?MA
+gmLrd;u3$XLOkk?-hP!?r]Madd!`<*SH]5:\1b.RTrO(*=;@]p6HZ.@$VHqT.uV:H
+`?iY_%bIWD4+*MH$"M&PVluljV(k^9k,#%lC7(;9XomshWiBf;R]$R'2O=S]ZuWIO
+Z-(Lu/kNAR`[U8K%+VkKb%Tk99T.-n.Bi$7!]"XSP8,<7XGWsT.09-e'EnM.L8r>k
+0T;dK!WIV"~>
+endstream
+endobj
+18 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F6 8 0 R
+/F12 11 0 R
+>>
+/ProcSet 13 0 R
+>>
+/Contents 19 0 R
+/Rotate 90
+/Thumb 20 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+19 0 obj
+<<
+/Length 766
+>>
+stream
+BT
+0 Tr
+0 g
+/F6 1 Tf
+0 10.08 -10.08 0 66.115 99.485 Tm
+0.0013 Tc
+0 Tw
+(If the library is shared, it is not possible to predict when the changed formats become available to other)Tj
+0 -1.1905 Td
+0.003 Tc
+(users on the network. The reason is that formats are held in memory where space permits.)Tj
+0 -1.8095 Td
+0.0029 Tc
+(If multiple libraries are used, the first parameter \(that is, file name\) can be qualified by the name of the)Tj
+0 -1.1905 Td
+0.0022 Tc
+(library. In this case, the window format name must be stored in the same library, for example)Tj
+/F12 1 Tf
+0 -1.4286 Td
+-0.005 Tc
+(Make window from file)Tj
+12.5 0 Td
+-0.005 Tc
+( {Library1.File1/MyWindow})Tj
+-12.5 -1.2619 Td
+-0.0049 Tc
+(; MyWindow must be stored in Library1)Tj
+ET
+
+endstream
+endobj
+20 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 21 0 R
+/BitsPerComponent 8
+/Length 178
+>>
+stream
+J3Vsg3$]7K#D>EP:q1$o*=mro@So+\<\5,H7Uo<*jE<[.O?h\6q&G\l-^./6'"LuM
+=VuN[AlC^cenm@987tl3jS"!cS5<lu3Lp).(SXf>oQk(,SPQ1`C/m<k<ioH)<bk^H
+j`\=EYZP^B4!g3;B=(iZ<kDqOh/Bf.DHAorf'NuuJ,~>
+endstream
+endobj
+21 0 obj
+[ /Indexed /DeviceRGB 255 22 0 R ]
+endobj
+22 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 548
+>>
+stream
+J,g]_#S7%CJ:^&En7Y35JD=N]R83t0<W<5\^Z+`2ciQ!AO:'o7:]XTfJ<DCXNEIM*
+86(6kTT*%urXu5oc4CYC<8jl;J'J$'=Y13d6rd)&Zq('+Wu"#iePULkDG)X7'k[\R
+FC%KgP?8A3"]^,S@"6fYnnEcG<Et_\V"/4f,./hf;rmueI&_BoPu$Z8WZ7I18$,E5
+FSTHnj"Qg!l]UJ]RLM<Q;ud!17WQO2c<9EmaXj/pFh_AHf3-lQBi0Oj,nhkHp5^u%
+bjQJ7gsVNdRRa1fD1t`G2N:Gm1E#9uV43_Wk$9Jh-`(OZhfa%?9ktu?Qu+b2RG?MA
+gmLrd;u3$XLOkk?-hP!?r]Madd!`<*SH]5:\1b.RTrO(*=;@]p6HZ.@$VHqT.uV:H
+`?iY_%bIWD4+*MH$"M&PVluljV(k^9k,#%lC7(;9XomshWiBf;R]$R'2O=S]ZuWIO
+Z-(Lu/kNAR`[U8K%+VkKb%Tk99T.-n.Bi$7!]"XSP8,<7XGWsT.09-e'EnM.L8r>k
+0T;dK!WIV"~>
+endstream
+endobj
+xref
+0 23
+0000000000 65535 f 
+0000000015 00000 n 
+0000000081 00000 n 
+0000000121 00000 n 
+0000000170 00000 n 
+0000000330 00000 n 
+0000000417 00000 n 
+0000000545 00000 n 
+0000001941 00000 n 
+0000002066 00000 n 
+0000002192 00000 n 
+0000002318 00000 n 
+0000002441 00000 n 
+0000002573 00000 n 
+0000002620 00000 n 
+0000004895 00000 n 
+0000005278 00000 n 
+0000005329 00000 n 
+0000005967 00000 n 
+0000006150 00000 n 
+0000006968 00000 n 
+0000007296 00000 n 
+0000007347 00000 n 
+trailer
+<<
+/Size 23
+/Root 3 0 R
+/Info 2 0 R
+>>
+startxref
+7985
+%%EOF

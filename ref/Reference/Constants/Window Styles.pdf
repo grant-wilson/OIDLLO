@@ -1,0 +1,444 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
+>>
+endobj
+2 0 obj
+<<
+/Producer (PyPDF2)
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F4 5 0 R
+/F6 7 0 R
+>>
+/ProcSet 8 0 R
+>>
+/Annots 9 0 R
+/Contents 17 0 R
+/Rotate 90
+/Thumb 18 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F4
+/BaseFont /Helvetica-Bold
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Type /Encoding
+/Differences [ 0 /grave /acute /circumflex /tilde /macron /breve /dotaccent /dieresis /ring /cedilla /hungarumlaut /ogonek /caron /dotlessi 39 /quotesingle 96 /grave 127 /bullet /bullet /bullet /quotesinglbase /florin /quotedblbase /ellipsis /dagger /daggerdbl /circumflex /perthousand /Scaron /guilsinglleft /OE /bullet /bullet /bullet /bullet /quoteleft /quoteright /quotedblleft /quotedblright /bullet /endash /emdash /tilde /trademark /scaron /guilsinglright /oe /bullet /bullet /Ydieresis /space 164 /currency 166 /brokenbar 168 /dieresis /copyright /ordfeminine 172 /logicalnot /hyphen /registered /macron /degree /plusminus /twosuperior /threesuperior /acute /mu 183 /periodcentered /cedilla /onesuperior /ordmasculine 188 /onequarter /onehalf /threequarters 192 /Agrave /Aacute /Acircumflex /Atilde /Adieresis /Aring /AE /Ccedilla /Egrave /Eacute /Ecircumflex /Edieresis /Igrave /Iacute /Icircumflex /Idieresis /Eth /Ntilde /Ograve /Oacute /Ocircumflex /Otilde /Odieresis /multiply /Oslash /Ugrave /Uacute /Ucircumflex /Udieresis /Yacute /Thorn /germandbls /agrave /aacute /acircumflex /atilde /adieresis /aring /ae /ccedilla /egrave /eacute /ecircumflex /edieresis /igrave /iacute /icircumflex /idieresis /eth /ntilde /ograve /oacute /ocircumflex /otilde /odieresis /divide /oslash /ugrave /uacute /ucircumflex /udieresis /yacute /thorn /ydieresis ]
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F6
+/BaseFont /Times-Roman
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+8 0 obj
+[ /PDF /Text /ImageB /ImageC ]
+endobj
+9 0 obj
+[ 10 0 R ]
+endobj
+10 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 102 314 92 338 ]
+/Border [ 0 0 0 ]
+/Dest [ 11 0 R /Fit ]
+>>
+endobj
+11 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F4 5 0 R
+/F6 7 0 R
+/F10 12 0 R
+>>
+/ProcSet 8 0 R
+>>
+/Contents 13 0 R
+/Rotate 90
+/Thumb 14 0 R
+/MediaBox [ 0 0 421 595 ]
+>>
+endobj
+12 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F10
+/BaseFont /Times-Bold
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+13 0 obj
+<<
+/Length 2753
+>>
+stream
+0 G
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F4 1 Tf
+0 18 -18 0 81.715 57.005 Tm
+0.0038 Tc
+0 Tw
+(Window Header)Tj
+/F6 1 Tf
+0 10.08 -10.08 0 101.875 99.485 Tm
+0 Tc
+(Notation)Tj
+5.619 0 Td
+-0.0046 Tc
+([$root.$libs.LIBRARYNAME.])Tj
+0 -1.2143 Td
+-0.0032 Tc
+($windows.WINDOWNAME.$head.)Tj
+/F10 1 Tf
+14.5 0 Td
+0 Tc
+(Attribute)Tj
+/F6 1 Tf
+-20.119 -1.8095 Td
+(Attribute)Tj
+5.619 0 Td
+0.0016 Tc
+(a window format header attribute)Tj
+-5.619 -1.8095 Td
+0.0005 Tc
+(A window header stores the complete definition of a window: the window title, its size and position,)Tj
+0 -1.1905 Td
+0.002 Tc
+(whether it has a close box, and so on. Attributes)Tj
+19.2857 0 Td
+0.0061 Tc
+( that return a measurement are normally in pixels.)Tj
+/F10 1 Tf
+-19.2857 -1.5238 Td
+0 Tc
+(Attribute)Tj
+6.6429 0 Td
+(Can assign)Tj
+6.0238 0 Td
+(Description)Tj
+/F6 1 Tf
+-12.6667 -1.1667 Td
+($title)Tj
+8.6667 0 Td
+(YES)Tj
+4 0 Td
+(window title)Tj
+-12.6667 -1.1905 Td
+($top)Tj
+8.6667 0 Td
+(YES)Tj
+4 0 Td
+-0.0024 Tc
+(position of the top edge of the window)Tj
+-12.6667 -1.1905 Td
+0 Tc
+($left)Tj
+8.6667 0 Td
+(YES)Tj
+4 0 Td
+-0.0026 Tc
+(position of the left edge of the window)Tj
+-12.6667 -1.1905 Td
+0.0079 Tc
+($height)Tj
+8.6667 0 Td
+0 Tc
+(YES)Tj
+4 0 Td
+(heig)Tj
+1.7381 0 Td
+(ht of the window in pixels)Tj
+-14.4048 -1.1905 Td
+($width)Tj
+8.6667 0 Td
+(YES)Tj
+4 0 Td
+(width of the window in pixels)Tj
+-12.6667 -1.1905 Td
+-0.0111 Tc
+($style)Tj
+8.6667 0 Td
+0 Tc
+(YES)Tj
+4 0 Td
+(window style: kTitle, kDialog, kSimple, kNoframe, or kPalette)Tj
+-12.6667 -1.1905 Td
+-0.0128 Tc
+($closebox)Tj
+8.6667 0 Td
+0 Tc
+(YES)Tj
+4 0 Td
+(true if the window has a close box \(Mac\) or Control-menu box \(Windows\))Tj
+-12.6667 -1.1905 Td
+-0.0113 Tc
+($growbox)Tj
+8.6667 0 Td
+0 Tc
+(YES)Tj
+4 0 Td
+(true if the window has a grow box \(Mac\) or grow border \(Windows\))Tj
+-12.6667 -1.1905 Td
+-0.0113 Tc
+($zoombox)Tj
+8.6667 0 Td
+0 Tc
+(YES)Tj
+4 0 Td
+(true if the window has a zoom box \(Mac\) or maximize box \(Windows\))Tj
+-12.6667 -1.1905 Td
+($minimizebox)Tj
+8.6667 0 Td
+(YES)Tj
+4 0 Td
+(true if t)Tj
+2.9762 0 Td
+0.002 Tc
+(he window has a minimize box)Tj
+-15.6429 -1.1905 Td
+0 Tc
+($horzscroll)Tj
+8.6667 0 Td
+(YES)Tj
+4 0 Td
+0.0034 Tc
+(true if the window has a horizontal scroll bar)Tj
+-12.6667 -1.1905 Td
+0 Tc
+($vertscroll)Tj
+8.6667 0 Td
+(YES)Tj
+4 0 Td
+0.0021 Tc
+(true if the window has a vertical scroll bar)Tj
+-12.6667 -1.1905 Td
+0 Tc
+($showcommands)Tj
+8.6667 0 Td
+(YES)Tj
+4 0 Td
+(true if the window has show commands menu enabled)Tj
+-12.6667 -1.1905 Td
+($clickbehind)Tj
+8.6667 0 Td
+(YES)Tj
+4 0 Td
+(true if the window allows clicks behind)Tj
+ET
+
+endstream
+endobj
+14 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 15 0 R
+/BitsPerComponent 8
+/Length 374
+>>
+stream
+J,g]g3$]7K#D>EP:q/Ub!<7jC@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?=!eho:6^*cjijRr%$Pg1XtRFMq"6_I-;1q9pP.7]3D.T;e3rg=Ft<Tk0b
+`=BRMYL2RA]%*+W;6!#6G.UJ7@;_rFk`fkZL?i6[=KbePZsr-9Q/Ctr3j'8*LQ>g3
+'HCC*j^X2/-eJi.2G'1W829kmIJ38[\kI/_S5,5YS'FF-;se0Y9qp7_n5e@E:D((R
+@:K'rNph<He7:$hm:R5pa,KIGnP3.<-(DI4\=*f5,#unN8@p^Ym^CZaj7m8M?H6^%
+cL^W*49&X]gTgM=r]4thPO"WkIXb_>j:2*=J,~>
+endstream
+endobj
+15 0 obj
+[ /Indexed /DeviceRGB 255 16 0 R ]
+endobj
+16 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 548
+>>
+stream
+J,g]_#S7%CJ:^&En7Y35JD=N]R83t0<W<5\^Z+`2ciQ!AO:'o7:]XTfJ<DCXNEIM*
+86(6kTT*%urXu5oc4CYC<8jl;J'J$'=Y13d6rd)&Zq('+Wu"#iePULkDG)X7'k[\R
+FC%KgP?8A3"]^,S@"6fYnnEcG<Et_\V"/4f,./hf;rmueI&_BoPu$Z8WZ7I18$,E5
+FSTHnj"Qg!l]UJ]RLM<Q;ud!17WQO2c<9EmaXj/pFh_AHf3-lQBi0Oj,nhkHp5^u%
+bjQJ7gsVNdRRa1fD1t`G2N:Gm1E#9uV43_Wk$9Jh-`(OZhfa%?9ktu?Qu+b2RG?MA
+gmLrd;u3$XLOkk?-hP!?r]Madd!`<*SH]5:\1b.RTrO(*=;@]p6HZ.@$VHqT.uV:H
+`?iY_%bIWD4+*MH$"M&PVluljV(k^9k,#%lC7(;9XomshWiBf;R]$R'2O=S]ZuWIO
+Z-(Lu/kNAR`[U8K%+VkKb%Tk99T.-n.Bi$7!]"XSP8,<7XGWsT.09-e'EnM.L8r>k
+0T;dK!WIV"~>
+endstream
+endobj
+17 0 obj
+<<
+/Length 785
+>>
+stream
+0 G
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F4 1 Tf
+0 18 -18 0 81.715 57.005 Tm
+0 Tc
+0 Tw
+(Window Styles)Tj
+/F6 1 Tf
+0 10.08 -10.08 0 101.875 99.485 Tm
+-0.0032 Tc
+(A window can be one of a number of window styles \()Tj
+1 0 0 rg
+21.3095 0 Td
+-0.0111 Tc
+($style)Tj
+0 g
+2.3333 0 Td
+0 Tc
+(\):)Tj
+ET
+1 0 0 rg
+103.075 314.285 m
+103.075 337.565 l
+103.315 337.565 l
+103.315 314.285 l
+f*
+BT
+0 g
+0 10.08 -10.08 0 116.995 99.485 Tm
+(kTitle)Tj
+9.1429 0 Td
+(title frame)Tj
+-9.1429 -1.1905 Td
+(kDialog)Tj
+9.1429 0 Td
+(dialog frame)Tj
+-9.1429 -1.1905 Td
+(kSimple)Tj
+9.1429 0 Td
+(simple frame)Tj
+-9.1429 -1.1905 Td
+(kNoframe)Tj
+9.1429 0 Td
+(no frame)Tj
+-9.1429 -1.1905 Td
+(kPalette)Tj
+9.1429 0 Td
+(palette)Tj
+ET
+
+endstream
+endobj
+18 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 19 0 R
+/BitsPerComponent 8
+/Length 297
+>>
+stream
+J,g]g3$]7K#D>EP:q/Ub!<7jC@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?=!eho:6^*cjijS!F?S5/6'WZ0rU5EsGB'Y+omNDH(oC)&dojmuQK:[(em
+]j?h*Ls[Er.a9_'@'`RE(7C/bGnlq'XcY\Nc<GG':asp3V*ac)^XfVK/01c!L;Vbc
+336ArnVs%!0)6r&5:IAkA`B,Je4VfmVW]<%/KU'>T?q=/\uaJh0<WH610Z;adi5a7
+mP-f)54]/r_=0-4c6jEfa+;"`+9~>
+endstream
+endobj
+19 0 obj
+[ /Indexed /DeviceRGB 255 20 0 R ]
+endobj
+20 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 548
+>>
+stream
+J,g]_#S7%CJ:^&En7Y35JD=N]R83t0<W<5\^Z+`2ciQ!AO:'o7:]XTfJ<DCXNEIM*
+86(6kTT*%urXu5oc4CYC<8jl;J'J$'=Y13d6rd)&Zq('+Wu"#iePULkDG)X7'k[\R
+FC%KgP?8A3"]^,S@"6fYnnEcG<Et_\V"/4f,./hf;rmueI&_BoPu$Z8WZ7I18$,E5
+FSTHnj"Qg!l]UJ]RLM<Q;ud!17WQO2c<9EmaXj/pFh_AHf3-lQBi0Oj,nhkHp5^u%
+bjQJ7gsVNdRRa1fD1t`G2N:Gm1E#9uV43_Wk$9Jh-`(OZhfa%?9ktu?Qu+b2RG?MA
+gmLrd;u3$XLOkk?-hP!?r]Madd!`<*SH]5:\1b.RTrO(*=;@]p6HZ.@$VHqT.uV:H
+`?iY_%bIWD4+*MH$"M&PVluljV(k^9k,#%lC7(;9XomshWiBf;R]$R'2O=S]ZuWIO
+Z-(Lu/kNAR`[U8K%+VkKb%Tk99T.-n.Bi$7!]"XSP8,<7XGWsT.09-e'EnM.L8r>k
+0T;dK!WIV"~>
+endstream
+endobj
+xref
+0 21
+0000000000 65535 f 
+0000000015 00000 n 
+0000000074 00000 n 
+0000000114 00000 n 
+0000000163 00000 n 
+0000000356 00000 n 
+0000000484 00000 n 
+0000001880 00000 n 
+0000002005 00000 n 
+0000002051 00000 n 
+0000002077 00000 n 
+0000002192 00000 n 
+0000002370 00000 n 
+0000002496 00000 n 
+0000005302 00000 n 
+0000005826 00000 n 
+0000005877 00000 n 
+0000006515 00000 n 
+0000007352 00000 n 
+0000007799 00000 n 
+0000007850 00000 n 
+trailer
+<<
+/Size 21
+/Root 3 0 R
+/Info 2 0 R
+>>
+startxref
+8488
+%%EOF

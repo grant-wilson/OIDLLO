@@ -1,0 +1,1158 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Type /Pages
+/Count 2
+/Kids [ 4 0 R 14 0 R ]
+>>
+endobj
+2 0 obj
+<<
+/Producer (PyPDF2)
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F4 5 0 R
+/F6 7 0 R
+/F10 8 0 R
+>>
+/ProcSet 9 0 R
+>>
+/Contents 10 0 R
+/Rotate 90
+/Thumb 11 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F4
+/BaseFont /Helvetica-Bold
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Type /Encoding
+/Differences [ 0 /grave /acute /circumflex /tilde /macron /breve /dotaccent /dieresis /ring /cedilla /hungarumlaut /ogonek /caron /dotlessi 39 /quotesingle 96 /grave 127 /bullet /bullet /bullet /quotesinglbase /florin /quotedblbase /ellipsis /dagger /daggerdbl /circumflex /perthousand /Scaron /guilsinglleft /OE /bullet /bullet /bullet /bullet /quoteleft /quoteright /quotedblleft /quotedblright /bullet /endash /emdash /tilde /trademark /scaron /guilsinglright /oe /bullet /bullet /Ydieresis /space 164 /currency 166 /brokenbar 168 /dieresis /copyright /ordfeminine 172 /logicalnot /hyphen /registered /macron /degree /plusminus /twosuperior /threesuperior /acute /mu 183 /periodcentered /cedilla /onesuperior /ordmasculine 188 /onequarter /onehalf /threequarters 192 /Agrave /Aacute /Acircumflex /Atilde /Adieresis /Aring /AE /Ccedilla /Egrave /Eacute /Ecircumflex /Edieresis /Igrave /Iacute /Icircumflex /Idieresis /Eth /Ntilde /Ograve /Oacute /Ocircumflex /Otilde /Odieresis /multiply /Oslash /Ugrave /Uacute /Ucircumflex /Udieresis /Yacute /Thorn /germandbls /agrave /aacute /acircumflex /atilde /adieresis /aring /ae /ccedilla /egrave /eacute /ecircumflex /edieresis /igrave /iacute /icircumflex /idieresis /eth /ntilde /ograve /oacute /ocircumflex /otilde /odieresis /divide /oslash /ugrave /uacute /ucircumflex /udieresis /yacute /thorn /ydieresis ]
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F6
+/BaseFont /Times-Roman
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+8 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F10
+/BaseFont /Times-Bold
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+9 0 obj
+[ /PDF /Text /ImageB /ImageC ]
+endobj
+10 0 obj
+<<
+/Length 2903
+>>
+stream
+0 G
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F4 1 Tf
+0 18 -18 0 81.715 57.005 Tm
+0.0012 Tc
+0 Tw
+(Common Graph Objects and Attributes)Tj
+/F6 1 Tf
+0 10.08 -10.08 0 101.875 99.485 Tm
+0.002 Tc
+(The following objects appear in all graph types. The common graph attributes which begin "$a_" define the)Tj
+0 -1.1905 Td
+0 Tc
+(appearance of the common graph objects.)Tj
+/F10 1 Tf
+0 -1.5238 Td
+(Object)Tj
+9.4524 0 Td
+(Can assign)Tj
+6.0238 0 Td
+(Class)Tj
+3.5 0 Td
+(Description)Tj
+/F6 1 Tf
+-18.9762 -1.1667 Td
+($background)Tj
+11.2619 0 Td
+(YES)Tj
+4.2143 0 Td
+(area)Tj
+3.5 0 Td
+(background of a graph)Tj
+-18.9762 -1.1905 Td
+($frame)Tj
+11.2619 0 Td
+(YES)Tj
+4.2143 0 Td
+(area)Tj
+3.5 0 Td
+0.007 Tc
+(graph frame)Tj
+-18.9762 -1.1905 Td
+-0.0089 Tc
+($footnote)Tj
+11.2619 0 Td
+0 Tc
+(YES)Tj
+4.2143 0 Td
+(text)Tj
+3.5 0 Td
+-0.0057 Tc
+(footnote label)Tj
+-18.9762 -1.1905 Td
+0 Tc
+($subtitle)Tj
+11.2619 0 Td
+(YES)Tj
+4.2143 0 Td
+(text)Tj
+3.5 0 Td
+(subtitle label)Tj
+-18.9762 -1.1905 Td
+($title)Tj
+11.2619 0 Td
+(YES)Tj
+4.2143 0 Td
+(text)Tj
+3.5 0 Td
+(title label)Tj
+-18.9762 -1.1905 Td
+($legend)Tj
+11.2619 0 Td
+(YES)Tj
+4.2143 0 Td
+(area)Tj
+3.5 0 Td
+(legend area)Tj
+-18.9762 -1.1905 Td
+($legendline)Tj
+11.2619 0 Td
+(YES)Tj
+4.2143 0 Td
+(line)Tj
+3.5 0 Td
+(legend line)Tj
+-18.9762 -1.1905 Td
+0.0041 Tc
+($legendmarker)Tj
+11.2619 0 Td
+0 Tc
+(YES)Tj
+4.2143 0 Td
+(area)Tj
+3.5 0 Td
+(legend)Tj
+2.6667 0 Td
+0.0101 Tc
+( marker)Tj
+-21.6429 -1.1905 Td
+0 Tc
+($legendtext)Tj
+11.2619 0 Td
+(YES)Tj
+4.2143 0 Td
+(text)Tj
+3.5 0 Td
+(legend text)Tj
+/F10 1 Tf
+-18.9762 -1.2143 Td
+(Attribute)Tj
+9.4524 0 Td
+(Can assign)Tj
+6.0238 0 Td
+(Description)Tj
+/F6 1 Tf
+-15.4762 -1.1667 Td
+($a_areacolor_none)Tj
+11.2619 0 Td
+(YES)Tj
+4.2143 0 Td
+0.0079 Tc
+(makes an area transparent)Tj
+-15.4762 -1.1905 Td
+0.0069 Tc
+($a_areapattern)Tj
+11.2619 0 Td
+0 Tc
+(YES)Tj
+4.2143 0 Td
+0.0052 Tc
+(applies a pattern to an area, eg, horizontal, vertical, diagonal, etc.)Tj
+-15.4762 -1.1905 Td
+0 Tc
+($a_areasfx_wash)Tj
+11.2619 0 Td
+(YES)Tj
+4.2143 0 Td
+(applies a wash special effect to an area)Tj
+-15.4762 -1.1905 Td
+($a_areasfx_picture)Tj
+11.2619 0 Td
+(YES)Tj
+4.2143 0 Td
+(applies a picture special effect to an area)Tj
+-15.4762 -1.1905 Td
+($a_fontalign)Tj
+11.2619 0 Td
+(YES)Tj
+4.2143 0 Td
+0.0024 Tc
+(aligns the text left, right, center, or justified relative to bounding box)Tj
+-15.4762 -1.1905 Td
+0 Tc
+($a_fontcolor_none)Tj
+11.2619 0 Td
+(YES)Tj
+4.2143 0 Td
+0.0022 Tc
+(makes a text object transparent)Tj
+-15.4762 -1.1905 Td
+0 Tc
+($a_fontname)Tj
+11.2619 0 Td
+(YES)Tj
+4.2143 0 Td
+(select a f)Tj
+3.5238 0 Td
+-0.0035 Tc
+(ont to use for text objects)Tj
+-19 -1.1905 Td
+0 Tc
+($a_fontorient)Tj
+11.2619 0 Td
+(YES)Tj
+4.2143 0 Td
+(sets the font orientation for text objects)Tj
+ET
+
+endstream
+endobj
+11 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 12 0 R
+/BitsPerComponent 8
+/Length 400
+>>
+stream
+J,g]g3$]7K#D>EP:q/Ub!<7jC@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?=!eho:6^*cjijS"!dTMK.jM;7697XS)_<*EiSRn9F!V\<g@;Pt2,:2<ju
+j_hb;YZL0k)RWVj(9>Aff"-R@NG"P^/lN.K_UB'g7B#s<N<Y;.]%sSKHbJFH(p[Ue
+<D5"T<K5$mj#=V?-MopBA9"$:[MI\F[:Sa6CkcsrV:.r@e0qItpN`e(2)BZP""0#.
+>-)l2Y01Sshf%p;H3@/PIcAN?[N7?l_p=Y<GYpV0.m\Qkp1\^8ID4*mjQL\JMu?;H
+O76a=\Sij^Q/LtDI!r`\]-ZY;rZn$ffCSM34R`HN!B<n#IfhU-A/,9aOD4uLTHF~>
+endstream
+endobj
+12 0 obj
+[ /Indexed /DeviceRGB 255 13 0 R ]
+endobj
+13 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 548
+>>
+stream
+J,g]_#S7%CJ:^&En7Y35JD=N]R83t0<W<5\^Z+`2ciQ!AO:'o7:]XTfJ<DCXNEIM*
+86(6kTT*%urXu5oc4CYC<8jl;J'J$'=Y13d6rd)&Zq('+Wu"#iePULkDG)X7'k[\R
+FC%KgP?8A3"]^,S@"6fYnnEcG<Et_\V"/4f,./hf;rmueI&_BoPu$Z8WZ7I18$,E5
+FSTHnj"Qg!l]UJ]RLM<Q;ud!17WQO2c<9EmaXj/pFh_AHf3-lQBi0Oj,nhkHp5^u%
+bjQJ7gsVNdRRa1fD1t`G2N:Gm1E#9uV43_Wk$9Jh-`(OZhfa%?9ktu?Qu+b2RG?MA
+gmLrd;u3$XLOkk?-hP!?r]Madd!`<*SH]5:\1b.RTrO(*=;@]p6HZ.@$VHqT.uV:H
+`?iY_%bIWD4+*MH$"M&PVluljV(k^9k,#%lC7(;9XomshWiBf;R]$R'2O=S]ZuWIO
+Z-(Lu/kNAR`[U8K%+VkKb%Tk99T.-n.Bi$7!]"XSP8,<7XGWsT.09-e'EnM.L8r>k
+0T;dK!WIV"~>
+endstream
+endobj
+14 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F6 7 0 R
+/F10 8 0 R
+>>
+/ProcSet 9 0 R
+>>
+/Annots 15 0 R
+/Contents 26 0 R
+/Rotate 90
+/Thumb 27 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+15 0 obj
+[ 16 0 R 17 0 R 18 0 R 19 0 R 20 0 R 21 0 R 22 0 R 23 0 R 24 0 R 25 0 R ]
+endobj
+16 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 82 475 92 520 ]
+/Border [ 0 0 0 ]
+/Dest [ null /FitR -35 -4 463 599 ]
+>>
+endobj
+17 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 92 252 105 307 ]
+/Border [ 0 0 0 ]
+/Dest [ null /FitR -35 -4 463 599 ]
+>>
+endobj
+18 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 91 310 104 362 ]
+/Border [ 0 0 0 ]
+/Dest [ null /FitR -35 -4 463 599 ]
+>>
+endobj
+19 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 90 364 106 420 ]
+/Border [ 0 0 0 ]
+/Dest [ null /FitR -35 -4 463 599 ]
+>>
+endobj
+20 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 91 420 104 469 ]
+/Border [ 0 0 0 ]
+/Dest [ null /FitR -35 -4 463 599 ]
+>>
+endobj
+21 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 91 470 107 537 ]
+/Border [ 0 0 0 ]
+/Dest [ null /FitR -35 -4 463 599 ]
+>>
+endobj
+22 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 119 250 165 539 ]
+/Border [ 0 0 0 ]
+/Dest [ null /FitR -35 -4 463 599 ]
+>>
+endobj
+23 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 178 252 237 503 ]
+/Border [ 0 0 0 ]
+/Dest [ null /FitR -35 -4 463 599 ]
+>>
+endobj
+24 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 238 251 276 548 ]
+/Border [ 0 0 0 ]
+/Dest [ null /FitR -35 -4 463 599 ]
+>>
+endobj
+25 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 280 245 312 482 ]
+/Border [ 0 0 0 ]
+/Dest [ null /FitR -35 -4 463 599 ]
+>>
+endobj
+26 0 obj
+<<
+/Length 8843
+>>
+stream
+0 G
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F6 1 Tf
+0 10.08 -10.08 0 66.115 99.485 Tm
+0 Tc
+0 Tw
+($a_fontsize)Tj
+11.2619 0 Td
+(YES)Tj
+4.2143 0 Td
+-0.0031 Tc
+(font size  for text objects)Tj
+-15.4762 -1.1905 Td
+-0.0057 Tc
+($a_fontstyle)Tj
+11.2619 0 Td
+0 Tc
+(YES)Tj
+4.2143 0 Td
+-0.0015 Tc
+(selects a font style \(underline, bold, etc.\) for text objects)Tj
+-15.4762 -1.1905 Td
+0.0041 Tc
+($a_graph_preset)Tj
+11.2619 0 Td
+0 Tc
+(YES)Tj
+4.2143 0 Td
+0.0026 Tc
+(sets the graph major and minor type; Major types are: )Tj
+1 0 0 rg
+21.8571 0 Td
+0 Tc
+(kGraph3D)Tj
+0 g
+4.2619 0 Td
+(,)Tj
+ET
+1 0 0 rg
+91.315 475.805 0.24 42.72 re
+f*
+BT
+0 10.08 -10.08 0 102.115 255.485 Tm
+0.0064 Tc
+(kGraphArea)Tj
+0 g
+5 0 Td
+0 Tc
+(, )Tj
+1 0 0 rg
+0.5238 0 Td
+0.0054 Tc
+(kGraphBars)Tj
+ET
+103.315 255.485 0.24 50.16 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 102.115 360.365 Tm
+0 Tc
+(, )Tj
+1 0 0 rg
+0.5238 0 Td
+(kGraphLines)Tj
+ET
+103.315 311.165 0.24 48.96 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 102.115 418.685 Tm
+(, )Tj
+1 0 0 rg
+0.5238 0 Td
+(kGraphPie)Tj
+ET
+103.315 365.645 0.24 52.8 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 102.115 467.405 Tm
+(, )Tj
+1 0 0 rg
+0.5238 0 Td
+(kGraphSpecial)Tj
+ET
+103.315 423.965 0.24 43.2 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 102.115 532.9251 Tm
+(.)Tj
+ET
+1 0 0 rg
+103.315 472.685 0.24 60 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 114.115 255.485 Tm
+0.0013 Tc
+(The following minor types are available for the kGraph3D major)Tj
+0 -1.1905 Td
+0 Tc
+(type: )Tj
+1 0 0 rg
+2.2143 0 Td
+(k3DBars)Tj
+0 g
+3.5476 0 Td
+(, )Tj
+1 0 0 rg
+0.5238 0 Td
+-0.0079 Tc
+(k3DCube)Tj
+ET
+127.315 277.805 0.24 35.52 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 126.115 357.005 Tm
+0 Tc
+(, )Tj
+1 0 0 rg
+0.5238 0 Td
+(k3DCutCorner)Tj
+ET
+127.315 318.845 0.24 37.92 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 126.115 422.525 Tm
+(, )Tj
+1 0 0 rg
+0.5238 0 Td
+(k3DDiamond)Tj
+ET
+127.315 362.285 0.24 60 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 126.115 482.765 Tm
+(,)Tj
+ET
+1 0 0 rg
+127.315 427.805 0.24 54.72 re
+f*
+BT
+0 10.08 -10.08 0 138.115 255.485 Tm
+(k3DOctagon)Tj
+0 g
+5.0952 0 Td
+(, )Tj
+1 0 0 rg
+0.5238 0 Td
+(k3DPyramid)Tj
+ET
+139.315 255.485 0.24 51.12 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 138.115 363.485 Tm
+(, )Tj
+1 0 0 rg
+0.5238 0 Td
+(k3DSquare)Tj
+ET
+139.315 312.125 0.24 51.12 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 138.115 414.125 Tm
+(, )Tj
+1 0 0 rg
+0.5238 0 Td
+-0.0086 Tc
+(k3DRowArea)Tj
+ET
+139.315 368.765 0.24 45.12 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 138.115 474.605 Tm
+0 Tc
+(, )Tj
+1 0 0 rg
+0.5238 0 Td
+-0.0097 Tc
+(k3DRowLine)Tj
+ET
+139.315 419.405 0.24 54.96 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 138.115 533.885 Tm
+0 Tc
+(,)Tj
+ET
+1 0 0 rg
+139.315 479.885 0.24 53.76 re
+f*
+BT
+0 10.08 -10.08 0 150.115 255.485 Tm
+-0.0115 Tc
+(k3DRowStep)Tj
+0 g
+5.2857 0 Td
+0 Tc
+(, )Tj
+1 0 0 rg
+0.5238 0 Td
+(k3DColArea)Tj
+ET
+151.315 255.485 0.24 53.04 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 150.115 365.405 Tm
+(, )Tj
+1 0 0 rg
+0.5238 0 Td
+(k3DColLine)Tj
+ET
+151.315 314.045 0.24 51.12 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 150.115 420.845 Tm
+(, )Tj
+1 0 0 rg
+0.5238 0 Td
+(k3DColStep)Tj
+ET
+151.315 370.685 0.24 49.92 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 150.115 475.565 Tm
+(,)Tj
+ET
+1 0 0 rg
+151.315 426.125 0.24 49.2 re
+f*
+BT
+0 10.08 -10.08 0 162.115 255.485 Tm
+-0.0104 Tc
+(k3DHoneycombSurface)Tj
+0 g
+9.4762 0 Td
+0 Tc
+(, )Tj
+1 0 0 rg
+0.5238 0 Td
+-0.0055 Tc
+(k3DModelSurface)Tj
+ET
+163.315 255.485 0.24 95.28 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 162.115 429.965 Tm
+0 Tc
+(, )Tj
+1 0 0 rg
+0.5238 0 Td
+(k3DSurface)Tj
+ET
+163.315 356.285 0.24 73.44 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 162.115 483.005 Tm
+(, )Tj
+1 0 0 rg
+0.5238 0 Td
+(k3DScatter)Tj
+ET
+163.315 435.245 0.24 47.52 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 162.115 533.645 Tm
+(.)Tj
+ET
+1 0 0 rg
+163.315 488.285 0.24 45.12 re
+f*
+BT
+0 g
+/F10 1 Tf
+0 10.08 -10.08 0 174.355 255.485 Tm
+0.0013 Tc
+(Minor types available for the kGraphArea:)Tj
+/F6 1 Tf
+18.5238 0 Td
+0.0078 Tc
+( kGraphBars, and)Tj
+-18.5238 -1.1905 Td
+0 Tc
+(kGraphLines major types: )Tj
+1 0 0 rg
+10.7143 0 Td
+-0.0079 Tc
+(kAbsolute)Tj
+0 g
+4.0476 0 Td
+0 Tc
+(, )Tj
+1 0 0 rg
+0.5238 0 Td
+-0.0048 Tc
+(kAbsoluteDualY)Tj
+ET
+187.555 363.485 0.24 40.56 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 186.355 477.245 Tm
+0 Tc
+(,)Tj
+ET
+1 0 0 rg
+187.555 409.565 0.24 67.44 re
+f*
+BT
+0 10.08 -10.08 0 198.355 255.485 Tm
+-0.0048 Tc
+(kAbsoluteBiPolar)Tj
+0 g
+7.0952 0 Td
+0 Tc
+(, )Tj
+1 0 0 rg
+0.5238 0 Td
+-0.0036 Tc
+(kAbsoluteDualYBiPolar)Tj
+ET
+199.555 255.485 0.24 71.28 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 198.355 430.685 Tm
+0 Tc
+(, )Tj
+1 0 0 rg
+0.5238 0 Td
+(kStacked)Tj
+ET
+199.555 332.285 0.24 98.16 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 198.355 472.685 Tm
+(,)Tj
+ET
+1 0 0 rg
+199.555 435.965 0.24 36.48 re
+f*
+BT
+0 10.08 -10.08 0 210.355 255.485 Tm
+(kStackedDualY)Tj
+0 g
+6.3095 0 Td
+(, )Tj
+1 0 0 rg
+0.5238 0 Td
+(kStackedBiPolar)Tj
+ET
+211.555 255.485 0.24 63.36 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 210.355 391.805 Tm
+(, )Tj
+1 0 0 rg
+0.5238 0 Td
+(kStackedDualYBiPolar)Tj
+ET
+211.555 324.365 0.24 67.2 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 210.355 491.405 Tm
+(,)Tj
+ET
+1 0 0 rg
+211.555 397.085 0.24 94.08 re
+f*
+BT
+0 10.08 -10.08 0 222.355 255.485 Tm
+-0.0104 Tc
+(kSideBySide)Tj
+0 g
+5.119 0 Td
+0 Tc
+(, )Tj
+1 0 0 rg
+0.5238 0 Td
+-0.0069 Tc
+(kSideBySideDualY)Tj
+ET
+223.555 255.485 0.24 51.36 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 222.355 390.845 Tm
+0 Tc
+(, )Tj
+1 0 0 rg
+0.5238 0 Td
+-0.0066 Tc
+(kSideBySideBiPolar)Tj
+ET
+223.555 312.365 0.24 78.24 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 222.355 478.445 Tm
+0 Tc
+(,)Tj
+ET
+1 0 0 rg
+223.555 396.125 0.24 82.08 re
+f*
+BT
+0 10.08 -10.08 0 234.355 255.485 Tm
+-0.0051 Tc
+(kSideBySideDualYBiPolar)Tj
+0 g
+10.8333 0 Td
+0 Tc
+(, )Tj
+1 0 0 rg
+0.5238 0 Td
+(kPercent)Tj
+ET
+235.555 255.485 0.24 108.96 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 234.355 405.245 Tm
+(.)Tj
+ET
+1 0 0 rg
+235.555 369.965 0.24 35.04 re
+f*
+BT
+0 g
+/F10 1 Tf
+0 10.08 -10.08 0 246.595 255.485 Tm
+(Minor types available for the)Tj
+/F6 1 Tf
+12.4048 0 Td
+( )Tj
+/F10 1 Tf
+0.2619 0 Td
+(kGraphPie:)Tj
+/F6 1 Tf
+5.0714 0 Td
+( major type: )Tj
+1 0 0 rg
+5.0714 0 Td
+(kNormalPie)Tj
+0 g
+4.8333 0 Td
+(,)Tj
+ET
+1 0 0 rg
+247.795 485.405 0.24 48.48 re
+f*
+BT
+0 10.08 -10.08 0 258.595 255.485 Tm
+(kRingPie)Tj
+0 g
+3.7143 0 Td
+(, )Tj
+1 0 0 rg
+0.5238 0 Td
+(kMultiplePie)Tj
+ET
+259.795 255.485 0.24 37.2 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 258.595 350.765 Tm
+(, )Tj
+1 0 0 rg
+0.5238 0 Td
+(kMultipleRingPie)Tj
+ET
+259.795 298.205 0.24 52.32 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 258.595 428.285 Tm
+(, )Tj
+1 0 0 rg
+0.5238 0 Td
+(kPropMultiplePie)Tj
+ET
+259.795 356.045 0.24 72 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 258.595 505.085 Tm
+(,)Tj
+ET
+1 0 0 rg
+259.795 433.565 0.24 71.28 re
+f*
+BT
+0 10.08 -10.08 0 270.595 255.485 Tm
+(kPropMultipleRingPie)Tj
+0 g
+9.0476 0 Td
+(, )Tj
+1 0 0 rg
+0.5238 0 Td
+(kPieBar)Tj
+ET
+271.795 255.485 0.24 90.96 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 270.595 384.365 Tm
+(, )Tj
+1 0 0 rg
+0.5238 0 Td
+(kRingPieBar)Tj
+ET
+271.795 351.965 0.24 32.16 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 270.595 441.725 Tm
+(.)Tj
+ET
+1 0 0 rg
+271.795 389.645 m
+271.795 441.485 l
+272.035 441.485 l
+272.035 389.645 l
+f*
+BT
+0 g
+/F10 1 Tf
+0 10.08 -10.08 0 282.835 255.485 Tm
+(Minor types available for the)Tj
+/F6 1 Tf
+12.4048 0 Td
+( )Tj
+/F10 1 Tf
+0.2619 0 Td
+(kGraphSpecial:)Tj
+/F6 1 Tf
+6.8095 0 Td
+( major type:)Tj
+1 0 0 rg
+-19.4762 -1.1905 Td
+(kHistogram)Tj
+0 g
+4.7143 0 Td
+(, )Tj
+1 0 0 rg
+0.5238 0 Td
+(kSpectralMap)Tj
+ET
+296.035 255.485 0.24 47.28 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 294.835 364.925 Tm
+(, )Tj
+1 0 0 rg
+0.5238 0 Td
+(kScatter)Tj
+ET
+296.035 308.285 0.24 56.4 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 294.835 403.325 Tm
+(, )Tj
+1 0 0 rg
+0.5238 0 Td
+(kScatterDualY)Tj
+ET
+296.035 370.205 0.24 32.88 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 294.835 468.605 Tm
+(,)Tj
+ET
+1 0 0 rg
+296.035 408.605 m
+296.035 468.365 l
+296.275 468.365 l
+296.275 408.605 l
+f*
+BT
+0 10.08 -10.08 0 306.835 255.485 Tm
+-0.0069 Tc
+(kHighLowOpenClose)Tj
+0 g
+8.6667 0 Td
+0 Tc
+(, )Tj
+1 0 0 rg
+0.5238 0 Td
+-0.0052 Tc
+(kDualYHighLowOpenClose)Tj
+ET
+308.035 255.485 0.24 87.12 re
+f*
+308.035 348.125 m
+308.035 462.125 l
+308.275 462.125 l
+308.275 348.125 l
+f*
+BT
+0 g
+0 10.08 -10.08 0 318.835 99.485 Tm
+0 Tc
+($a_linecolor_none)Tj
+11.2619 0 Td
+(YES)Tj
+4.2143 0 Td
+0.0072 Tc
+(makes a line transparent)Tj
+-15.4762 -1.1905 Td
+0.0068 Tc
+($a_linepattern)Tj
+11.2619 0 Td
+0 Tc
+(YES)Tj
+4.2143 0 Td
+0.0048 Tc
+(set the pattern for a line, e.g. solid, dash, dot, dot and dash)Tj
+-15.4762 -1.1905 Td
+0 Tc
+($a_linewidth)Tj
+11.2619 0 Td
+(YES)Tj
+4.2143 0 Td
+0.0028 Tc
+(sets the width of a line in virtual coordinates)Tj
+ET
+
+endstream
+endobj
+27 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 28 0 R
+/BitsPerComponent 8
+/Length 451
+>>
+stream
+J,g]g3$]7K#D>EP:q/Ub!<7jC@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?:?iVtg*9k#o8]_6V+Ls7-)MBs$R3LeE1<4ZX!M'&Ef.T'r>8tA>F;l`p-
+c$$c;WlhBmkJ`Ims0Fn*[Q@c`OV=tAD)XPQf$.0n;6NsrguA-Z\)&MI>@lOU:oVAe
+fXh!(j!M.fCm`G3G6:.1@kN%.c(`[=R:`d-M?Y^sPdb<Q28*V.)\g?PC0MQ&[k!ul
+Bf%bC5)XP<d:5-4/gQ?2DW'=?gjW!?Qc8/^0R*q!qTF<PmrpP4N^H%dmd.BF*&^H0
+]WcH;](lSl__^ss]Xbdqa4K[;HbJuDI;1+,U((mciP0)bo`DpiqlG^V/u,YaV(b"C
+kJD0p.[`V"\h=K0:BW_D6]h-j&B%=#9*h5R9N;hHL_9W:J,~>
+endstream
+endobj
+28 0 obj
+[ /Indexed /DeviceRGB 255 29 0 R ]
+endobj
+29 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 548
+>>
+stream
+J,g]_#S7%CJ:^&En7Y35JD=N]R83t0<W<5\^Z+`2ciQ!AO:'o7:]XTfJ<DCXNEIM*
+86(6kTT*%urXu5oc4CYC<8jl;J'J$'=Y13d6rd)&Zq('+Wu"#iePULkDG)X7'k[\R
+FC%KgP?8A3"]^,S@"6fYnnEcG<Et_\V"/4f,./hf;rmueI&_BoPu$Z8WZ7I18$,E5
+FSTHnj"Qg!l]UJ]RLM<Q;ud!17WQO2c<9EmaXj/pFh_AHf3-lQBi0Oj,nhkHp5^u%
+bjQJ7gsVNdRRa1fD1t`G2N:Gm1E#9uV43_Wk$9Jh-`(OZhfa%?9ktu?Qu+b2RG?MA
+gmLrd;u3$XLOkk?-hP!?r]Madd!`<*SH]5:\1b.RTrO(*=;@]p6HZ.@$VHqT.uV:H
+`?iY_%bIWD4+*MH$"M&PVluljV(k^9k,#%lC7(;9XomshWiBf;R]$R'2O=S]ZuWIO
+Z-(Lu/kNAR`[U8K%+VkKb%Tk99T.-n.Bi$7!]"XSP8,<7XGWsT.09-e'EnM.L8r>k
+0T;dK!WIV"~>
+endstream
+endobj
+xref
+0 30
+0000000000 65535 f 
+0000000015 00000 n 
+0000000081 00000 n 
+0000000121 00000 n 
+0000000170 00000 n 
+0000000360 00000 n 
+0000000488 00000 n 
+0000001884 00000 n 
+0000002009 00000 n 
+0000002134 00000 n 
+0000002180 00000 n 
+0000005136 00000 n 
+0000005686 00000 n 
+0000005737 00000 n 
+0000006375 00000 n 
+0000006571 00000 n 
+0000006661 00000 n 
+0000006789 00000 n 
+0000006918 00000 n 
+0000007047 00000 n 
+0000007176 00000 n 
+0000007305 00000 n 
+0000007434 00000 n 
+0000007564 00000 n 
+0000007694 00000 n 
+0000007824 00000 n 
+0000007954 00000 n 
+0000016850 00000 n 
+0000017451 00000 n 
+0000017502 00000 n 
+trailer
+<<
+/Size 30
+/Root 3 0 R
+/Info 2 0 R
+>>
+startxref
+18140
+%%EOF

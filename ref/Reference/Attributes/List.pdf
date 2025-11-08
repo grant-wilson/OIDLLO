@@ -1,0 +1,315 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
+>>
+endobj
+2 0 obj
+<<
+/Producer (PyPDF2)
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F4 5 0 R
+/F6 7 0 R
+/F8 8 0 R
+/F10 9 0 R
+>>
+/ProcSet 10 0 R
+>>
+/Contents 11 0 R
+/Rotate 90
+/Thumb 12 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F4
+/BaseFont /Helvetica-Bold
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Type /Encoding
+/Differences [ 0 /grave /acute /circumflex /tilde /macron /breve /dotaccent /dieresis /ring /cedilla /hungarumlaut /ogonek /caron /dotlessi 39 /quotesingle 96 /grave 127 /bullet /bullet /bullet /quotesinglbase /florin /quotedblbase /ellipsis /dagger /daggerdbl /circumflex /perthousand /Scaron /guilsinglleft /OE /bullet /bullet /bullet /bullet /quoteleft /quoteright /quotedblleft /quotedblright /bullet /endash /emdash /tilde /trademark /scaron /guilsinglright /oe /bullet /bullet /Ydieresis /space 164 /currency 166 /brokenbar 168 /dieresis /copyright /ordfeminine 172 /logicalnot /hyphen /registered /macron /degree /plusminus /twosuperior /threesuperior /acute /mu 183 /periodcentered /cedilla /onesuperior /ordmasculine 188 /onequarter /onehalf /threequarters 192 /Agrave /Aacute /Acircumflex /Atilde /Adieresis /Aring /AE /Ccedilla /Egrave /Eacute /Ecircumflex /Edieresis /Igrave /Iacute /Icircumflex /Idieresis /Eth /Ntilde /Ograve /Oacute /Ocircumflex /Otilde /Odieresis /multiply /Oslash /Ugrave /Uacute /Ucircumflex /Udieresis /Yacute /Thorn /germandbls /agrave /aacute /acircumflex /atilde /adieresis /aring /ae /ccedilla /egrave /eacute /ecircumflex /edieresis /igrave /iacute /icircumflex /idieresis /eth /ntilde /ograve /oacute /ocircumflex /otilde /odieresis /divide /oslash /ugrave /uacute /ucircumflex /udieresis /yacute /thorn /ydieresis ]
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F6
+/BaseFont /Times-Roman
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+8 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F8
+/BaseFont /Times-Italic
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+9 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F10
+/BaseFont /Times-Bold
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+10 0 obj
+[ /PDF /Text /ImageB /ImageC ]
+endobj
+11 0 obj
+<<
+/Length 2623
+>>
+stream
+0 G
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F4 1 Tf
+0 18 -18 0 81.715 57.005 Tm
+0 Tc
+0 Tw
+(List)Tj
+/F6 1 Tf
+0 10.08 -10.08 0 102.115 99.485 Tm
+(Notation)Tj
+5.619 0 Td
+0.0025 Tc
+([$root.$hashvars.]#L1.)Tj
+/F10 1 Tf
+9.1905 0 Td
+0 Tc
+(Attribute)Tj
+/F6 1 Tf
+-14.8095 -1.8095 Td
+(Attribute)Tj
+5.619 0 Td
+0.0023 Tc
+(a list attribute, #L1 for example)Tj
+-5.619 -1.8095 Td
+0.0009 Tc
+(A list is a variable or field that contains multiple values of fields and variables. Omnis allows you to define)Tj
+0 -1.1905 Td
+0 Tc
+(and build as many lists of data as memory allows.)Tj
+0 -1.8095 Td
+0.0035 Tc
+(You can see and change individual lines within a defined and built list. You can address an element or cell)Tj
+0 -1.1905 Td
+0.0042 Tc
+(in a list with the dot notation expression )Tj
+/F8 1 Tf
+16.4524 0 Td
+-0.0037 Tc
+(list\(col,row\),)Tj
+/F6 1 Tf
+5.119 0 Td
+0 Tc
+( where )Tj
+/F8 1 Tf
+2.9524 0 Td
+(list)Tj
+/F6 1 Tf
+1.2381 0 Td
+0.0022 Tc
+( is any expression for a list, )Tj
+/F8 1 Tf
+11.2857 0 Td
+0 Tc
+(col)Tj
+/F6 1 Tf
+1.2381 0 Td
+0.0069 Tc
+( is the name)Tj
+-38.2857 -1.1905 Td
+0.0036 Tc
+(or number of a column, and )Tj
+/F8 1 Tf
+11.4524 0 Td
+-0.028 Tc
+(row)Tj
+/F6 1 Tf
+1.5 0 Td
+0.0028 Tc
+( is the row number. If )Tj
+/F8 1 Tf
+8.9762 0 Td
+0 Tc
+(Col)Tj
+/F6 1 Tf
+1.4524 0 Td
+0.0012 Tc
+( is a field or variable name, you refer to the)Tj
+-23.381 -1.1905 Td
+0.0035 Tc
+(column in the list with that field name; if it is a number expression, you refer to that column number \(the)Tj
+0 -1.1905 Td
+0.0023 Tc
+(first column of a list is column 1\).)Tj
+0 -1.8095 Td
+0.0024 Tc
+(A list has all the attributes of a variable together with the following.)Tj
+/F10 1 Tf
+0 -1.5238 Td
+0 Tc
+(Attribute)Tj
+6.6429 0 Td
+(Can assign)Tj
+6.0238 0 Td
+(Description)Tj
+/F6 1 Tf
+-12.6667 -1.1667 Td
+($linecount)Tj
+9.119 0 Td
+(NO)Tj
+3.5476 0 Td
+0.0019 Tc
+(number of lines for the list)Tj
+-12.6667 -1.1905 Td
+0 Tc
+($linemax)Tj
+8.6667 0 Td
+(YES)Tj
+4 0 Td
+0.003 Tc
+(maximum number of lines for the list)Tj
+-12.6667 -1.1905 Td
+0 Tc
+($line)Tj
+8.6667 0 Td
+(YES)Tj
+4 0 Td
+0.0054 Tc
+(current line for the list)Tj
+-12.6667 -1.1905 Td
+0 Tc
+($colcount)Tj
+9.119 0 Td
+(NO)Tj
+3.5476 0 Td
+(number of columns for the list)Tj
+-12.6667 -1.1905 Td
+($cols)Tj
+9.119 0 Td
+(NO)Tj
+3.5476 0 Td
+(group of list columns)Tj
+-12.6667 -1.1905 Td
+($isfixed)Tj
+9.119 0 Td
+(NO)Tj
+3.5476 0 Td
+0.0047 Tc
+(returns true for lists )Tj
+/F8 1 Tf
+8.2143 0 Td
+0 Tc
+(without)Tj
+/F6 1 Tf
+2.9762 0 Td
+0.0035 Tc
+( store long data)Tj
+ET
+
+endstream
+endobj
+12 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 13 0 R
+/BitsPerComponent 8
+/Length 333
+>>
+stream
+J,g]g3$]7K#D>EP:q/Ub!<7jC@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?=!eho:6^*cinj@4,MHr"C]MA6n`';3]]'Ud3(R7s?nkk,h$:8p"L<TWnB
+e@)\KYZP^B4!g3;8sVpoF:$3ph+>(Ul]p.'cKR-sd,R%]D8Q7"^frKobT6]3H(*Qo
+&dnT0*KS9F0_i69;R)OTj)R/mQ$Y6Ncf_KRfVWha:=<IU1;$Yj/WG\6l#pg%[p9^&
+D;nb*[`[?Uhb^dDW>?1?_r>\q>ckas?-_!m1d*Di;_ckHFu#Vi>Vj(Nn9A>Zp]p~>
+endstream
+endobj
+13 0 obj
+[ /Indexed /DeviceRGB 255 14 0 R ]
+endobj
+14 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 548
+>>
+stream
+J,g]_#S7%CJ:^&En7Y35JD=N]R83t0<W<5\^Z+`2ciQ!AO:'o7:]XTfJ<DCXNEIM*
+86(6kTT*%urXu5oc4CYC<8jl;J'J$'=Y13d6rd)&Zq('+Wu"#iePULkDG)X7'k[\R
+FC%KgP?8A3"]^,S@"6fYnnEcG<Et_\V"/4f,./hf;rmueI&_BoPu$Z8WZ7I18$,E5
+FSTHnj"Qg!l]UJ]RLM<Q;ud!17WQO2c<9EmaXj/pFh_AHf3-lQBi0Oj,nhkHp5^u%
+bjQJ7gsVNdRRa1fD1t`G2N:Gm1E#9uV43_Wk$9Jh-`(OZhfa%?9ktu?Qu+b2RG?MA
+gmLrd;u3$XLOkk?-hP!?r]Madd!`<*SH]5:\1b.RTrO(*=;@]p6HZ.@$VHqT.uV:H
+`?iY_%bIWD4+*MH$"M&PVluljV(k^9k,#%lC7(;9XomshWiBf;R]$R'2O=S]ZuWIO
+Z-(Lu/kNAR`[U8K%+VkKb%Tk99T.-n.Bi$7!]"XSP8,<7XGWsT.09-e'EnM.L8r>k
+0T;dK!WIV"~>
+endstream
+endobj
+xref
+0 15
+0000000000 65535 f 
+0000000015 00000 n 
+0000000074 00000 n 
+0000000114 00000 n 
+0000000163 00000 n 
+0000000364 00000 n 
+0000000492 00000 n 
+0000001888 00000 n 
+0000002013 00000 n 
+0000002139 00000 n 
+0000002264 00000 n 
+0000002311 00000 n 
+0000004987 00000 n 
+0000005470 00000 n 
+0000005521 00000 n 
+trailer
+<<
+/Size 15
+/Root 3 0 R
+/Info 2 0 R
+>>
+startxref
+6159
+%%EOF

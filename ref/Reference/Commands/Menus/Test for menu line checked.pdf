@@ -1,0 +1,725 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
+>>
+endobj
+2 0 obj
+<<
+/Producer (PyPDF2)
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F4 5 0 R
+/F6 7 0 R
+/F8 8 0 R
+/F12 9 0 R
+/F24 10 0 R
+>>
+/ProcSet 11 0 R
+>>
+/Annots 12 0 R
+/Contents 27 0 R
+/Rotate 90
+/Thumb 28 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F4
+/BaseFont /Helvetica-Bold
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Type /Encoding
+/Differences [ 0 /grave /acute /circumflex /tilde /macron /breve /dotaccent /dieresis /ring /cedilla /hungarumlaut /ogonek /caron /dotlessi 39 /quotesingle 96 /grave 127 /bullet /bullet /bullet /quotesinglbase /florin /quotedblbase /ellipsis /dagger /daggerdbl /circumflex /perthousand /Scaron /guilsinglleft /OE /bullet /bullet /bullet /bullet /quoteleft /quoteright /quotedblleft /quotedblright /bullet /endash /emdash /tilde /trademark /scaron /guilsinglright /oe /bullet /bullet /Ydieresis /space 164 /currency 166 /brokenbar 168 /dieresis /copyright /ordfeminine 172 /logicalnot /hyphen /registered /macron /degree /plusminus /twosuperior /threesuperior /acute /mu 183 /periodcentered /cedilla /onesuperior /ordmasculine 188 /onequarter /onehalf /threequarters 192 /Agrave /Aacute /Acircumflex /Atilde /Adieresis /Aring /AE /Ccedilla /Egrave /Eacute /Ecircumflex /Edieresis /Igrave /Iacute /Icircumflex /Idieresis /Eth /Ntilde /Ograve /Oacute /Ocircumflex /Otilde /Odieresis /multiply /Oslash /Ugrave /Uacute /Ucircumflex /Udieresis /Yacute /Thorn /germandbls /agrave /aacute /acircumflex /atilde /adieresis /aring /ae /ccedilla /egrave /eacute /ecircumflex /edieresis /igrave /iacute /icircumflex /idieresis /eth /ntilde /ograve /oacute /ocircumflex /otilde /odieresis /divide /oslash /ugrave /uacute /ucircumflex /udieresis /yacute /thorn /ydieresis ]
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F6
+/BaseFont /Times-Roman
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+8 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F8
+/BaseFont /Times-Italic
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+9 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F12
+/BaseFont /Courier
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+10 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F24
+/BaseFont /Times-BoldItalic
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+11 0 obj
+[ /PDF /Text /ImageB /ImageC ]
+endobj
+12 0 obj
+[ 13 0 R 26 0 R ]
+endobj
+13 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 219 251 229 320 ]
+/Border [ 0 0 0 ]
+/Dest [ 14 0 R /FitR -65 -4 486 599 ]
+>>
+endobj
+14 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F4 5 0 R
+/F6 7 0 R
+/F8 8 0 R
+/F12 9 0 R
+/F24 10 0 R
+>>
+/ProcSet 11 0 R
+>>
+/Annots 15 0 R
+/Contents 22 0 R
+/Rotate 90
+/Thumb 23 0 R
+/MediaBox [ 0 0 421 595 ]
+>>
+endobj
+15 0 obj
+[ 16 0 R ]
+endobj
+16 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 148 252 158 331 ]
+/Border [ 0 0 0 ]
+/Dest [ 17 0 R /FitR -65 -4 486 599 ]
+>>
+endobj
+17 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F4 5 0 R
+/F6 7 0 R
+/F8 8 0 R
+/F12 9 0 R
+/F24 10 0 R
+>>
+/ProcSet 11 0 R
+>>
+/Contents 18 0 R
+/Rotate 90
+/Thumb 19 0 R
+/MediaBox [ 0 0 421 595 ]
+>>
+endobj
+18 0 obj
+<<
+/Length 1790
+>>
+stream
+BT
+0 Tr
+0 g
+/F4 1 Tf
+0 13.92 -13.92 0 77.635 99.485 Tm
+-0.0039 Tc
+0 Tw
+(Uncheck menu line)Tj
+0 10.08 -10.08 0 95.635 99.485 Tm
+0 Tc
+(Platform:)Tj
+/F6 1 Tf
+7.0238 0 Td
+(All)Tj
+/F4 1 Tf
+7.0476 0 Td
+(Reversible:)Tj
+/F6 1 Tf
+7.0238 0 Td
+(YES)Tj
+/F4 1 Tf
+7.0238 0 Td
+(Flag affected:)Tj
+/F6 1 Tf
+9.8571 0 Td
+(NO)Tj
+/F4 1 Tf
+-37.9762 -1.5 Td
+-0.0066 Tc
+(Parameters:)Tj
+/F6 1 Tf
+14.0714 0 Td
+0 Tc
+(Number or)Tj
+4.3571 0 Td
+0.0034 Tc
+( name/number \(of menu line\))Tj
+/F4 1 Tf
+-18.4286 -1.5 Td
+0 Tc
+(Syntax:)Tj
+/F6 1 Tf
+8.4286 0 Td
+(Uncheck menu line [)Tj
+/F8 1 Tf
+8.4048 0 Td
+(menu-name/)Tj
+/F6 1 Tf
+4.9524 0 Td
+(])Tj
+/F24 1 Tf
+0.3333 0 Td
+(number)Tj
+/F6 1 Tf
+3.2143 0 Td
+( [)Tj
+/F8 1 Tf
+0.5952 0 Td
+({procedure-name})Tj
+/F6 1 Tf
+7.4286 0 Td
+(])Tj
+-33.3571 -1.8095 Td
+0.0023 Tc
+(This command removes the check mark on the specified menu line. No action is taken if there is no check)Tj
+0 -1.1905 Td
+0.0031 Tc
+(mark or the menu is not on the menu bar. This command is reversed if used as part of a reversible command)Tj
+0 -1.1905 Td
+0.0039 Tc
+(block, that is, the line is checked again.)Tj
+/F12 1 Tf
+0 -1.4286 Td
+-0.0053 Tc
+(6. Help on)Tj
+0 -1.2619 Td
+(----------)Tj
+0 -1.2619 Td
+-0.005 Tc
+(Test for menu line checked)Tj
+15.4762 0 Td
+-0.005 Tc
+( STARTUP/6 {Help on})Tj
+-15.4762 -1.2619 Td
+-0.0052 Tc
+(If flag true)Tj
+1.4048 -1.2619 Td
+-0.0051 Tc
+(Uncheck menu line)Tj
+10.119 0 Td
+-0.005 Tc
+( STARTUP/6 {Help on})Tj
+-10.119 -1.2619 Td
+-0.005 Tc
+(Calculate HELP as 0)Tj
+-1.4048 -1.2619 Td
+0 Tc
+(Else)Tj
+1.4048 -1.2619 Td
+-0.0051 Tc
+(Check menu line)Tj
+8.9286 0 Td
+-0.005 Tc
+( STARTUP/6 {Help on})Tj
+-8.9286 -1.2619 Td
+-0.005 Tc
+(Calculate HELP as 1)Tj
+-1.4048 -1.2619 Td
+0 Tc
+(End If)Tj
+ET
+
+endstream
+endobj
+19 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 20 0 R
+/BitsPerComponent 8
+/Length 186
+>>
+stream
+J3Vsg3$]7K#D>EP:q1$o*=mro@So+\<\5,H7Uo<*jE<[.O@WnYQc,1a-^70`;Rp>H
+>q^uU,d=84enZt07\oNf[.\nsSBtqK3[A$]8#0$qFBW66,;YN^W`$mTri9%uen\7,
+m;BUEQrIm%$O)j@)5U-1p'ONsh/Bf.DHAorf'R[o?>ioWjnAQP~>
+endstream
+endobj
+20 0 obj
+[ /Indexed /DeviceRGB 255 21 0 R ]
+endobj
+21 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 548
+>>
+stream
+J,g]_#S7%CJ:^&En7Y35JD=N]R83t0<W<5\^Z+`2ciQ!AO:'o7:]XTfJ<DCXNEIM*
+86(6kTT*%urXu5oc4CYC<8jl;J'J$'=Y13d6rd)&Zq('+Wu"#iePULkDG)X7'k[\R
+FC%KgP?8A3"]^,S@"6fYnnEcG<Et_\V"/4f,./hf;rmueI&_BoPu$Z8WZ7I18$,E5
+FSTHnj"Qg!l]UJ]RLM<Q;ud!17WQO2c<9EmaXj/pFh_AHf3-lQBi0Oj,nhkHp5^u%
+bjQJ7gsVNdRRa1fD1t`G2N:Gm1E#9uV43_Wk$9Jh-`(OZhfa%?9ktu?Qu+b2RG?MA
+gmLrd;u3$XLOkk?-hP!?r]Madd!`<*SH]5:\1b.RTrO(*=;@]p6HZ.@$VHqT.uV:H
+`?iY_%bIWD4+*MH$"M&PVluljV(k^9k,#%lC7(;9XomshWiBf;R]$R'2O=S]ZuWIO
+Z-(Lu/kNAR`[U8K%+VkKb%Tk99T.-n.Bi$7!]"XSP8,<7XGWsT.09-e'EnM.L8r>k
+0T;dK!WIV"~>
+endstream
+endobj
+22 0 obj
+<<
+/Length 2221
+>>
+stream
+BT
+0 Tr
+0 g
+/F4 1 Tf
+0 13.92 -13.92 0 77.635 99.485 Tm
+-0.0036 Tc
+0 Tw
+(Check menu line)Tj
+0 10.08 -10.08 0 95.635 99.485 Tm
+0 Tc
+(Platform:)Tj
+/F6 1 Tf
+7.0238 0 Td
+(All)Tj
+/F4 1 Tf
+7.0476 0 Td
+(Reversible:)Tj
+/F6 1 Tf
+7.0238 0 Td
+(YES)Tj
+/F4 1 Tf
+7.0238 0 Td
+(Flag affected:)Tj
+/F6 1 Tf
+9.8571 0 Td
+(NO)Tj
+/F4 1 Tf
+-37.9762 -1.5 Td
+-0.0066 Tc
+(Parameters:)Tj
+/F6 1 Tf
+14.0714 0 Td
+0.0025 Tc
+(Number or name/number \(of menu line\))Tj
+/F4 1 Tf
+-14.0714 -1.5 Td
+0 Tc
+(Syntax:)Tj
+/F6 1 Tf
+8.4286 0 Td
+0.0043 Tc
+(Check menu line [)Tj
+/F8 1 Tf
+7.4286 0 Td
+0 Tc
+(menu-name)Tj
+/F6 1 Tf
+4.6667 0 Td
+(/])Tj
+/F24 1 Tf
+0.619 0 Td
+(number)Tj
+/F6 1 Tf
+3.2143 0 Td
+( [)Tj
+/F8 1 Tf
+0.5952 0 Td
+({procedure-name})Tj
+/F6 1 Tf
+7.4286 0 Td
+(])Tj
+-32.381 -1.8095 Td
+0.002 Tc
+(This command places a check mark on the specified menu line to show that the option has been selected.)Tj
+0 -1.1905 Td
+0.0017 Tc
+(The check mark can be removed with )Tj
+1 0 0 rg
+15.3571 0 Td
+0 Tc
+(Uncheck menu line)Tj
+0 g
+7.8095 0 Td
+0.0013 Tc
+(. If the check command is part of a reversible)Tj
+ET
+1 0 0 rg
+157.315 254.285 0.24 78.48 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 168.115 99.485 Tm
+0.0024 Tc
+(command block, the check mark is removed when the procedure finishes. Nothing happens if the menu is)Tj
+0 -1.1905 Td
+0.0055 Tc
+(not installed on the menu bar.)Tj
+0 -1.8095 Td
+0.0023 Tc
+(If no menu name is specified, the relevant line of the current menu is checked \(provided that the procedure)Tj
+0 -1.1905 Td
+0.0036 Tc
+(is part of a menu format\).)Tj
+0 -1.8095 Td
+0.0025 Tc
+(The following procedure tests whether a line in the menu is checked and either checks or unchecks it)Tj
+0 -1.1905 Td
+0 Tc
+(accordingly.)Tj
+/F12 1 Tf
+0 -1.4286 Td
+-0.005 Tc
+(Test for menu line checked)Tj
+15.4762 0 Td
+-0.005 Tc
+( STARTUP/16 {A Line})Tj
+-15.4762 -1.2619 Td
+-0.0052 Tc
+(If flag true)Tj
+1.4048 -1.2619 Td
+-0.0051 Tc
+(Uncheck menu line)Tj
+10.119 0 Td
+-0.005 Tc
+( STARTUP/16 {A Line})Tj
+-11.5238 -1.2619 Td
+0 Tc
+(Else)Tj
+1.4048 -1.2619 Td
+-0.0051 Tc
+(Check menu line)Tj
+8.9286 0 Td
+-0.005 Tc
+( STARTUP/16 {A Line})Tj
+-10.3333 -1.2619 Td
+0 Tc
+(End If)Tj
+ET
+
+endstream
+endobj
+23 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 24 0 R
+/BitsPerComponent 8
+/Length 231
+>>
+stream
+J3Vsg3$]7K#D>EP:q1$o*=mro@So+\<\5,H7Uo<*jE<[.O@WnYQc,1a-^.*_;Rp>H
+>q_#V,d=84enZt07\oNf[.\o0SBtqK3[A0a2LNqe<4Y3g@8!OsBXKgic;Rf4eLOMk
+_u@8TY?5TV3u+('B<t]UG.V=oF_S3fDAPB']'X@3hIcM/>k[t!XB4]>4;J;(GHTop
+=Le#+)3;jLE`kN%="Tc_Aoh+bN!'~>
+endstream
+endobj
+24 0 obj
+[ /Indexed /DeviceRGB 255 25 0 R ]
+endobj
+25 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 548
+>>
+stream
+J,g]_#S7%CJ:^&En7Y35JD=N]R83t0<W<5\^Z+`2ciQ!AO:'o7:]XTfJ<DCXNEIM*
+86(6kTT*%urXu5oc4CYC<8jl;J'J$'=Y13d6rd)&Zq('+Wu"#iePULkDG)X7'k[\R
+FC%KgP?8A3"]^,S@"6fYnnEcG<Et_\V"/4f,./hf;rmueI&_BoPu$Z8WZ7I18$,E5
+FSTHnj"Qg!l]UJ]RLM<Q;ud!17WQO2c<9EmaXj/pFh_AHf3-lQBi0Oj,nhkHp5^u%
+bjQJ7gsVNdRRa1fD1t`G2N:Gm1E#9uV43_Wk$9Jh-`(OZhfa%?9ktu?Qu+b2RG?MA
+gmLrd;u3$XLOkk?-hP!?r]Madd!`<*SH]5:\1b.RTrO(*=;@]p6HZ.@$VHqT.uV:H
+`?iY_%bIWD4+*MH$"M&PVluljV(k^9k,#%lC7(;9XomshWiBf;R]$R'2O=S]ZuWIO
+Z-(Lu/kNAR`[U8K%+VkKb%Tk99T.-n.Bi$7!]"XSP8,<7XGWsT.09-e'EnM.L8r>k
+0T;dK!WIV"~>
+endstream
+endobj
+26 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 221 366 231 444 ]
+/Border [ 0 0 0 ]
+/Dest [ 17 0 R /FitR -65 -4 486 599 ]
+>>
+endobj
+27 0 obj
+<<
+/Length 2439
+>>
+stream
+BT
+0 Tr
+0 g
+/F4 1 Tf
+0 13.92 -13.92 0 77.635 99.485 Tm
+-0.004 Tc
+0 Tw
+(Test for menu line checked)Tj
+0 10.08 -10.08 0 95.635 99.485 Tm
+0 Tc
+(Platform:)Tj
+/F6 1 Tf
+7.0238 0 Td
+(All)Tj
+/F4 1 Tf
+7.0476 0 Td
+(Reversible:)Tj
+/F6 1 Tf
+7.0238 0 Td
+(NO)Tj
+/F4 1 Tf
+7.0238 0 Td
+(Flag affected:)Tj
+/F6 1 Tf
+9.8571 0 Td
+(YES)Tj
+/F4 1 Tf
+-37.9762 -1.5 Td
+-0.0066 Tc
+(Parameters:)Tj
+/F6 1 Tf
+14.0714 0 Td
+0.0025 Tc
+(Number or name/number \(of menu line\))Tj
+/F4 1 Tf
+-14.0714 -1.5 Td
+0 Tc
+(Syntax:)Tj
+/F6 1 Tf
+8.4286 0 Td
+(Test for menu line checked [)Tj
+/F8 1 Tf
+11.5 0 Td
+(menu-name/)Tj
+/F6 1 Tf
+4.9524 0 Td
+(])Tj
+/F24 1 Tf
+0.3333 0 Td
+(number)Tj
+/F6 1 Tf
+3.2143 0 Td
+( [)Tj
+/F8 1 Tf
+0.5952 0 Td
+({procedure-name})Tj
+/F6 1 Tf
+7.4286 0 Td
+(])Tj
+-36.4524 -1.8095 Td
+0.0019 Tc
+(This command tests whether the specified menu line is checked. The flag is set if the specified menu line is)Tj
+0 -1.1905 Td
+0.0025 Tc
+(checked and cleared if the line is not checked. The flag is always cleared if the menu is not on the menu bar.)Tj
+0 -1.1905 Td
+0.0036 Tc
+(A checked line is shown as a small check mark against the line when the menu is pulled down.)Tj
+0 -1.8095 Td
+0.003 Tc
+(When the command is entered in the procedure editor, the parameters box provides a list of all the menu)Tj
+0 -1.1905 Td
+0.0022 Tc
+(formats. Double-clicking on the required menu format name displays a list of all its menu lines from which)Tj
+0 -1.1905 Td
+0.0032 Tc
+(the parameter can be chosen.)Tj
+0 -1.8095 Td
+0.0022 Tc
+(Menu lines can be checked using the )Tj
+1 0 0 rg
+15.0476 0 Td
+0.004 Tc
+(Check menu line)Tj
+0 g
+6.8333 0 Td
+0 Tc
+( command. )Tj
+1 0 0 rg
+4.7381 0 Td
+(Uncheck menu line)Tj
+ET
+229.795 251.165 0.24 68.64 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 228.595 446.525 Tm
+( removes the check.)Tj
+ET
+1 0 0 rg
+229.795 367.805 m
+229.795 446.285 l
+230.035 446.285 l
+230.035 367.805 l
+f*
+BT
+0 g
+/F12 1 Tf
+0 10.08 -10.08 0 242.995 99.485 Tm
+-0.005 Tc
+(Test for menu line checked)Tj
+15.4762 0 Td
+-0.005 Tc
+( MREPORTS/5 {Show help})Tj
+-15.4762 -1.2619 Td
+-0.0052 Tc
+(If flag true)Tj
+1.4048 -1.2619 Td
+-0.0051 Tc
+(Uncheck menu line)Tj
+10.119 0 Td
+-0.005 Tc
+( MREPORTS/5 {Show help})Tj
+-11.5238 -1.2619 Td
+0 Tc
+(Else)Tj
+1.4048 -1.2619 Td
+-0.0051 Tc
+(Check menu line)Tj
+8.9286 0 Td
+-0.005 Tc
+( MREPORTS/5 {Show help})Tj
+-10.3333 -1.2619 Td
+0 Tc
+(End If)Tj
+ET
+
+endstream
+endobj
+28 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 29 0 R
+/BitsPerComponent 8
+/Length 242
+>>
+stream
+J3Vsg3$]7K#D>EP:q1$o*=mro@So+\<\5,H7Uo<*jE<[.O@WnYQc,1a-^751&ijL2
+>q_R=@1oM<Wbj/P:1I1H1u<XFPg64,3[GOj5bq:l<,,u&SM6m>C/`3\Y,qZ(enZ#3
+eTSK1Y=e'Q4!g2:@'iqk2S3P'[;EE;Cbm#iZ3tf`a/$,$gm\%>^>NrI3o%/^B#II0
+F6lX\*=fX@D&E2J="Tc_Aoh+fk'&t\ctIN)36VL~>
+endstream
+endobj
+29 0 obj
+[ /Indexed /DeviceRGB 255 30 0 R ]
+endobj
+30 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 548
+>>
+stream
+J,g]_#S7%CJ:^&En7Y35JD=N]R83t0<W<5\^Z+`2ciQ!AO:'o7:]XTfJ<DCXNEIM*
+86(6kTT*%urXu5oc4CYC<8jl;J'J$'=Y13d6rd)&Zq('+Wu"#iePULkDG)X7'k[\R
+FC%KgP?8A3"]^,S@"6fYnnEcG<Et_\V"/4f,./hf;rmueI&_BoPu$Z8WZ7I18$,E5
+FSTHnj"Qg!l]UJ]RLM<Q;ud!17WQO2c<9EmaXj/pFh_AHf3-lQBi0Oj,nhkHp5^u%
+bjQJ7gsVNdRRa1fD1t`G2N:Gm1E#9uV43_Wk$9Jh-`(OZhfa%?9ktu?Qu+b2RG?MA
+gmLrd;u3$XLOkk?-hP!?r]Madd!`<*SH]5:\1b.RTrO(*=;@]p6HZ.@$VHqT.uV:H
+`?iY_%bIWD4+*MH$"M&PVluljV(k^9k,#%lC7(;9XomshWiBf;R]$R'2O=S]ZuWIO
+Z-(Lu/kNAR`[U8K%+VkKb%Tk99T.-n.Bi$7!]"XSP8,<7XGWsT.09-e'EnM.L8r>k
+0T;dK!WIV"~>
+endstream
+endobj
+xref
+0 31
+0000000000 65535 f 
+0000000015 00000 n 
+0000000074 00000 n 
+0000000114 00000 n 
+0000000163 00000 n 
+0000000391 00000 n 
+0000000519 00000 n 
+0000001915 00000 n 
+0000002040 00000 n 
+0000002166 00000 n 
+0000002288 00000 n 
+0000002420 00000 n 
+0000002467 00000 n 
+0000002501 00000 n 
+0000002633 00000 n 
+0000002848 00000 n 
+0000002875 00000 n 
+0000003007 00000 n 
+0000003207 00000 n 
+0000005050 00000 n 
+0000005386 00000 n 
+0000005437 00000 n 
+0000006075 00000 n 
+0000008349 00000 n 
+0000008730 00000 n 
+0000008781 00000 n 
+0000009419 00000 n 
+0000009551 00000 n 
+0000012043 00000 n 
+0000012435 00000 n 
+0000012486 00000 n 
+trailer
+<<
+/Size 31
+/Root 3 0 R
+/Info 2 0 R
+>>
+startxref
+13124
+%%EOF

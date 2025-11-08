@@ -1,0 +1,236 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
+>>
+endobj
+2 0 obj
+<<
+/Producer (PyPDF2)
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F4 5 0 R
+/F6 7 0 R
+>>
+/ProcSet 8 0 R
+>>
+/Contents 9 0 R
+/Rotate 90
+/Thumb 10 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F4
+/BaseFont /Helvetica-Bold
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Type /Encoding
+/Differences [ 0 /grave /acute /circumflex /tilde /macron /breve /dotaccent /dieresis /ring /cedilla /hungarumlaut /ogonek /caron /dotlessi 39 /quotesingle 96 /grave 127 /bullet /bullet /bullet /quotesinglbase /florin /quotedblbase /ellipsis /dagger /daggerdbl /circumflex /perthousand /Scaron /guilsinglleft /OE /bullet /bullet /bullet /bullet /quoteleft /quoteright /quotedblleft /quotedblright /bullet /endash /emdash /tilde /trademark /scaron /guilsinglright /oe /bullet /bullet /Ydieresis /space 164 /currency 166 /brokenbar 168 /dieresis /copyright /ordfeminine 172 /logicalnot /hyphen /registered /macron /degree /plusminus /twosuperior /threesuperior /acute /mu 183 /periodcentered /cedilla /onesuperior /ordmasculine 188 /onequarter /onehalf /threequarters 192 /Agrave /Aacute /Acircumflex /Atilde /Adieresis /Aring /AE /Ccedilla /Egrave /Eacute /Ecircumflex /Edieresis /Igrave /Iacute /Icircumflex /Idieresis /Eth /Ntilde /Ograve /Oacute /Ocircumflex /Otilde /Odieresis /multiply /Oslash /Ugrave /Uacute /Ucircumflex /Udieresis /Yacute /Thorn /germandbls /agrave /aacute /acircumflex /atilde /adieresis /aring /ae /ccedilla /egrave /eacute /ecircumflex /edieresis /igrave /iacute /icircumflex /idieresis /eth /ntilde /ograve /oacute /ocircumflex /otilde /odieresis /divide /oslash /ugrave /uacute /ucircumflex /udieresis /yacute /thorn /ydieresis ]
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F6
+/BaseFont /Times-Roman
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+8 0 obj
+[ /PDF /Text /ImageB /ImageC ]
+endobj
+9 0 obj
+<<
+/Length 1389
+>>
+stream
+0 G
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F4 1 Tf
+0 18 -18 0 81.715 57.005 Tm
+0 Tc
+0 Tw
+(Color Values)Tj
+/F6 1 Tf
+0 10.08 -10.08 0 101.875 99.485 Tm
+(The sixteen basic colors:)Tj
+0 -1.5 Td
+(kBlack)Tj
+9.1429 0 Td
+(black)Tj
+-9.1429 -1.1905 Td
+(kDarkBlue)Tj
+9.1429 0 Td
+(dark blue)Tj
+-9.1429 -1.1905 Td
+(kDarkGreen)Tj
+9.1429 0 Td
+0.0068 Tc
+(dark green)Tj
+-9.1429 -1.1905 Td
+0 Tc
+(kDarkCyan)Tj
+9.1429 0 Td
+(dark cyan)Tj
+-9.1429 -1.1905 Td
+(kDarkRed)Tj
+9.1429 0 Td
+0.0076 Tc
+(dark red)Tj
+-9.1429 -1.1905 Td
+0.0045 Tc
+(kDarkMagenta)Tj
+9.1429 0 Td
+0.0077 Tc
+(dark magenta)Tj
+-9.1429 -1.1905 Td
+0 Tc
+(kDarkYellow)Tj
+9.1429 0 Td
+-0.0059 Tc
+(dark yellow)Tj
+-9.1429 -1.1905 Td
+0 Tc
+(kDarkGray)Tj
+9.1429 0 Td
+(dark gray)Tj
+-9.1429 -1.1905 Td
+(kBlue)Tj
+9.1429 0 Td
+(blue)Tj
+-9.1429 -1.1905 Td
+(kGreen)Tj
+9.1429 0 Td
+(green)Tj
+-9.1429 -1.1905 Td
+(kCyan)Tj
+9.1429 0 Td
+(cyan)Tj
+-9.1429 -1.1905 Td
+-0.0132 Tc
+(kRed)Tj
+9.1429 0 Td
+0 Tc
+(red)Tj
+-9.1429 -1.1905 Td
+(kMagenta)Tj
+9.1429 0 Td
+(magenta)Tj
+-9.1429 -1.1905 Td
+-0.0105 Tc
+(kYellow)Tj
+9.1429 0 Td
+-0.0206 Tc
+(yellow)Tj
+-9.1429 -1.1905 Td
+0 Tc
+(kGray)Tj
+9.1429 0 Td
+(gray)Tj
+-9.1429 -1.1905 Td
+(kWhite)Tj
+9.1429 0 Td
+(white)Tj
+-9.1429 -1.1905 Td
+0.0095 Tc
+(kTransparent)Tj
+9.1429 0 Td
+0.0105 Tc
+(transparent)Tj
+ET
+
+endstream
+endobj
+10 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 11 0 R
+/BitsPerComponent 8
+/Length 313
+>>
+stream
+J,g]g3$]7K#D>EP:q/Ub!<7jC@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?=!eho:6^*cjijR-k:S56(^WQb?C329A^;5_AKRnod,U\'G.ri$L(7An[<
+c!Iq8Y?0i:)=9=.A[+ZT2ORRJfe]L)@W`'+:>L&VhBo[(7:LUi]AB=8*#.6c=c22m
+=A18U)3'P]/C@)H0-NU(dI'"V4j*ko[cf"t.b8Z*LPstDg*nWEF,JSuo[]O]Z=12S
+mN``WB(JI*cu:d'/ADiA`l@R']WGN+#7Tg<H<iKDrW3~>
+endstream
+endobj
+11 0 obj
+[ /Indexed /DeviceRGB 255 12 0 R ]
+endobj
+12 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 548
+>>
+stream
+J,g]_#S7%CJ:^&En7Y35JD=N]R83t0<W<5\^Z+`2ciQ!AO:'o7:]XTfJ<DCXNEIM*
+86(6kTT*%urXu5oc4CYC<8jl;J'J$'=Y13d6rd)&Zq('+Wu"#iePULkDG)X7'k[\R
+FC%KgP?8A3"]^,S@"6fYnnEcG<Et_\V"/4f,./hf;rmueI&_BoPu$Z8WZ7I18$,E5
+FSTHnj"Qg!l]UJ]RLM<Q;ud!17WQO2c<9EmaXj/pFh_AHf3-lQBi0Oj,nhkHp5^u%
+bjQJ7gsVNdRRa1fD1t`G2N:Gm1E#9uV43_Wk$9Jh-`(OZhfa%?9ktu?Qu+b2RG?MA
+gmLrd;u3$XLOkk?-hP!?r]Madd!`<*SH]5:\1b.RTrO(*=;@]p6HZ.@$VHqT.uV:H
+`?iY_%bIWD4+*MH$"M&PVluljV(k^9k,#%lC7(;9XomshWiBf;R]$R'2O=S]ZuWIO
+Z-(Lu/kNAR`[U8K%+VkKb%Tk99T.-n.Bi$7!]"XSP8,<7XGWsT.09-e'EnM.L8r>k
+0T;dK!WIV"~>
+endstream
+endobj
+xref
+0 13
+0000000000 65535 f 
+0000000015 00000 n 
+0000000074 00000 n 
+0000000114 00000 n 
+0000000163 00000 n 
+0000000341 00000 n 
+0000000469 00000 n 
+0000001865 00000 n 
+0000001990 00000 n 
+0000002036 00000 n 
+0000003477 00000 n 
+0000003940 00000 n 
+0000003991 00000 n 
+trailer
+<<
+/Size 13
+/Root 3 0 R
+/Info 2 0 R
+>>
+startxref
+4629
+%%EOF

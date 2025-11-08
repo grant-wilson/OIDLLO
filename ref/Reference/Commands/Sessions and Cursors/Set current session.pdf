@@ -1,0 +1,432 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Type /Pages
+/Count 2
+/Kids [ 4 0 R 19 0 R ]
+>>
+endobj
+2 0 obj
+<<
+/Producer (PyPDF2)
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F4 5 0 R
+/F6 7 0 R
+/F8 8 0 R
+/F12 9 0 R
+>>
+/ProcSet 10 0 R
+>>
+/Annots 11 0 R
+/Contents 15 0 R
+/Rotate 90
+/Thumb 16 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F4
+/BaseFont /Helvetica-Bold
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Type /Encoding
+/Differences [ 0 /grave /acute /circumflex /tilde /macron /breve /dotaccent /dieresis /ring /cedilla /hungarumlaut /ogonek /caron /dotlessi 39 /quotesingle 96 /grave 127 /bullet /bullet /bullet /quotesinglbase /florin /quotedblbase /ellipsis /dagger /daggerdbl /circumflex /perthousand /Scaron /guilsinglleft /OE /bullet /bullet /bullet /bullet /quoteleft /quoteright /quotedblleft /quotedblright /bullet /endash /emdash /tilde /trademark /scaron /guilsinglright /oe /bullet /bullet /Ydieresis /space 164 /currency 166 /brokenbar 168 /dieresis /copyright /ordfeminine 172 /logicalnot /hyphen /registered /macron /degree /plusminus /twosuperior /threesuperior /acute /mu 183 /periodcentered /cedilla /onesuperior /ordmasculine 188 /onequarter /onehalf /threequarters 192 /Agrave /Aacute /Acircumflex /Atilde /Adieresis /Aring /AE /Ccedilla /Egrave /Eacute /Ecircumflex /Edieresis /Igrave /Iacute /Icircumflex /Idieresis /Eth /Ntilde /Ograve /Oacute /Ocircumflex /Otilde /Odieresis /multiply /Oslash /Ugrave /Uacute /Ucircumflex /Udieresis /Yacute /Thorn /germandbls /agrave /aacute /acircumflex /atilde /adieresis /aring /ae /ccedilla /egrave /eacute /ecircumflex /edieresis /igrave /iacute /icircumflex /idieresis /eth /ntilde /ograve /oacute /ocircumflex /otilde /odieresis /divide /oslash /ugrave /uacute /ucircumflex /udieresis /yacute /thorn /ydieresis ]
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F6
+/BaseFont /Times-Roman
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+8 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F8
+/BaseFont /Times-Italic
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+9 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F12
+/BaseFont /Courier
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+10 0 obj
+[ /PDF /Text /ImageB /ImageC ]
+endobj
+11 0 obj
+[ 12 0 R 13 0 R 14 0 R ]
+endobj
+12 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 172 427 184 509 ]
+/Border [ 0 0 0 ]
+/Dest [ 4 0 R /FitR -49 -30 469 633 ]
+>>
+endobj
+13 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 213 159 226 242 ]
+/Border [ 0 0 0 ]
+/Dest [ 4 0 R /FitR -49 -30 469 633 ]
+>>
+endobj
+14 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 226 387 238 470 ]
+/Border [ 0 0 0 ]
+/Dest [ 4 0 R /FitR -49 -30 469 633 ]
+>>
+endobj
+15 0 obj
+<<
+/Length 2841
+>>
+stream
+0 G
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F4 1 Tf
+0 13.92 -13.92 0 77.635 99.485 Tm
+-0.0032 Tc
+0 Tw
+(Set current session)Tj
+0 10.08 -10.08 0 95.635 99.485 Tm
+0 Tc
+(Platform:)Tj
+/F6 1 Tf
+7.0238 0 Td
+(All)Tj
+/F4 1 Tf
+7.0476 0 Td
+(Reversible:)Tj
+/F6 1 Tf
+7.0238 0 Td
+(NO)Tj
+/F4 1 Tf
+7.0238 0 Td
+(Flag affected:)Tj
+/F6 1 Tf
+9.8571 0 Td
+(YES)Tj
+/F4 1 Tf
+-37.9762 -1.5 Td
+-0.0066 Tc
+(Parameters:)Tj
+/F6 1 Tf
+14.0714 0 Td
+0 Tc
+(SQL session name)Tj
+/F4 1 Tf
+-14.0714 -1.5 Td
+(Syntax:)Tj
+/F6 1 Tf
+8.4286 0 Td
+(Set current session [)Tj
+/F8 1 Tf
+8.119 0 Td
+({session-name})Tj
+/F6 1 Tf
+6.1905 0 Td
+(])Tj
+-22.7381 -1.8095 Td
+0.0014 Tc
+(This command creates a session with the specified session name. If the named session already exists, it)Tj
+0 -1.1905 Td
+0 Tc
+(becomes the current session. It allows multiple simultaneous conversations with different remote databases)Tj
+0 -1.1905 Td
+0.0022 Tc
+(and multiple simultaneous select tables. Session names can be up to 15 characters long and are case-)Tj
+0 -1.1905 Td
+0.0015 Tc
+(insensitive.  If the session name is left blank or a SQL command is sent before a )Tj
+1 0 0 rg
+32.4524 0 Td
+0 Tc
+(Set current session)Tj
+ET
+181.315 426.605 0.24 75.6 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 192.115 99.485 Tm
+0.0009 Tc
+(command is encountered, a default session called CHANNEL_1 is automatically created and made the)Tj
+0 -1.1905 Td
+0 Tc
+(current session.)Tj
+0 -1.8095 Td
+(The first use of )Tj
+1 0 0 rg
+6.3333 0 Td
+(Set current session)Tj
+0 g
+7.5238 0 Td
+0.0028 Tc
+( with a particular name creates the session which becomes the current)Tj
+ET
+1 0 0 rg
+223.555 163.325 0.24 75.6 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 234.355 99.485 Tm
+0.0019 Tc
+(session. All successive commands are sent to that session until another )Tj
+1 0 0 rg
+28.6905 0 Td
+0 Tc
+(Set current session)Tj
+0 g
+7.5238 0 Td
+( command is)Tj
+ET
+1 0 0 rg
+235.555 388.685 0.24 75.6 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 246.355 99.485 Tm
+0.0029 Tc
+(issued. Each session has its own select table, import file, error status, and so on. There is no limit to the)Tj
+0 -1.1905 Td
+0.001 Tc
+(number of sessions which can be in existence at one time, apart from the limits imposed by available)Tj
+0 -1.1905 Td
+0 Tc
+(memory and other resources.)Tj
+/F12 1 Tf
+0 -1.4286 Td
+-0.005 Tc
+(Set current session)Tj
+11.3095 0 Td
+-0.0052 Tc
+( {Session_O})Tj
+-11.3095 -1.2619 Td
+-0.0052 Tc
+(Start session)Tj
+7.7381 0 Td
+0 Tc
+( {ORACLE})Tj
+-7.7381 -1.2619 Td
+-0.005 Tc
+(Set database version)Tj
+11.9048 0 Td
+-0.0053 Tc
+( {ORACLE5})Tj
+-11.9048 -1.2619 Td
+-0.005 Tc
+(Set current session)Tj
+11.3095 0 Td
+-0.0052 Tc
+( {Session_S})Tj
+-11.3095 -1.2619 Td
+-0.0052 Tc
+(Start session)Tj
+7.7381 0 Td
+-0.0052 Tc
+( {SQLSERVE})Tj
+ET
+
+endstream
+endobj
+16 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 17 0 R
+/BitsPerComponent 8
+/Length 344
+>>
+stream
+J,g]g3$]7K#D>EP:q/Ub!<7jC@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?=!eho:A4ss:>jRr%$OA72<30ai-7&*WC'UXRMIi#"Xku>f)b,ILne8&%[
+>unX<Y=kr4)-pRXB=(iTd<cms;f0!8CsVsCeoc)Hh5C"J`U38H^gLdK(rcdiIuN/:
+PShY8(Q$2WCt%`7!nEXFgEa=7#!Wib_8\,h45Q.tVnQnfe]DET?_>q^ZrW`X_dfgI
+Ahu=C]XMakU>p@.4[tm^^YhYn2Z=J%4j08c/mTnR,Ep^:FuR+:^N42?PP?O[cR5((
+kCGkU+9~>
+endstream
+endobj
+17 0 obj
+[ /Indexed /DeviceRGB 255 18 0 R ]
+endobj
+18 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 548
+>>
+stream
+J,g]_#S7%CJ:^&En7Y35JD=N]R83t0<W<5\^Z+`2ciQ!AO:'o7:]XTfJ<DCXNEIM*
+86(6kTT*%urXu5oc4CYC<8jl;J'J$'=Y13d6rd)&Zq('+Wu"#iePULkDG)X7'k[\R
+FC%KgP?8A3"]^,S@"6fYnnEcG<Et_\V"/4f,./hf;rmueI&_BoPu$Z8WZ7I18$,E5
+FSTHnj"Qg!l]UJ]RLM<Q;ud!17WQO2c<9EmaXj/pFh_AHf3-lQBi0Oj,nhkHp5^u%
+bjQJ7gsVNdRRa1fD1t`G2N:Gm1E#9uV43_Wk$9Jh-`(OZhfa%?9ktu?Qu+b2RG?MA
+gmLrd;u3$XLOkk?-hP!?r]Madd!`<*SH]5:\1b.RTrO(*=;@]p6HZ.@$VHqT.uV:H
+`?iY_%bIWD4+*MH$"M&PVluljV(k^9k,#%lC7(;9XomshWiBf;R]$R'2O=S]ZuWIO
+Z-(Lu/kNAR`[U8K%+VkKb%Tk99T.-n.Bi$7!]"XSP8,<7XGWsT.09-e'EnM.L8r>k
+0T;dK!WIV"~>
+endstream
+endobj
+19 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F12 9 0 R
+>>
+/ProcSet 10 0 R
+>>
+/Contents 20 0 R
+/Rotate 90
+/Thumb 21 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+20 0 obj
+<<
+/Length 292
+>>
+stream
+0 G
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F12 1 Tf
+0 10.08 -10.08 0 64.435 99.485 Tm
+-0.005 Tc
+0 Tw
+(Set current session)Tj
+11.3095 0 Td
+-0.0052 Tc
+( {Session_O})Tj
+-11.3095 -1.2619 Td
+-0.0049 Tc
+(; Now log on to ORACLE and so on)Tj
+ET
+
+endstream
+endobj
+21 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 22 0 R
+/BitsPerComponent 8
+/Length 253
+>>
+stream
+J,g]g3$]7K#D>EP:q/Ub!<7jC@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?=!eho:A4ss:>jS"!_RmlKS)C.q17AA2o'H0t(CJC^#C)%V/:8obE<TQ*,
+e<[XNPLq=M.CFWH*OAo/2Od\RgFp!>ig1UL)XCM;b-%)#h;8$O^YH%Or#N6SC;\`p
+2G@D7)dp_<E]'qh?Ro+!e8mJ5h(Li\cdH_h]c><8VpoI(:ac/D~>
+endstream
+endobj
+22 0 obj
+[ /Indexed /DeviceRGB 255 23 0 R ]
+endobj
+23 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 548
+>>
+stream
+J,g]_#S7%CJ:^&En7Y35JD=N]R83t0<W<5\^Z+`2ciQ!AO:'o7:]XTfJ<DCXNEIM*
+86(6kTT*%urXu5oc4CYC<8jl;J'J$'=Y13d6rd)&Zq('+Wu"#iePULkDG)X7'k[\R
+FC%KgP?8A3"]^,S@"6fYnnEcG<Et_\V"/4f,./hf;rmueI&_BoPu$Z8WZ7I18$,E5
+FSTHnj"Qg!l]UJ]RLM<Q;ud!17WQO2c<9EmaXj/pFh_AHf3-lQBi0Oj,nhkHp5^u%
+bjQJ7gsVNdRRa1fD1t`G2N:Gm1E#9uV43_Wk$9Jh-`(OZhfa%?9ktu?Qu+b2RG?MA
+gmLrd;u3$XLOkk?-hP!?r]Madd!`<*SH]5:\1b.RTrO(*=;@]p6HZ.@$VHqT.uV:H
+`?iY_%bIWD4+*MH$"M&PVluljV(k^9k,#%lC7(;9XomshWiBf;R]$R'2O=S]ZuWIO
+Z-(Lu/kNAR`[U8K%+VkKb%Tk99T.-n.Bi$7!]"XSP8,<7XGWsT.09-e'EnM.L8r>k
+0T;dK!WIV"~>
+endstream
+endobj
+xref
+0 24
+0000000000 65535 f 
+0000000015 00000 n 
+0000000081 00000 n 
+0000000121 00000 n 
+0000000170 00000 n 
+0000000386 00000 n 
+0000000514 00000 n 
+0000001910 00000 n 
+0000002035 00000 n 
+0000002161 00000 n 
+0000002283 00000 n 
+0000002330 00000 n 
+0000002371 00000 n 
+0000002503 00000 n 
+0000002635 00000 n 
+0000002767 00000 n 
+0000005661 00000 n 
+0000006155 00000 n 
+0000006206 00000 n 
+0000006844 00000 n 
+0000007016 00000 n 
+0000007360 00000 n 
+0000007763 00000 n 
+0000007814 00000 n 
+trailer
+<<
+/Size 24
+/Root 3 0 R
+/Info 2 0 R
+>>
+startxref
+8452
+%%EOF

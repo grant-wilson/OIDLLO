@@ -1,0 +1,473 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
+>>
+endobj
+2 0 obj
+<<
+/Producer (PyPDF2)
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F4 5 0 R
+/F6 7 0 R
+/F8 8 0 R
+/F12 9 0 R
+>>
+/ProcSet 10 0 R
+>>
+/Annots 11 0 R
+/Contents 18 0 R
+/Rotate 90
+/Thumb 19 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F4
+/BaseFont /Helvetica-Bold
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Type /Encoding
+/Differences [ 0 /grave /acute /circumflex /tilde /macron /breve /dotaccent /dieresis /ring /cedilla /hungarumlaut /ogonek /caron /dotlessi 39 /quotesingle 96 /grave 127 /bullet /bullet /bullet /quotesinglbase /florin /quotedblbase /ellipsis /dagger /daggerdbl /circumflex /perthousand /Scaron /guilsinglleft /OE /bullet /bullet /bullet /bullet /quoteleft /quoteright /quotedblleft /quotedblright /bullet /endash /emdash /tilde /trademark /scaron /guilsinglright /oe /bullet /bullet /Ydieresis /space 164 /currency 166 /brokenbar 168 /dieresis /copyright /ordfeminine 172 /logicalnot /hyphen /registered /macron /degree /plusminus /twosuperior /threesuperior /acute /mu 183 /periodcentered /cedilla /onesuperior /ordmasculine 188 /onequarter /onehalf /threequarters 192 /Agrave /Aacute /Acircumflex /Atilde /Adieresis /Aring /AE /Ccedilla /Egrave /Eacute /Ecircumflex /Edieresis /Igrave /Iacute /Icircumflex /Idieresis /Eth /Ntilde /Ograve /Oacute /Ocircumflex /Otilde /Odieresis /multiply /Oslash /Ugrave /Uacute /Ucircumflex /Udieresis /Yacute /Thorn /germandbls /agrave /aacute /acircumflex /atilde /adieresis /aring /ae /ccedilla /egrave /eacute /ecircumflex /edieresis /igrave /iacute /icircumflex /idieresis /eth /ntilde /ograve /oacute /ocircumflex /otilde /odieresis /divide /oslash /ugrave /uacute /ucircumflex /udieresis /yacute /thorn /ydieresis ]
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F6
+/BaseFont /Times-Roman
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+8 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F8
+/BaseFont /Times-Italic
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+9 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F12
+/BaseFont /Courier
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+10 0 obj
+[ /PDF /Text /ImageB /ImageC ]
+endobj
+11 0 obj
+[ 12 0 R ]
+endobj
+12 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 201 340 211 382 ]
+/Border [ 0 0 0 ]
+/Dest [ 13 0 R /FitR -65 -4 486 599 ]
+>>
+endobj
+13 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F4 5 0 R
+/F6 7 0 R
+/F12 9 0 R
+>>
+/ProcSet 10 0 R
+>>
+/Contents 14 0 R
+/Rotate 90
+/Thumb 15 0 R
+/MediaBox [ 0 0 421 595 ]
+>>
+endobj
+14 0 obj
+<<
+/Length 1941
+>>
+stream
+BT
+0 Tr
+0 g
+/F4 1 Tf
+0 13.92 -13.92 0 77.635 99.485 Tm
+0 Tc
+0 Tw
+(Enter data)Tj
+0 10.08 -10.08 0 95.635 99.485 Tm
+(Platform:)Tj
+/F6 1 Tf
+7.0238 0 Td
+(All)Tj
+/F4 1 Tf
+7.0476 0 Td
+(Reversible:)Tj
+/F6 1 Tf
+7.0238 0 Td
+(NO)Tj
+/F4 1 Tf
+7.0238 0 Td
+(Flag affected:)Tj
+/F6 1 Tf
+9.8571 0 Td
+(YES)Tj
+/F4 1 Tf
+-37.9762 -1.5 Td
+-0.0066 Tc
+(Parameters:)Tj
+/F6 1 Tf
+14.0714 0 Td
+0 Tc
+(None)Tj
+/F4 1 Tf
+-14.0714 -1.5 Td
+(Syntax:)Tj
+/F6 1 Tf
+8.4286 0 Td
+0.0094 Tc
+(Enter data)Tj
+-8.4286 -1.8095 Td
+0.0026 Tc
+(This command puts Omnis into enter data mode which allows data to be entered via the current window.)Tj
+0 -1.1905 Td
+0.0034 Tc
+(An error is generated if there is no open window. It initiates an internal control loop which does the)Tj
+0 -1.1905 Td
+-0.0053 Tc
+(following:)Tj
+2.8095 -1.8095 Td
+0 Tc
+(1. )Tj
+1.4048 0 Td
+0.0025 Tc
+(Places the cursor in the first entry field,)Tj
+-1.4048 -1.8095 Td
+0 Tc
+(2. )Tj
+1.4048 0 Td
+(Allows the user to enter data from the keyboard,)Tj
+-1.4048 -1.8095 Td
+(3. )Tj
+1.4048 0 Td
+0.0011 Tc
+(Detects the use of Tab, Shift-Tab, and moves the cursor to the appropriate field,)Tj
+-1.4048 -1.8095 Td
+0 Tc
+(4. )Tj
+1.4048 0 Td
+0.0014 Tc
+(Waits for an OK, setting flag true before allowing control to pass to the command)Tj
+0 -1.1905 Td
+0 Tc
+(following )Tj
+1 0 0 rg
+4.0952 0 Td
+0.0094 Tc
+(Enter data)Tj
+0 g
+4.1667 0 Td
+0.0043 Tc
+( in the procedure,)Tj
+ET
+1 0 0 rg
+254.275 183.245 0.24 41.76 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 271.315 127.805 Tm
+0 Tc
+(5. )Tj
+1.4048 0 Td
+0.0015 Tc
+(Detects a Cancel which aborts data entry with a false flag.)Tj
+/F12 1 Tf
+-4.2143 -1.4286 Td
+-0.0051 Tc
+(Open window W1)Tj
+0 -1.2619 Td
+-0.0053 Tc
+(Enter data)Tj
+0 -1.2619 Td
+-0.0052 Tc
+(If flag true)Tj
+1.4048 -1.2619 Td
+-0.0053 Tc
+(OK message)Tj
+5.9524 0 Td
+-0.005 Tc
+( {User has pressed Return})Tj
+-7.3571 -1.2619 Td
+0 Tc
+(Else)Tj
+ET
+
+endstream
+endobj
+15 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 16 0 R
+/BitsPerComponent 8
+/Length 210
+>>
+stream
+J3Vsg3$]7K#D>EP:q1$o*=mro@So+\<\5,H7Uo<*jE<[.O@WnYQc,1a-'?>];Rp>H
+>o&XGTi3CfemBeW9P2bajS"!dJP9`V3[GQ$3hTAb<4T[`ND-9=C"5/]7]dr9<b^*1
+j`\<MR(dB;.P5haA$8q62>U<:fl+AgjV'(3`pF&3hI$#XjmN(qS]re^4=1jRLW!YA
+=M/5%!W~>
+endstream
+endobj
+16 0 obj
+[ /Indexed /DeviceRGB 255 17 0 R ]
+endobj
+17 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 548
+>>
+stream
+J,g]_#S7%CJ:^&En7Y35JD=N]R83t0<W<5\^Z+`2ciQ!AO:'o7:]XTfJ<DCXNEIM*
+86(6kTT*%urXu5oc4CYC<8jl;J'J$'=Y13d6rd)&Zq('+Wu"#iePULkDG)X7'k[\R
+FC%KgP?8A3"]^,S@"6fYnnEcG<Et_\V"/4f,./hf;rmueI&_BoPu$Z8WZ7I18$,E5
+FSTHnj"Qg!l]UJ]RLM<Q;ud!17WQO2c<9EmaXj/pFh_AHf3-lQBi0Oj,nhkHp5^u%
+bjQJ7gsVNdRRa1fD1t`G2N:Gm1E#9uV43_Wk$9Jh-`(OZhfa%?9ktu?Qu+b2RG?MA
+gmLrd;u3$XLOkk?-hP!?r]Madd!`<*SH]5:\1b.RTrO(*=;@]p6HZ.@$VHqT.uV:H
+`?iY_%bIWD4+*MH$"M&PVluljV(k^9k,#%lC7(;9XomshWiBf;R]$R'2O=S]ZuWIO
+Z-(Lu/kNAR`[U8K%+VkKb%Tk99T.-n.Bi$7!]"XSP8,<7XGWsT.09-e'EnM.L8r>k
+0T;dK!WIV"~>
+endstream
+endobj
+18 0 obj
+<<
+/Length 2276
+>>
+stream
+BT
+0 Tr
+0 g
+/F4 1 Tf
+0 13.92 -13.92 0 77.635 99.485 Tm
+-0.0047 Tc
+0 Tw
+(Disable enter & escape keys)Tj
+0 10.08 -10.08 0 95.635 99.485 Tm
+0 Tc
+(Platform:)Tj
+/F6 1 Tf
+7.0238 0 Td
+(All)Tj
+/F4 1 Tf
+7.0476 0 Td
+(Reversible:)Tj
+/F6 1 Tf
+7.0238 0 Td
+(YES)Tj
+/F4 1 Tf
+7.0238 0 Td
+(Flag affected:)Tj
+/F6 1 Tf
+9.8571 0 Td
+(NO)Tj
+/F4 1 Tf
+-37.9762 -1.5 Td
+-0.0066 Tc
+(Parameters:)Tj
+/F6 1 Tf
+14.0714 0 Td
+0 Tc
+(None)Tj
+/F4 1 Tf
+-14.0714 -1.5 Td
+(Syntax:)Tj
+/F6 1 Tf
+8.4286 0 Td
+-0.0035 Tc
+(Disable enter & escape keys)Tj
+-8.4286 -1.8095 Td
+0.0031 Tc
+(This command disables the Enter and Escape \(or Cmnd-period on the Macintosh\) keys, that is, it disables)Tj
+0 -1.1905 Td
+0.0016 Tc
+(the keyboard equivalents of the OK and Cancel pushbuttons. It can be used during enter data mode to)Tj
+0 -1.1905 Td
+0.003 Tc
+(prevent the user from prematurely updating records by hitting the Enter key, to attempt to start a new line,)Tj
+0 -1.1905 Td
+0.0039 Tc
+(for example. The option will remain set until either it is reversed with an )Tj
+/F8 1 Tf
+29.5952 0 Td
+0 Tc
+(Enable)Tj
+/F6 1 Tf
+2.8571 0 Td
+0.0026 Tc
+( command, a new library is)Tj
+-32.4524 -1.1905 Td
+0 Tc
+(selected, or it is reversed as part of a reversible block.)Tj
+0 -1.8095 Td
+0.0043 Tc
+(Before using this command in a procedure that initiates an )Tj
+1 0 0 rg
+23.8571 0 Td
+0.0094 Tc
+(Enter data)Tj
+0 g
+4.1667 0 Td
+0.0057 Tc
+( command, ensure that the user has)Tj
+ET
+1 0 0 rg
+211.555 339.965 0.24 41.76 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 222.355 99.485 Tm
+0.0026 Tc
+(some way of ending data entry, that is, by installing an OK and a Cancel pushbutton, or by using a control)Tj
+0 -1.1905 Td
+0.0017 Tc
+(procedure that detects the end of data entry.)Tj
+/F12 1 Tf
+0 -1.4286 Td
+-0.005 Tc
+(Begin reversible block)Tj
+1.4048 -1.2619 Td
+-0.0049 Tc
+(Set library control procedure)Tj
+17.2619 0 Td
+-0.005 Tc
+( 36 {Edit control})Tj
+-17.2619 -1.2619 Td
+-0.0049 Tc
+(Disable enter & escape keys)Tj
+-1.4048 -1.2619 Td
+-0.005 Tc
+(End reversible block)Tj
+0 -1.2619 Td
+-0.005 Tc
+(Set main file {FCLIENTS})Tj
+0 -1.2619 Td
+-0.0051 Tc
+(Prepare for edit)Tj
+0 -1.2619 Td
+-0.0053 Tc
+(Enter data)Tj
+0 -1.2619 Td
+-0.005 Tc
+(Update files if flag set)Tj
+ET
+
+endstream
+endobj
+19 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 20 0 R
+/BitsPerComponent 8
+/Length 213
+>>
+stream
+J3Vsg3$]7K#D>EP:q1$o*=mro@So+\<\5,H7Uo<*jE<[.O@WnYQc,1a-^756Z8lI(
+>q_R=@.L6qRUnFIal(UHUuHeeTMT5Vas@g_7sn.4<4K$4D,7'/Bf-6g8cMbjeZ"hF
+j`\=$Uf_G4CAjICB=(-CFaI]&h/0Z+kr,$-T#Gib5qI&fm96--^g=/\*$uI2LW!YA
+=M/6)*GBtR~>
+endstream
+endobj
+20 0 obj
+[ /Indexed /DeviceRGB 255 21 0 R ]
+endobj
+21 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 548
+>>
+stream
+J,g]_#S7%CJ:^&En7Y35JD=N]R83t0<W<5\^Z+`2ciQ!AO:'o7:]XTfJ<DCXNEIM*
+86(6kTT*%urXu5oc4CYC<8jl;J'J$'=Y13d6rd)&Zq('+Wu"#iePULkDG)X7'k[\R
+FC%KgP?8A3"]^,S@"6fYnnEcG<Et_\V"/4f,./hf;rmueI&_BoPu$Z8WZ7I18$,E5
+FSTHnj"Qg!l]UJ]RLM<Q;ud!17WQO2c<9EmaXj/pFh_AHf3-lQBi0Oj,nhkHp5^u%
+bjQJ7gsVNdRRa1fD1t`G2N:Gm1E#9uV43_Wk$9Jh-`(OZhfa%?9ktu?Qu+b2RG?MA
+gmLrd;u3$XLOkk?-hP!?r]Madd!`<*SH]5:\1b.RTrO(*=;@]p6HZ.@$VHqT.uV:H
+`?iY_%bIWD4+*MH$"M&PVluljV(k^9k,#%lC7(;9XomshWiBf;R]$R'2O=S]ZuWIO
+Z-(Lu/kNAR`[U8K%+VkKb%Tk99T.-n.Bi$7!]"XSP8,<7XGWsT.09-e'EnM.L8r>k
+0T;dK!WIV"~>
+endstream
+endobj
+xref
+0 22
+0000000000 65535 f 
+0000000015 00000 n 
+0000000074 00000 n 
+0000000114 00000 n 
+0000000163 00000 n 
+0000000379 00000 n 
+0000000507 00000 n 
+0000001903 00000 n 
+0000002028 00000 n 
+0000002154 00000 n 
+0000002276 00000 n 
+0000002323 00000 n 
+0000002350 00000 n 
+0000002482 00000 n 
+0000002660 00000 n 
+0000004654 00000 n 
+0000005014 00000 n 
+0000005065 00000 n 
+0000005703 00000 n 
+0000008032 00000 n 
+0000008395 00000 n 
+0000008446 00000 n 
+trailer
+<<
+/Size 22
+/Root 3 0 R
+/Info 2 0 R
+>>
+startxref
+9084
+%%EOF

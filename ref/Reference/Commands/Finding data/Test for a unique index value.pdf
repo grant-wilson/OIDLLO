@@ -1,0 +1,279 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
+>>
+endobj
+2 0 obj
+<<
+/Producer (PyPDF2)
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F4 5 0 R
+/F6 7 0 R
+/F8 8 0 R
+/F12 9 0 R
+/F24 10 0 R
+>>
+/ProcSet 11 0 R
+>>
+/Contents 12 0 R
+/Rotate 90
+/Thumb 13 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F4
+/BaseFont /Helvetica-Bold
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Type /Encoding
+/Differences [ 0 /grave /acute /circumflex /tilde /macron /breve /dotaccent /dieresis /ring /cedilla /hungarumlaut /ogonek /caron /dotlessi 39 /quotesingle 96 /grave 127 /bullet /bullet /bullet /quotesinglbase /florin /quotedblbase /ellipsis /dagger /daggerdbl /circumflex /perthousand /Scaron /guilsinglleft /OE /bullet /bullet /bullet /bullet /quoteleft /quoteright /quotedblleft /quotedblright /bullet /endash /emdash /tilde /trademark /scaron /guilsinglright /oe /bullet /bullet /Ydieresis /space 164 /currency 166 /brokenbar 168 /dieresis /copyright /ordfeminine 172 /logicalnot /hyphen /registered /macron /degree /plusminus /twosuperior /threesuperior /acute /mu 183 /periodcentered /cedilla /onesuperior /ordmasculine 188 /onequarter /onehalf /threequarters 192 /Agrave /Aacute /Acircumflex /Atilde /Adieresis /Aring /AE /Ccedilla /Egrave /Eacute /Ecircumflex /Edieresis /Igrave /Iacute /Icircumflex /Idieresis /Eth /Ntilde /Ograve /Oacute /Ocircumflex /Otilde /Odieresis /multiply /Oslash /Ugrave /Uacute /Ucircumflex /Udieresis /Yacute /Thorn /germandbls /agrave /aacute /acircumflex /atilde /adieresis /aring /ae /ccedilla /egrave /eacute /ecircumflex /edieresis /igrave /iacute /icircumflex /idieresis /eth /ntilde /ograve /oacute /ocircumflex /otilde /odieresis /divide /oslash /ugrave /uacute /ucircumflex /udieresis /yacute /thorn /ydieresis ]
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F6
+/BaseFont /Times-Roman
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+8 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F8
+/BaseFont /Times-Italic
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+9 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F12
+/BaseFont /Courier
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+10 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F24
+/BaseFont /Times-BoldItalic
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+11 0 obj
+[ /PDF /Text /ImageB /ImageC ]
+endobj
+12 0 obj
+<<
+/Length 1980
+>>
+stream
+BT
+0 Tr
+0 g
+/F4 1 Tf
+0 13.92 -13.92 0 77.635 99.485 Tm
+-0.0051 Tc
+0 Tw
+(Test for a unique index value)Tj
+0 10.08 -10.08 0 95.635 99.485 Tm
+0 Tc
+(Platform:)Tj
+/F6 1 Tf
+7.0238 0 Td
+(All)Tj
+/F4 1 Tf
+7.0476 0 Td
+(Reversible:)Tj
+/F6 1 Tf
+7.0238 0 Td
+(NO)Tj
+/F4 1 Tf
+7.0238 0 Td
+(Flag affected:)Tj
+/F6 1 Tf
+9.8571 0 Td
+(YES)Tj
+/F4 1 Tf
+-37.9762 -1.5 Td
+-0.0066 Tc
+(Parameters:)Tj
+/F6 1 Tf
+14.0714 0 Td
+0 Tc
+(Field name \(must be indexed\))Tj
+/F4 1 Tf
+-14.0714 -1.5 Td
+(Syntax:)Tj
+/F6 1 Tf
+8.4286 0 Td
+0.0022 Tc
+(Test for a unique index value on )Tj
+/F24 1 Tf
+13.2619 0 Td
+0 Tc
+(field-name)Tj
+/F6 1 Tf
+-21.6905 -1.8095 Td
+0.0016 Tc
+(This command tests the specified indexed field for a unique value. The flag is set if the current field value is)Tj
+0 -1.1905 Td
+0.0032 Tc
+(a unique index value. The flag is cleared if the value duplicates an existing index value. In a multi-user)Tj
+0 -1.1905 Td
+0.0008 Tc
+(situation, no account is made of field values in records held by other work stations which are not yet)Tj
+0 -1.1905 Td
+0 Tc
+(updated to disk.)Tj
+/F8 1 Tf
+0 -1.8095 Td
+0.0044 Tc
+(Test for a unique index value)Tj
+/F6 1 Tf
+11.7619 0 Td
+0.0014 Tc
+( is used before storing a new value in a file. In the following example, the)Tj
+-11.7619 -1.1905 Td
+0.0024 Tc
+(proposed new part number is tested against the existing file.)Tj
+/F12 1 Tf
+0 -1.4286 Td
+0 Tc
+(Calculate)Tj
+5.3571 0 Td
+-0.005 Tc
+( PART_NUM as 'RT100')Tj
+-5.3571 -1.2619 Td
+-0.0049 Tc
+(Test for a unique index value)Tj
+17.2619 0 Td
+-0.0052 Tc
+( on PART_NUM)Tj
+-17.2619 -1.2619 Td
+(If flag true)Tj
+1.4048 -1.2619 Td
+(Update files)Tj
+-1.4048 -1.2619 Td
+0 Tc
+(Else)Tj
+1.4048 -1.2619 Td
+-0.0053 Tc
+(OK message)Tj
+5.9524 0 Td
+-0.0049 Tc
+( {Part number already exists})Tj
+-5.9524 -1.2619 Td
+-0.005 Tc
+(Cancel prepare for update)Tj
+0 -1.2619 Td
+-0.0049 Tc
+(Quit procedure \(flag clear\))Tj
+-1.4048 -1.2619 Td
+0 Tc
+(End If)Tj
+ET
+
+endstream
+endobj
+13 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 14 0 R
+/BitsPerComponent 8
+/Length 205
+>>
+stream
+J3Vsg3$]7K#D>EP:q1$o*=mro@So+\<\5,H7Uo<*jE<[.O@WnYQc,1a-^756Z8lI(
+>q_R=@.L6qWbjM]8*'/R[.[?WTMT<$3>D=L8#/rEPe(C'=!iF2.CD0I9!(sl<U3YR
+j_hb;XApfP4!g2"8[MHuf"5HR^MUJJ-$L4QVN#]&?*.1djn>m+^gM+`4=1jRLW!YA<sT'~>
+endstream
+endobj
+14 0 obj
+[ /Indexed /DeviceRGB 255 15 0 R ]
+endobj
+15 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 548
+>>
+stream
+J,g]_#S7%CJ:^&En7Y35JD=N]R83t0<W<5\^Z+`2ciQ!AO:'o7:]XTfJ<DCXNEIM*
+86(6kTT*%urXu5oc4CYC<8jl;J'J$'=Y13d6rd)&Zq('+Wu"#iePULkDG)X7'k[\R
+FC%KgP?8A3"]^,S@"6fYnnEcG<Et_\V"/4f,./hf;rmueI&_BoPu$Z8WZ7I18$,E5
+FSTHnj"Qg!l]UJ]RLM<Q;ud!17WQO2c<9EmaXj/pFh_AHf3-lQBi0Oj,nhkHp5^u%
+bjQJ7gsVNdRRa1fD1t`G2N:Gm1E#9uV43_Wk$9Jh-`(OZhfa%?9ktu?Qu+b2RG?MA
+gmLrd;u3$XLOkk?-hP!?r]Madd!`<*SH]5:\1b.RTrO(*=;@]p6HZ.@$VHqT.uV:H
+`?iY_%bIWD4+*MH$"M&PVluljV(k^9k,#%lC7(;9XomshWiBf;R]$R'2O=S]ZuWIO
+Z-(Lu/kNAR`[U8K%+VkKb%Tk99T.-n.Bi$7!]"XSP8,<7XGWsT.09-e'EnM.L8r>k
+0T;dK!WIV"~>
+endstream
+endobj
+xref
+0 16
+0000000000 65535 f 
+0000000015 00000 n 
+0000000074 00000 n 
+0000000114 00000 n 
+0000000163 00000 n 
+0000000376 00000 n 
+0000000504 00000 n 
+0000001900 00000 n 
+0000002025 00000 n 
+0000002151 00000 n 
+0000002273 00000 n 
+0000002405 00000 n 
+0000002452 00000 n 
+0000004485 00000 n 
+0000004840 00000 n 
+0000004891 00000 n 
+trailer
+<<
+/Size 16
+/Root 3 0 R
+/Info 2 0 R
+>>
+startxref
+5529
+%%EOF

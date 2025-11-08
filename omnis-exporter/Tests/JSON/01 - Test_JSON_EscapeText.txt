@@ -1,0 +1,111 @@
+; Test_JSON_EscapeText
+; Tests the JSON_EscapeText procedure with various edge cases
+
+Local variable input (Character 10000000)
+Local variable output (Character 10000000)
+Local variable expected (Character 10000000)
+Local variable testNum (Long integer)
+Local variable passed (Long integer)
+Local variable failed (Long integer)
+Local variable results (Character 10000000)
+
+Calculate passed as 0
+Calculate failed as 0
+Calculate results as 'JSON_EscapeText Test Results:' 
+
+; Test 1: Basic string with no special characters
+Calculate testNum as 1
+Calculate input as 'Hello World'
+Calculate expected as 'Hello World'
+Call procedure JSON/1 (input,output)
+If output=expected
+  Calculate passed as passed+1
+  Calculate results as con(results,chr(13),chr(10),'Test ',testNum,' PASSED: Basic string')
+Else
+  Calculate failed as failed+1
+  Calculate results as con(results,chr(13),chr(10),'Test ',testNum,' FAILED: Expected "',expected,'" got "',output,'"')
+End If
+
+; Test 2: String with double quotes
+Calculate testNum as 2
+Calculate input as 'He said "Hello"'
+Calculate expected as 'He said \"Hello\"'
+Call procedure JSON/1 (input,output)
+If output=expected
+  Calculate passed as passed+1
+  Calculate results as con(results,chr(13),chr(10),'Test ',testNum,' PASSED: Double quotes')
+Else
+  Calculate failed as failed+1
+  Calculate results as con(results,chr(13),chr(10),'Test ',testNum,' FAILED: Expected "',expected,'" got "',output,'"')
+End If
+
+; Test 3: String with backslash
+Calculate testNum as 3
+Calculate input as 'C:\\Users\\Path'
+Calculate expected as 'C:\\\\Users\\\\Path'
+Call procedure JSON/1 (input,output)
+If output=expected
+  Calculate passed as passed+1
+  Calculate results as con(results,chr(13),chr(10),'Test ',testNum,' PASSED: Backslash')
+Else
+  Calculate failed as failed+1
+  Calculate results as con(results,chr(13),chr(10),'Test ',testNum,' FAILED: Expected "',expected,'" got "',output,'"')
+End If
+
+; Test 4: String with line feed
+Calculate testNum as 4
+Calculate input as con('Line1',chr(10),'Line2')
+Calculate expected as 'Line1\\nLine2'
+Call procedure JSON/1 (input,output)
+If output=expected
+  Calculate passed as passed+1
+  Calculate results as con(results,chr(13),chr(10),'Test ',testNum,' PASSED: Line feed')
+Else
+  Calculate failed as failed+1
+  Calculate results as con(results,chr(13),chr(10),'Test ',testNum,' FAILED: Expected "',expected,'" got "',output,'"')
+End If
+
+; Test 5: String with tab
+Calculate testNum as 5
+Calculate input as con('Col1',chr(9),'Col2')
+Calculate expected as 'Col1\\tCol2'
+Call procedure JSON/1 (input,output)
+If output=expected
+  Calculate passed as passed+1
+  Calculate results as con(results,chr(13),chr(10),'Test ',testNum,' PASSED: Tab')
+Else
+  Calculate failed as failed+1
+  Calculate results as con(results,chr(13),chr(10),'Test ',testNum,' FAILED: Expected "',expected,'" got "',output,'"')
+End If
+
+; Test 6: Empty string
+Calculate testNum as 6
+Calculate input as ''
+Calculate expected as ''
+Call procedure JSON/1 (input,output)
+If output=expected
+  Calculate passed as passed+1
+  Calculate results as con(results,chr(13),chr(10),'Test ',testNum,' PASSED: Empty string')
+Else
+  Calculate failed as failed+1
+  Calculate results as con(results,chr(13),chr(10),'Test ',testNum,' FAILED: Expected empty, got "',output,'"')
+End If
+
+; Test 7: Combined special characters
+Calculate testNum as 7
+Calculate input as con('Path: "C:\\test"',chr(9),'Value',chr(10),'Next')
+Calculate expected as 'Path: \\"C:\\\\test\\"\\tValue\\nNext'
+Call procedure JSON/1 (input,output)
+If output=expected
+  Calculate passed as passed+1
+  Calculate results as con(results,chr(13),chr(10),'Test ',testNum,' PASSED: Combined special chars')
+Else
+  Calculate failed as failed+1
+  Calculate results as con(results,chr(13),chr(10),'Test ',testNum,' FAILED: Expected "',expected,'" got "',output,'"')
+End If
+
+; Summary
+Calculate results as con(results,chr(13),chr(10),chr(13),chr(10),'Summary: ',passed,' passed, ',failed,' failed')
+
+OK message {[results]}
+Quit procedure

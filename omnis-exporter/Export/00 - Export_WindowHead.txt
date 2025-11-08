@@ -1,0 +1,77 @@
+; Export_WindowHead(refnum, winRef)
+Parameter refnum (Long integer)
+Parameter winRef (Item reference)
+Local variable H (Item reference)
+Set reference H to winRef.$head
+
+Call procedure JSON/1 (refnum,',"head":{') {JSON_Write}
+
+; strings
+Call procedure JSON/3 (refnum,'title',H.$title) {JSON_WriteKeyString}
+
+; numbers
+Call procedure JSON/1 (refnum,',') {JSON_Write}
+Call procedure JSON/4 (refnum,'top',H.$top) {JSON_WriteKeyNumber}
+Call procedure JSON/1 (refnum,',') {JSON_Write}
+Call procedure JSON/4 (refnum,'left',H.$left) {JSON_WriteKeyNumber}
+Call procedure JSON/1 (refnum,',') {JSON_Write}
+Call procedure JSON/4 (refnum,'height',H.$height) {JSON_WriteKeyNumber}
+Call procedure JSON/1 (refnum,',') {JSON_Write}
+Call procedure JSON/4 (refnum,'width',H.$width) {JSON_WriteKeyNumber}
+Call procedure JSON/1 (refnum,',') {JSON_Write}
+Call procedure JSON/4 (refnum,'style',H.$style) {JSON_WriteKeyNumber}
+
+; booleans
+Call procedure JSON/1 (refnum,',') {JSON_Write}
+Call procedure JSON/5 (refnum,'closebox',H.$closebox) {JSON_WriteKeyBool}
+Call procedure JSON/1 (refnum,',') {JSON_Write}
+Call procedure JSON/5 (refnum,'growbox',H.$growbox) {JSON_WriteKeyBool}
+Call procedure JSON/1 (refnum,',') {JSON_Write}
+Call procedure JSON/5 (refnum,'zoombox',H.$zoombox) {JSON_WriteKeyBool}
+Call procedure JSON/1 (refnum,',') {JSON_Write}
+Call procedure JSON/5 (refnum,'minimizebox',H.$minimizebox) {JSON_WriteKeyBool}
+Call procedure JSON/1 (refnum,',') {JSON_Write}
+Call procedure JSON/5 (refnum,'horzscroll',H.$horzscroll) {JSON_WriteKeyBool}
+Call procedure JSON/1 (refnum,',') {JSON_Write}
+Call procedure JSON/5 (refnum,'vertscroll',H.$vertscroll) {JSON_WriteKeyBool}
+Call procedure JSON/1 (refnum,',') {JSON_Write}
+Call procedure JSON/5 (refnum,'showcommands',H.$showcommands) {JSON_WriteKeyBool}
+Call procedure JSON/1 (refnum,',') {JSON_Write}
+Call procedure JSON/5 (refnum,'clickbehind',H.$clickbehind) {JSON_WriteKeyBool}
+Call procedure JSON/1 (refnum,',') {JSON_Write}
+Call procedure JSON/5 (refnum,'keepclicks',H.$keepclicks) {JSON_WriteKeyBool}
+Call procedure JSON/1 (refnum,',') {JSON_Write}
+Call procedure JSON/5 (refnum,'enablemenu',H.$enablemenu) {JSON_WriteKeyBool}
+Call procedure JSON/1 (refnum,',') {JSON_Write}
+Call procedure JSON/5 (refnum,'bringinfront',H.$bringinfront) {JSON_WriteKeyBool}
+Call procedure JSON/1 (refnum,',') {JSON_Write}
+Call procedure JSON/5 (refnum,'showgrid',H.$showgrid) {JSON_WriteKeyBool}
+Call procedure JSON/1 (refnum,',') {JSON_Write}
+Call procedure JSON/5 (refnum,'aligntogrid',H.$aligntogrid) {JSON_WriteKeyBool}
+Call procedure JSON/1 (refnum,',') {JSON_Write}
+Call procedure JSON/5 (refnum,'sizetogrid',H.$sizetogrid) {JSON_WriteKeyBool}
+Call procedure JSON/1 (refnum,',') {JSON_Write}
+Call procedure JSON/5 (refnum,'defaultsizes',H.$defaultsizes) {JSON_WriteKeyBool}
+Call procedure JSON/1 (refnum,',') {JSON_Write}
+Call procedure JSON/5 (refnum,'showtitle',H.$showtitle) {JSON_WriteKeyBool}
+Call procedure JSON/1 (refnum,',') {JSON_Write}
+Call procedure JSON/5 (refnum,'modelessdata',H.$modelessdata) {JSON_WriteKeyBool}
+
+; numeric extras
+Call procedure JSON/1 (refnum,',') {JSON_Write}
+Call procedure JSON/4 (refnum,'backcolor',H.$backcolor) {JSON_WriteKeyNumber}
+Call procedure JSON/1 (refnum,',') {JSON_Write}
+Call procedure JSON/4 (refnum,'backpattern',H.$backpattern) {JSON_WriteKeyNumber}
+Call procedure JSON/1 (refnum,',') {JSON_Write}
+Call procedure JSON/4 (refnum,'horzgrid',H.$horzgrid) {JSON_WriteKeyNumber}
+Call procedure JSON/1 (refnum,',') {JSON_Write}
+Call procedure JSON/4 (refnum,'vertgrid',H.$vertgrid) {JSON_WriteKeyNumber}
+
+; strings
+Call procedure JSON/1 (refnum,',') {JSON_Write}
+Call procedure JSON/3 (refnum,'startfield',H.$startfield) {JSON_WriteKeyString}
+Call procedure JSON/1 (refnum,',') {JSON_Write}
+Call procedure JSON/3 (refnum,'proc',H.$proc) {JSON_WriteKeyString}
+
+Call procedure JSON/1 (refnum,'}') {JSON_Write}
+Quit procedure
