@@ -66,7 +66,7 @@ def main():
     
     # Define source and destination folders
     ref_folder = script_dir / "ref"
-    docs_folder = script_dir / "docs"
+    docs_folder = script_dir / "docs-md"
     
     # Verify ref folder exists
     if not ref_folder.exists():
