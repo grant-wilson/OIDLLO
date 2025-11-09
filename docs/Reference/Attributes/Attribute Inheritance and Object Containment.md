@@ -1,41 +1,21 @@
-âœ“ List directory . (19 files)
-
 # Attribute Inheritance and Object Containment
 
-Omnis Studio implements two fundamental hierarchies: an **attribute tree** and an **object tree**. The attribute tree defines the relationship between object attributes and how objects inherit attributes from their parent objects. The object tree defines the containment relationship between objectsâ€”which objects contain which other objects.
+## Overview
 
-## Syntax
+An object-oriented system has two hierarchies: an **attribute tree** and an **object tree**. 
 
-```omnis
-AttributeInheritance -> ParentObject.Attributes -> ChildObject.Attributes
-ObjectContainment -> ContainerObject -> ContainedObject
-```
+The **attribute tree** shows the relationship between object attributes and how an object inherits its attributes from other objects. The **object tree** shows the relationship between objectsâ€”which object contains which other objects.
 
-## Hierarchies
+## Hierarchies Explained
 
-### Attribute Tree
-The attribute tree shows inheritance relationships between object attributes:
+### Attribute Inheritance
 
-- **Can assign**: N/A (conceptual structure)
-- **Description**: Defines how child objects inherit and extend attributes from parent objects. For example, a Library inherits all Standard attributes and adds its own specific attributes.
+Standard and Library attributes in Omnis are examples of attribute inheritance. A library inherits all the standard attributes and adds its own attributes.
 
-### Object Tree
-The object tree shows containment relationships between objects:
+### Object Containment
 
-- **Can assign**: N/A (conceptual structure)
-- **Description**: Defines which objects contain other objects. For example, a File Format object contains all File Format Field objects for that file.
+File formats and file format fields are examples of object containment. The file format object contains all the file format fields for that file.
 
-## Examples
+## Documentation Organization
 
-```omnis
-; Standard attributes inherited by Library
-Library.$name
-Library.$version
-
-; File Format contains File Format Fields
-FileFormat.FieldList -> Field1, Field2, Field3
-```
-
-## Remarks
-
-The organization of attribute groups in this documentation follows the attribute tree structure. For a complete description of the attribute tree and object containment hierarchies, refer to the Omnis Developer's Guide.
+In this documentation, the order of the attribute groups follows the attribute tree. See the Omnis Developer's Guide for a complete description of that tree.

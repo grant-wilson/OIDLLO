@@ -1,16 +1,19 @@
 # $root.$modes
 
-The Omnis modes are contained in the `$root.$modes` group. An Omnis mode is an object that controls the behavior of the Omnis system. For example, the `$disableenter` object is used to enable or disable the Enter and Escape keys during data entry. Many of the Omnis modes take a true or false value and can be set appropriately to change the mode. Other objects in the `$modes` group report the current main file, the current list, and so on.
-
-## Syntax
+**Notation**
 
 ```omnis
 [$root.]$modes.Attribute
 ```
 
+Where:
+- `Attribute` - an Omnis modes attribute
+
+The Omnis modes are contained in the `$root.$modes` group. An Omnis mode is an object that controls the behavior of the Omnis system. For example, the `$disableenter` object is used to enable or disable the Enter and Escape keys during data entry. Many of the Omnis modes take a true or false value and can be set appropriately to change the mode. Other objects in the `$modes` group report the current main file, the current list, and so on.
+
 ## Attributes
 
-| Attribute | Can Assign | Description |
+| Attribute | Can assign | Description |
 |-----------|------------|-------------|
 | `$libopen` | NO | true if Omnis is in the "library open" state, that is, a library is open and the Design menu is enabled |
 | `$nocanceltest` | YES | true if Disable cancel test at loops is enabled |

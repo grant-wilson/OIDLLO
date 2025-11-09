@@ -1,20 +1,23 @@
 # $root Attributes
 
-The `$root` object is the object at the base of the entire tree of objects in Omnis. It contains all other objects, and every complete dot notation expression includes `$root` (see the standard attributes `$fullname` and `$canomit`).
-
-The order of attributes that have `$canomit` set to true is important, since this determines the precedence of ambiguous notation. For example, `$lvars` comes before `$fvars`, so local variables are found in preference to format variables.
-
-## Syntax
+## Notation
 
 ```omnis
 [$root.]Attribute
 ```
 
-Where `Attribute` is a root object attribute.
+Where:
+- `Attribute` - a root object attribute
+
+## Description
+
+The `$root` object is the object at the base of the entire tree of objects. The root object contains all other objects, and every complete dot notation expression includes `$root` (see the standard attributes `$fullname` and `$canomit`).
+
+The order of the attributes that have `$canomit` set to true is important, since this determines the precedence of ambiguous notation. For example, `$lvars` comes before `$fvars`, so local variables are found in preference to format variables.
 
 ## Attributes
 
-`$root` has all standard attributes together with the following:
+The `$root` object has all the standard attributes together with the following attributes:
 
 | Attribute | Can Assign | Description |
 |-----------|------------|-------------|
@@ -37,19 +40,3 @@ Where `Attribute` is a root object attribute.
 | `$cwind` | NO | Current open window |
 | `$topwind` | NO | Topmost open window |
 | `$dlib` | YES | Design library |
-
-## Examples
-
-```omnis
-; Access the current library name
-Do $clib.$name Returns lLibraryName
-
-; Get a list of all constants with their descriptions
-Do $constants.$makelist($ref.$name,$ref.$desc) Returns lConstantsList
-
-; Access local variables
-Calculate lValue as $lvars.myLocalVar
-
-; Reference the current data file
-Do $cdata.$sendall(kSessionDBLogon)
-```

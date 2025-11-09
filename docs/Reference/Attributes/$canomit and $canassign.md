@@ -1,48 +1,36 @@
 # $canomit and $canassign
 
-Omnis provides two standard method attributes that determine how objects can be used in dot notation expressions: `$canomit` for shortening notation strings and `$canassign` for determining assignability.
+## Overview
 
-## Syntax
+Two standard method attributes determine what you can put into dot notation expressions: `$canomit` and `$canassign`.
 
-```omnis
-$canomit
-$canassign
-```
+## $canomit
 
-## Attributes
+Notation strings are often long but can be shortened by omitting certain intermediate items. The `$canomit` method for an intermediate item returns `kTrue` if you can leave the attribute out of an expression.
 
-### $canomit
-
-- **Can assign**: NO
-- **Description**: Returns `kTrue` if the object can be omitted from dot notation expressions, allowing you to shorten notation strings by leaving out certain intermediate items.
-
-### $canassign
-
-- **Can assign**: NO
-- **Description**: Returns `kTrue` if you can use the `$assign` method to assign a value to an object.
-
-## Examples
-
-### Using $canomit
+### Example
 
 ```omnis
-; Check if $clib can be omitted
 $root.$clib.$canomit
-; Returns kTrue
-
-; Full notation with all intermediate objects
-$root.$clib.$windows.MyWindow.$head.$closebox
-
-; Shortened notation with intermediate objects omitted
-$windows.MyWindow.$head.$closebox
-; This expression produces the identical result
 ```
 
-## Remarks
+This expression returns `kTrue`, indicating that you can omit the root object and the current library from notation expressions.
 
-### Objects that support $canomit
+```omnis
+$root.$clib.$windows.MyWindow.$head.$closebox
+```
 
-The `$canomit` attribute returns `kTrue` only for the following eleven items:
+This expression refers to the close box on the window MyWindow in the current library.
+
+```omnis
+$windows.MyWindow.$head.$closebox
+```
+
+This expression produces identical results, demonstrating the use of `$canomit`.
+
+### Omittable Items
+
+`$canomit` returns `kTrue` only for the following eleven items:
 
 - `$root`
 - `$constants`
@@ -56,6 +44,8 @@ The `$canomit` attribute returns `kTrue` only for the following eleven items:
 - `$lvars`
 - `$vals`
 
-### $canassign behavior
+## $canassign
 
-The `$canassign` attribute indicates whether an object supports value assignment through the `$assign` method. For example, window format objects can be copied using `$assign`, so their `$canassign` attribute returns `kTrue`. The assignability status for each attribute type is documented in the individual attribute reference sections.
+The `$canassign` attribute indicates whether you can use the `$assign` method to assign a value to an object.
+
+For example, `$assign(window format object)` copies the object. Therefore, `$canassign` for window format objects is set to `kTrue`. The `$canassign` status for each attribute is documented in the individual attribute reference pages.
