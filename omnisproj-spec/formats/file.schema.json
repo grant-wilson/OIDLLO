@@ -1,0 +1,100 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://omnis.net/schemas/formats/file.schema.json",
+  "title": "File Format",
+  "description": "Schema for Omnis file format definitions (data file structures)",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../common/format-metadata.schema.json"
+    }
+  ],
+  "required": ["head"],
+  "properties": {
+    "head": {
+      "type": "object",
+      "description": "File format header definition",
+      "properties": {
+        "filemode": {
+          "type": "string",
+          "description": "Initial file mode",
+          "enum": ["kReadwrite", "kReadonly", "kMemory", "kClosed"],
+          "default": "kReadwrite"
+        },
+        "indexes": {
+          "type": "array",
+          "description": "Index definitions for the file",
+          "items": {
+            "type": "object",
+            "required": ["name"],
+            "properties": {
+              "name": {
+                "type": "string",
+                "description": "Name of the index"
+              },
+              "parts": {
+                "type": "array",
+                "description": "Index parts/fields",
+                "items": {
+                  "type": "object",
+                  "required": ["fieldname"],
+                  "properties": {
+                    "fieldname": {
+                      "type": "string",
+                      "description": "Field name for this index part"
+                    },
+                    "descending": {
+                      "type": "boolean",
+                      "description": "True for descending order",
+                      "default": false
+                    },
+                    "casesensitive": {
+                      "type": "boolean",
+                      "description": "True for case-sensitive sorting",
+                      "default": true
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "connections": {
+          "type": "array",
+          "description": "File connections/relationships",
+          "items": {
+            "type": "object",
+            "required": ["filename"],
+            "properties": {
+              "filename": {
+                "type": "string",
+                "description": "Name of the connected file"
+              }
+            }
+          }
+        }
+      }
+    },
+    "formatVariables": {
+      "type": "array",
+      "description": "Format-level variables",
+      "items": {
+        "$ref": "../common/variable.schema.json"
+      }
+    },
+    "fields": {
+      "type": "array",
+      "description": "Field definitions for the file",
+      "items": {
+        "$ref": "../common/variable.schema.json"
+      }
+    },
+    "procedures": {
+      "type": "array",
+      "description": "Procedures defined for this file format",
+      "items": {
+        "$ref": "../common/procedure.schema.json"
+      }
+    }
+  }
+}

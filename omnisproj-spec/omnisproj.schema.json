@@ -1,0 +1,191 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://omnis.net/schemas/omnisproj.schema.json",
+  "title": "Omnis Project",
+  "description": "Root schema for an Omnis programming environment project file",
+  "type": "object",
+  "required": ["version", "name", "metadata"],
+  "properties": {
+    "version": {
+      "type": "string",
+      "description": "Schema version for the project file format",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$",
+      "default": "1.0.0"
+    },
+    "name": {
+      "type": "string",
+      "description": "Name of the library/project",
+      "minLength": 1,
+      "maxLength": 255
+    },
+    "metadata": {
+      "type": "object",
+      "description": "Project metadata",
+      "required": ["createDate"],
+      "properties": {
+        "description": {
+          "type": "string",
+          "description": "Description of the project"
+        },
+        "createDate": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Creation date of the project"
+        },
+        "modDate": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Last modification date of the project"
+        },
+        "version": {
+          "type": "string",
+          "description": "Version information for the project"
+        },
+        "author": {
+          "type": "string",
+          "description": "Author of the project"
+        }
+      }
+    },
+    "preferences": {
+      "type": "object",
+      "description": "Library preferences",
+      "properties": {
+        "shared": {
+          "type": "boolean",
+          "description": "True if the library file is open in shared mode",
+          "default": false
+        },
+        "locked": {
+          "type": "boolean",
+          "description": "True if the library is locked (not reversible)",
+          "default": false
+        },
+        "ignoreExternal": {
+          "type": "boolean",
+          "description": "Ignore external mode for the library",
+          "default": false
+        },
+        "controlProc": {
+          "type": "string",
+          "description": "Control procedure associated with the library"
+        }
+      }
+    },
+    "libraryVariables": {
+      "type": "array",
+      "description": "Library-level variables",
+      "items": {
+        "$ref": "common/variable.schema.json"
+      }
+    },
+    "files": {
+      "type": "array",
+      "description": "File format definitions in the project",
+      "items": {
+        "type": "object",
+        "required": ["name", "path"],
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Name of the file format"
+          },
+          "path": {
+            "type": "string",
+            "description": "Relative path to the file format JSON definition"
+          }
+        }
+      }
+    },
+    "windows": {
+      "type": "array",
+      "description": "Window format definitions in the project",
+      "items": {
+        "type": "object",
+        "required": ["name", "path"],
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Name of the window format"
+          },
+          "path": {
+            "type": "string",
+            "description": "Relative path to the window format JSON definition"
+          }
+        }
+      }
+    },
+    "menus": {
+      "type": "array",
+      "description": "Menu format definitions in the project",
+      "items": {
+        "type": "object",
+        "required": ["name", "path"],
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Name of the menu format"
+          },
+          "path": {
+            "type": "string",
+            "description": "Relative path to the menu format JSON definition"
+          }
+        }
+      }
+    },
+    "reports": {
+      "type": "array",
+      "description": "Report format definitions in the project",
+      "items": {
+        "type": "object",
+        "required": ["name", "path"],
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Name of the report format"
+          },
+          "path": {
+            "type": "string",
+            "description": "Relative path to the report format JSON definition"
+          }
+        }
+      }
+    },
+    "searches": {
+      "type": "array",
+      "description": "Search format definitions in the project",
+      "items": {
+        "type": "object",
+        "required": ["name", "path"],
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Name of the search format"
+          },
+          "path": {
+            "type": "string",
+            "description": "Relative path to the search format JSON definition"
+          }
+        }
+      }
+    },
+    "systemFormats": {
+      "type": "array",
+      "description": "System format definitions in the project (tables, toolgroups, etc.)",
+      "items": {
+        "type": "object",
+        "required": ["name", "path"],
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Name of the system format"
+          },
+          "path": {
+            "type": "string",
+            "description": "Relative path to the system format JSON definition"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "$schema": "../formats/window.schema.json",
+  "name": "MainWindow",
+  "desc": "Main application window",
+  "formatType": "kWindow",
+  "createDate": "2025-11-08T00:00:00Z",
+  "modDate": "2025-11-08T00:00:00Z",
+  "version": "1.0",
+  "protected": false,
+  "external": false,
+  "head": {
+    "title": "Sample Application",
+    "top": 100,
+    "left": 100,
+    "height": 600,
+    "width": 800,
+    "style": "kTitle",
+    "closebox": true,
+    "growbox": true,
+    "zoombox": true,
+    "minimizebox": true,
+    "horzscroll": false,
+    "vertscroll": false,
+    "showcommands": false,
+    "clickbehind": false,
+    "keepclicks": false,
+    "enablemenu": true,
+    "bringinfront": false,
+    "backcolor": 15,
+    "backpattern": 0,
+    "showgrid": true,
+    "aligntogrid": true,
+    "sizetogrid": false,
+    "horzgrid": 8,
+    "vertgrid": 8,
+    "defaultsizes": false,
+    "showtitle": true,
+    "modelessdata": false,
+    "startfield": "fUsername",
+    "proc": ""
+  },
+  "formatVariables": [
+    {
+      "name": "ivWindowTitle",
+      "desc": "Dynamic window title",
+      "objType": "kCharacter",
+      "objSubtype": "kSimplechar",
+      "objSublen": 100,
+      "objInitval": "Welcome"
+    }
+  ],
+  "procedures": [
+    {
+      "name": "$construct",
+      "procText": "; Window constructor\nLocal variable lTitle (Character 100)\nCalculate lTitle as 'Sample Application - Version 1.0'\nDo ivWindowTitle.$assign(lTitle)\nQuit procedure",
+      "localVariables": [
+        {
+          "name": "lTitle",
+          "objType": "kCharacter",
+          "objSubtype": "kSimplechar",
+          "objSublen": 100
+        }
+      ]
+    },
+    {
+      "name": "$event",
+      "procText": "; Window event handler\nOn evClose\n  Close window instance\nEnd On\nQuit procedure",
+      "localVariables": []
+    },
+    {
+      "name": "btnLogin_Click",
+      "procText": "; Login button click handler\nLocal variable lUsername (Character 50)\nCalculate lUsername as fUsername.$contents\nIf len(lUsername)=0\n  OK message {Please enter a username}\n  Quit procedure\nEnd If\nDo gCurrentUser.$assign(lUsername)\nOK message (con('Welcome, ',lUsername,'!'))\nQuit procedure",
+      "localVariables": [
+        {
+          "name": "lUsername",
+          "objType": "kCharacter",
+          "objSubtype": "kSimplechar",
+          "objSublen": 50
+        }
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "name": "lblUsername",
+      "objType": "kText",
+      "top": 20,
+      "left": 20,
+      "height": 20,
+      "width": 100,
+      "visible": true,
+      "enabled": true,
+      "text": "Username:",
+      "backcolor": 15,
+      "forecolor": 1,
+      "font": "Arial",
+      "fontsize": 10
+    },
+    {
+      "name": "fUsername",
+      "objType": "kEditfield",
+      "top": 20,
+      "left": 130,
+      "height": 20,
+      "width": 200,
+      "visible": true,
+      "enabled": true,
+      "text": "",
+      "dataname": "",
+      "editable": true,
+      "backcolor": 16,
+      "forecolor": 1,
+      "font": "Arial",
+      "fontsize": 10,
+      "order": 1
+    },
+    {
+      "name": "btnLogin",
+      "objType": "kPushbutton",
+      "top": 50,
+      "left": 130,
+      "height": 25,
+      "width": 80,
+      "visible": true,
+      "enabled": true,
+      "text": "Login",
+      "event": "btnLogin_Click",
+      "backcolor": 15,
+      "forecolor": 1,
+      "font": "Arial",
+      "fontsize": 10,
+      "order": 2
+    }
+  ],
+  "backgroundObjects": [
+    {
+      "name": "bgBox",
+      "objType": "kBox",
+      "top": 10,
+      "left": 10,
+      "height": 80,
+      "width": 350,
+      "visible": true,
+      "backcolor": 0,
+      "bordercolor": 1
+    }
+  ]
+}

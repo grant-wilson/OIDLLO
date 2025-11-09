@@ -1,0 +1,191 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://omnis.net/schemas/formats/window.schema.json",
+  "title": "Window Format",
+  "description": "Schema for Omnis window format definitions",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../common/format-metadata.schema.json"
+    }
+  ],
+  "required": ["head"],
+  "properties": {
+    "head": {
+      "type": "object",
+      "description": "Window header definition",
+      "required": ["title"],
+      "properties": {
+        "title": {
+          "type": "string",
+          "description": "Window title"
+        },
+        "top": {
+          "type": "integer",
+          "description": "Position of the top edge of the window in pixels"
+        },
+        "left": {
+          "type": "integer",
+          "description": "Position of the left edge of the window in pixels"
+        },
+        "height": {
+          "type": "integer",
+          "description": "Height of the window in pixels",
+          "minimum": 0
+        },
+        "width": {
+          "type": "integer",
+          "description": "Width of the window in pixels",
+          "minimum": 0
+        },
+        "style": {
+          "type": "string",
+          "description": "Window style",
+          "enum": ["kTitle", "kDialog", "kSimple", "kNoframe", "kPalette"]
+        },
+        "closebox": {
+          "type": "boolean",
+          "description": "True if the window has a close box",
+          "default": false
+        },
+        "growbox": {
+          "type": "boolean",
+          "description": "True if the window has a grow box/border",
+          "default": false
+        },
+        "zoombox": {
+          "type": "boolean",
+          "description": "True if the window has a zoom/maximize box",
+          "default": false
+        },
+        "minimizebox": {
+          "type": "boolean",
+          "description": "True if the window has a minimize box",
+          "default": false
+        },
+        "horzscroll": {
+          "type": "boolean",
+          "description": "True if the window has a horizontal scroll bar",
+          "default": false
+        },
+        "vertscroll": {
+          "type": "boolean",
+          "description": "True if the window has a vertical scroll bar",
+          "default": false
+        },
+        "showcommands": {
+          "type": "boolean",
+          "description": "True if the window has show commands menu enabled",
+          "default": false
+        },
+        "clickbehind": {
+          "type": "boolean",
+          "description": "True if the window allows clicks behind",
+          "default": false
+        },
+        "keepclicks": {
+          "type": "boolean",
+          "description": "True if the window has keep bring to front clicks enabled",
+          "default": false
+        },
+        "enablemenu": {
+          "type": "boolean",
+          "description": "True if the window has enable menu bar enabled",
+          "default": false
+        },
+        "bringinfront": {
+          "type": "boolean",
+          "description": "True if the window has bring in front of palettes enabled",
+          "default": false
+        },
+        "backcolor": {
+          "type": "integer",
+          "description": "Background color: 1-16 for color table entry or color constant",
+          "minimum": 0
+        },
+        "backpattern": {
+          "type": "integer",
+          "description": "Background pattern: 1-16",
+          "minimum": 0,
+          "maximum": 16
+        },
+        "showgrid": {
+          "type": "boolean",
+          "description": "True if show grid is enabled",
+          "default": false
+        },
+        "aligntogrid": {
+          "type": "boolean",
+          "description": "True if align to grid is enabled",
+          "default": false
+        },
+        "sizetogrid": {
+          "type": "boolean",
+          "description": "True if size to grid is enabled",
+          "default": false
+        },
+        "horzgrid": {
+          "type": "integer",
+          "description": "Horizontal grid size",
+          "minimum": 0
+        },
+        "vertgrid": {
+          "type": "integer",
+          "description": "Vertical grid size",
+          "minimum": 0
+        },
+        "defaultsizes": {
+          "type": "boolean",
+          "description": "True if use default sizes is enabled",
+          "default": false
+        },
+        "showtitle": {
+          "type": "boolean",
+          "description": "Show window title option for palette and dialog windows",
+          "default": true
+        },
+        "modelessdata": {
+          "type": "boolean",
+          "description": "True if modeless enter data is enabled",
+          "default": false
+        },
+        "startfield": {
+          "type": "string",
+          "description": "First enterable field of the window"
+        },
+        "proc": {
+          "type": "string",
+          "description": "Procedure containing the object (may be empty)"
+        }
+      }
+    },
+    "formatVariables": {
+      "type": "array",
+      "description": "Format-level variables",
+      "items": {
+        "$ref": "../common/variable.schema.json"
+      }
+    },
+    "procedures": {
+      "type": "array",
+      "description": "Procedures defined for this window",
+      "items": {
+        "$ref": "../common/procedure.schema.json"
+      }
+    },
+    "objects": {
+      "type": "array",
+      "description": "Window objects (controls, fields, etc.)",
+      "items": {
+        "$ref": "../common/window-object.schema.json"
+      }
+    },
+    "backgroundObjects": {
+      "type": "array",
+      "description": "Background objects for the window",
+      "items": {
+        "$ref": "../common/window-object.schema.json"
+      }
+    }
+  }
+}

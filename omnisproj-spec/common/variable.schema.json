@@ -1,0 +1,91 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://omnis.net/schemas/common/variable.schema.json",
+  "title": "Variable or Field",
+  "description": "Schema for Omnis variables and fields",
+  "type": "object",
+  "required": ["name", "objType"],
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Name of the field or variable",
+      "minLength": 1,
+      "maxLength": 255
+    },
+    "desc": {
+      "type": "string",
+      "description": "Description of the field or variable"
+    },
+    "ident": {
+      "type": "integer",
+      "description": "Unique numeric identifier of the field or variable within its group"
+    },
+    "objType": {
+      "type": "string",
+      "description": "Field or variable type",
+      "enum": [
+        "kCharacter",
+        "kInteger",
+        "kNumber",
+        "kDate",
+        "kBoolean",
+        "kSequence",
+        "kPicture",
+        "kList",
+        "kBinary",
+        "kItemref",
+        "kFieldname"
+      ]
+    },
+    "objSubtype": {
+      "type": "string",
+      "description": "Field or variable subtype, depends on objType",
+      "enum": [
+        "kSimplechar",
+        "kNatchar",
+        "kLongint",
+        "kShortint",
+        "kFloatdp",
+        "k0dp",
+        "k1dp",
+        "k2dp",
+        "k3dp",
+        "k4dp",
+        "k5dp",
+        "k6dp",
+        "k8dp",
+        "k10dp",
+        "k12dp",
+        "k14dp",
+        "kDate1900",
+        "kDate1980",
+        "kDate2000",
+        "kTime",
+        "kDatetime"
+      ]
+    },
+    "objSublen": {
+      "type": "integer",
+      "description": "Length of a field or variable of type character",
+      "minimum": 0
+    },
+    "objInitval": {
+      "description": "Initial value for the variable"
+    },
+    "initNull": {
+      "type": "boolean",
+      "description": "True if the field is initially null",
+      "default": false
+    },
+    "noNull": {
+      "type": "boolean",
+      "description": "True if nulls are not allowed for the field",
+      "default": false
+    },
+    "isIndexed": {
+      "type": "boolean",
+      "description": "True if at least one index exists for the field",
+      "default": false
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://omnis.net/schemas/formats/search.schema.json",
+  "title": "Search Format",
+  "description": "Schema for Omnis search format definitions (query criteria)",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../common/format-metadata.schema.json"
+    }
+  ],
+  "properties": {
+    "formatVariables": {
+      "type": "array",
+      "description": "Format-level variables",
+      "items": {
+        "$ref": "../common/variable.schema.json"
+      }
+    },
+    "procedures": {
+      "type": "array",
+      "description": "Procedures defined for this search format",
+      "items": {
+        "$ref": "../common/procedure.schema.json"
+      }
+    },
+    "searchLines": {
+      "type": "array",
+      "description": "Search criteria lines",
+      "items": {
+        "type": "object",
+        "required": ["linetype"],
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Name of the search line"
+          },
+          "linetype": {
+            "type": "string",
+            "description": "Search line type",
+            "enum": [
+              "kSLgte",
+              "kSLlte",
+              "kSLeq",
+              "kSLneq",
+              "kSLcon",
+              "kSLbeg",
+              "kSLand",
+              "kSLor",
+              "kSLcalc"
+            ]
+          },
+          "fieldname": {
+            "type": "string",
+            "description": "Field name for the search criteria"
+          },
+          "text": {
+            "type": "string",
+            "description": "Text or calculation stored with the search line"
+          }
+        }
+      }
+    }
+  }
+}

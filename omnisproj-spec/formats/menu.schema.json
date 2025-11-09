@@ -1,0 +1,119 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://omnis.net/schemas/formats/menu.schema.json",
+  "title": "Menu Format",
+  "description": "Schema for Omnis menu format definitions",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../common/format-metadata.schema.json"
+    }
+  ],
+  "properties": {
+    "formatVariables": {
+      "type": "array",
+      "description": "Format-level variables",
+      "items": {
+        "$ref": "../common/variable.schema.json"
+      }
+    },
+    "procedures": {
+      "type": "array",
+      "description": "Procedures defined for this menu",
+      "items": {
+        "$ref": "../common/procedure.schema.json"
+      }
+    },
+    "menuItems": {
+      "type": "array",
+      "description": "Menu items and structure",
+      "items": {
+        "type": "object",
+        "required": ["text"],
+        "properties": {
+          "text": {
+            "type": "string",
+            "description": "Text displayed for the menu item"
+          },
+          "shortcut": {
+            "type": "string",
+            "description": "Keyboard shortcut for the menu item"
+          },
+          "enabled": {
+            "type": "boolean",
+            "description": "True if the menu item is enabled",
+            "default": true
+          },
+          "checked": {
+            "type": "boolean",
+            "description": "True if the menu item is checked",
+            "default": false
+          },
+          "separator": {
+            "type": "boolean",
+            "description": "True if this is a separator line",
+            "default": false
+          },
+          "procedure": {
+            "type": "string",
+            "description": "Procedure to execute when the menu item is selected"
+          },
+          "submenu": {
+            "type": "array",
+            "description": "Submenu items",
+            "items": {
+              "$ref": "#/properties/menuItems/items"
+            }
+          }
+        }
+      }
+    },
+    "toolgroup": {
+      "type": "object",
+      "description": "Tool group (toolbar) associated with the menu",
+      "properties": {
+        "controls": {
+          "type": "array",
+          "description": "Toolbar controls",
+          "items": {
+            "type": "object",
+            "properties": {
+              "type": {
+                "type": "string",
+                "description": "Type of toolbar control",
+                "enum": [
+                  "kButton",
+                  "kDroplist",
+                  "kEditfield",
+                  "kCheckbox",
+                  "kSeparator"
+                ]
+              },
+              "text": {
+                "type": "string",
+                "description": "Text for the control"
+              },
+              "tooltip": {
+                "type": "string",
+                "description": "Tooltip text"
+              },
+              "iconid": {
+                "type": "integer",
+                "description": "Icon identifier"
+              },
+              "enabled": {
+                "type": "boolean",
+                "description": "True if the control is enabled",
+                "default": true
+              },
+              "procedure": {
+                "type": "string",
+                "description": "Procedure to execute"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

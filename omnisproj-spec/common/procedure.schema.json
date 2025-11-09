@@ -1,0 +1,27 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://omnis.net/schemas/common/procedure.schema.json",
+  "title": "Procedure",
+  "description": "Schema for Omnis procedure definitions",
+  "type": "object",
+  "required": ["name"],
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Name of the procedure",
+      "minLength": 1,
+      "maxLength": 255
+    },
+    "procText": {
+      "type": "string",
+      "description": "Procedure commands in text form"
+    },
+    "localVariables": {
+      "type": "array",
+      "description": "Local variables for the procedure",
+      "items": {
+        "$ref": "variable.schema.json"
+      }
+    }
+  }
+}

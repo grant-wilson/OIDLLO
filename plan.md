@@ -1,0 +1,14 @@
+- omnisproj project format
+- json schema for each type: window, menu, etc.
+- omnis lbr with window to import, and window to export
+- import takes omnisproj reference, clears and then imports the library
+- export takes lbr choice and output path and saves the omnisproj
+- new takes omnisproj and creates a new lbr
+---
+- create test omnisprojs, run import, export, and new
+---
+- csharp library to open omnisproj
+- csharp library to parse omnis programming language
+- csharp library to generate program from omnisproj
+- csharp library for runtime (core/interfaces, etc.)
+- csharp library for winforms runtime

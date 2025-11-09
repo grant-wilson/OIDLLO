@@ -1,0 +1,53 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://omnis.net/schemas/common/format-metadata.schema.json",
+  "title": "Format Metadata",
+  "description": "Common metadata for all Omnis format objects",
+  "type": "object",
+  "required": ["name"],
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Name of the format",
+      "minLength": 1,
+      "maxLength": 255
+    },
+    "desc": {
+      "type": "string",
+      "description": "Description of the format"
+    },
+    "ident": {
+      "type": "integer",
+      "description": "Unique numeric identifier of the format within its group"
+    },
+    "formatType": {
+      "type": "string",
+      "description": "Type of the format",
+      "enum": ["kFile", "kWindow", "kReport", "kSearch", "kMenu", "kTable"]
+    },
+    "modDate": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Last modification date for the format"
+    },
+    "createDate": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Creation date for the format"
+    },
+    "version": {
+      "type": "string",
+      "description": "Version information for the format"
+    },
+    "protected": {
+      "type": "boolean",
+      "description": "True if the format is protected (not reversible)",
+      "default": false
+    },
+    "external": {
+      "type": "boolean",
+      "description": "True if the format is external",
+      "default": false
+    }
+  }
+}

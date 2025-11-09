@@ -1,0 +1,173 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://omnis.net/schemas/formats/report.schema.json",
+  "title": "Report Format",
+  "description": "Schema for Omnis report format definitions",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../common/format-metadata.schema.json"
+    }
+  ],
+  "required": ["head"],
+  "properties": {
+    "head": {
+      "type": "object",
+      "description": "Report header definition",
+      "properties": {
+        "topmargin": {
+          "type": "number",
+          "description": "Report top margin (in inches or cm depending on preferences)",
+          "minimum": 0
+        },
+        "leftmargin": {
+          "type": "number",
+          "description": "Report left margin (in inches or cm)",
+          "minimum": 0
+        },
+        "bottommargin": {
+          "type": "number",
+          "description": "Report bottom margin (in inches or cm)",
+          "minimum": 0
+        },
+        "recordspacing": {
+          "type": "number",
+          "description": "Report record spacing",
+          "minimum": 0
+        },
+        "repeatfactor": {
+          "type": "integer",
+          "description": "Report repeat factor",
+          "minimum": 1
+        },
+        "islabel": {
+          "type": "boolean",
+          "description": "True for a label report",
+          "default": false
+        },
+        "labelcount": {
+          "type": "integer",
+          "description": "Number of labels across the page",
+          "minimum": 1
+        },
+        "labelwidth": {
+          "type": "number",
+          "description": "Width of each label",
+          "minimum": 0
+        },
+        "isexport": {
+          "type": "boolean",
+          "description": "True if you print the report using an export format",
+          "default": false
+        },
+        "exportformat": {
+          "type": "string",
+          "description": "Export format used by the report",
+          "enum": [
+            "kEXdif",
+            "kEXsylk",
+            "kEXdBase",
+            "kEXlotus",
+            "kEXcommas",
+            "kEXtabs",
+            "kEXopl",
+            "kEXodt"
+          ]
+        },
+        "islist": {
+          "type": "boolean",
+          "description": "True if the report uses data from a list",
+          "default": false
+        },
+        "mainfile": {
+          "type": "string",
+          "description": "Name of the main file"
+        },
+        "mainlist": {
+          "type": "string",
+          "description": "Report main list"
+        },
+        "sorts": {
+          "type": "array",
+          "description": "Report sort fields",
+          "items": {
+            "type": "object",
+            "required": ["fieldname"],
+            "properties": {
+              "fieldname": {
+                "type": "string",
+                "description": "Field name for sorting"
+              },
+              "descending": {
+                "type": "boolean",
+                "description": "True for descending sort",
+                "default": false
+              },
+              "subtotal": {
+                "type": "boolean",
+                "description": "True to create subtotal break",
+                "default": false
+              }
+            }
+          }
+        },
+        "showgrid": {
+          "type": "boolean",
+          "description": "True if show grid is enabled",
+          "default": false
+        },
+        "aligntogrid": {
+          "type": "boolean",
+          "description": "True if align to grid is enabled",
+          "default": false
+        },
+        "sizetogrid": {
+          "type": "boolean",
+          "description": "True if size to grid is enabled",
+          "default": false
+        },
+        "horzgrid": {
+          "type": "integer",
+          "description": "Horizontal grid size",
+          "minimum": 0
+        },
+        "vertgrid": {
+          "type": "integer",
+          "description": "Vertical grid size",
+          "minimum": 0
+        },
+        "showprinterpagesize": {
+          "type": "boolean",
+          "description": "True if design mode shows the width of the printer page",
+          "default": false
+        },
+        "horzpages": {
+          "type": "boolean",
+          "description": "True if the report is to print horizontal pages",
+          "default": false
+        }
+      }
+    },
+    "formatVariables": {
+      "type": "array",
+      "description": "Format-level variables",
+      "items": {
+        "$ref": "../common/variable.schema.json"
+      }
+    },
+    "procedures": {
+      "type": "array",
+      "description": "Procedures defined for this report",
+      "items": {
+        "$ref": "../common/procedure.schema.json"
+      }
+    },
+    "objects": {
+      "type": "array",
+      "description": "Report objects (fields, text, graphics, etc.)",
+      "items": {
+        "$ref": "../common/window-object.schema.json"
+      }
+    }
+  }
+}

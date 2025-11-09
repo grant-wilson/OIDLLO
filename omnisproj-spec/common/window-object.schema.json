@@ -1,0 +1,124 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://omnis.net/schemas/common/window-object.schema.json",
+  "title": "Window Object",
+  "description": "Schema for window objects (controls, fields, etc.)",
+  "type": "object",
+  "required": ["name", "objType"],
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Name of the object"
+    },
+    "objType": {
+      "type": "string",
+      "description": "Type of the window object",
+      "enum": [
+        "kPushbutton",
+        "kEditfield",
+        "kCheckbox",
+        "kRadiobutton",
+        "kDroplist",
+        "kPopupmenu",
+        "kCombobox",
+        "kListbox",
+        "kPicture",
+        "kText",
+        "kLine",
+        "kBox",
+        "kOval",
+        "kRoundrect",
+        "kGroup",
+        "kTable",
+        "kBorder",
+        "kTab",
+        "kSubwindow"
+      ]
+    },
+    "top": {
+      "type": "integer",
+      "description": "Top position in pixels"
+    },
+    "left": {
+      "type": "integer",
+      "description": "Left position in pixels"
+    },
+    "height": {
+      "type": "integer",
+      "description": "Height in pixels",
+      "minimum": 0
+    },
+    "width": {
+      "type": "integer",
+      "description": "Width in pixels",
+      "minimum": 0
+    },
+    "visible": {
+      "type": "boolean",
+      "description": "True if the object is visible",
+      "default": true
+    },
+    "enabled": {
+      "type": "boolean",
+      "description": "True if the object is enabled",
+      "default": true
+    },
+    "text": {
+      "type": "string",
+      "description": "Text displayed on or in the object"
+    },
+    "dataname": {
+      "type": "string",
+      "description": "Data source for the object"
+    },
+    "event": {
+      "type": "string",
+      "description": "Event method for the object"
+    },
+    "editable": {
+      "type": "boolean",
+      "description": "True if the object is editable"
+    },
+    "calculation": {
+      "type": "string",
+      "description": "Calculation associated with the object"
+    },
+    "tooltip": {
+      "type": "string",
+      "description": "Tooltip text for the object"
+    },
+    "order": {
+      "type": "integer",
+      "description": "Tab order of the object"
+    },
+    "style": {
+      "type": "string",
+      "description": "Style of the object"
+    },
+    "backcolor": {
+      "type": "integer",
+      "description": "Background color of the object"
+    },
+    "forecolor": {
+      "type": "integer",
+      "description": "Foreground/text color of the object"
+    },
+    "bordercolor": {
+      "type": "integer",
+      "description": "Border color of the object"
+    },
+    "font": {
+      "type": "string",
+      "description": "Font name for the object"
+    },
+    "fontsize": {
+      "type": "integer",
+      "description": "Font size for the object",
+      "minimum": 0
+    },
+    "fontstyle": {
+      "type": "string",
+      "description": "Font style (bold, italic, etc.)"
+    }
+  }
+}
