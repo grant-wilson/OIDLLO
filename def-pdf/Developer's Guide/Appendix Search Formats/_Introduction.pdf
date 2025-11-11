@@ -1,0 +1,253 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
+>>
+endobj
+2 0 obj
+<<
+/Producer (PyPDF2)
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F4 5 0 R
+/F6 7 0 R
+/F8 8 0 R
+/F11 9 0 R
+>>
+/ProcSet 10 0 R
+>>
+/Contents 11 0 R
+/Rotate 90
+/Thumb 12 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F4
+/BaseFont /Helvetica-Bold
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Type /Encoding
+/Differences [ 0 /grave /acute /circumflex /tilde /macron /breve /dotaccent /dieresis /ring /cedilla /hungarumlaut /ogonek /caron /dotlessi 39 /quotesingle 96 /grave 127 /bullet /bullet /bullet /quotesinglbase /florin /quotedblbase /ellipsis /dagger /daggerdbl /circumflex /perthousand /Scaron /guilsinglleft /OE /bullet /bullet /bullet /bullet /quoteleft /quoteright /quotedblleft /quotedblright /bullet /endash /emdash /tilde /trademark /scaron /guilsinglright /oe /bullet /bullet /Ydieresis /space 164 /currency 166 /brokenbar 168 /dieresis /copyright /ordfeminine 172 /logicalnot /hyphen /registered /macron /degree /plusminus /twosuperior /threesuperior /acute /mu 183 /periodcentered /cedilla /onesuperior /ordmasculine 188 /onequarter /onehalf /threequarters 192 /Agrave /Aacute /Acircumflex /Atilde /Adieresis /Aring /AE /Ccedilla /Egrave /Eacute /Ecircumflex /Edieresis /Igrave /Iacute /Icircumflex /Idieresis /Eth /Ntilde /Ograve /Oacute /Ocircumflex /Otilde /Odieresis /multiply /Oslash /Ugrave /Uacute /Ucircumflex /Udieresis /Yacute /Thorn /germandbls /agrave /aacute /acircumflex /atilde /adieresis /aring /ae /ccedilla /egrave /eacute /ecircumflex /edieresis /igrave /iacute /icircumflex /idieresis /eth /ntilde /ograve /oacute /ocircumflex /otilde /odieresis /divide /oslash /ugrave /uacute /ucircumflex /udieresis /yacute /thorn /ydieresis ]
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F6
+/BaseFont /Times-Roman
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+8 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F8
+/BaseFont /Times-Italic
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+9 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F11
+/BaseFont /Times-Bold
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+10 0 obj
+[ /PDF /Text /ImageB /ImageC ]
+endobj
+11 0 obj
+<<
+/Length 2262
+>>
+stream
+1 0 1 RG
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F4 1 Tf
+0 24 -24 0 91.555 57.005 Tm
+0 Tc
+0 Tw
+(Appendix: Search Formats)Tj
+/F6 1 Tf
+0 10.08 -10.08 0 115.555 99.485 Tm
+0.0013 Tc
+(Search formats are used with Omnis data whenever it is necessary to restrict the number of records to be)Tj
+0 -1.1905 Td
+0.0037 Tc
+(worked on; for example, to print all the client addresses in a certain area, all the salaries above a certain)Tj
+0 -1.1905 Td
+0.0041 Tc
+(amount, all the video titles that include the word 'death', and so on.)Tj
+0 -1.8095 Td
+0.0015 Tc
+(Searches can also select the records read into the current record buffer when a window is used to edit data,)Tj
+0 -1.1905 Td
+0.0022 Tc
+(or when a procedure is used to process data in the file directly.  A department in a company, for instance,)Tj
+0 -1.1905 Td
+0.0014 Tc
+(may only need to update certain records, access to the others may be restricted to the managers, and so on.)Tj
+0 -1.8095 Td
+0.0015 Tc
+(In a finished library, searches can be selected from a preset list in a simple dialog box.  Access to the design)Tj
+0 -1.1905 Td
+-0.0006 Tc
+(screen may be required so that customized searches can be devised for special purposes.)Tj
+0 -1.8095 Td
+0 Tc
+(The )Tj
+/F8 1 Tf
+1.8333 0 Td
+(Prompt for search)Tj
+/F6 1 Tf
+7.3333 0 Td
+0.0013 Tc
+( command displays a dialog box in which the user can select and modify search)Tj
+-9.1667 -1.1905 Td
+0 Tc
+(formats.)Tj
+0 -1.8333 Td
+(The )Tj
+/F11 1 Tf
+1.8333 0 Td
+(Clear search)Tj
+/F6 1 Tf
+5.4524 0 Td
+0.0024 Tc
+( pushbutton in the dialog box clears the selection of a search format so that all records are)Tj
+-7.2857 -1.1905 Td
+0.0057 Tc
+(used in the print, find, next command, and so on.)Tj
+0 -1.8333 Td
+0.0013 Tc
+(You can define a new search format in the usual way by clicking on the )Tj
+/F11 1 Tf
+29 0 Td
+-0.0055 Tc
+(New Format)Tj
+/F6 1 Tf
+5.3095 0 Td
+0.0053 Tc
+( pushbutton in the)Tj
+/F11 1 Tf
+-34.3095 -1.2143 Td
+0 Tc
+(Format Browser)Tj
+/F6 1 Tf
+7.0476 0 Td
+0.0045 Tc
+(.  This prompts for a name, displays the search format editor, and installs the )Tj
+/F11 1 Tf
+31.2381 0 Td
+0 Tc
+(Modify)Tj
+/F6 1 Tf
+-38.2857 -1.1905 Td
+(menu for searches.)Tj
+ET
+
+endstream
+endobj
+12 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 13 0 R
+/BitsPerComponent 8
+/Length 352
+>>
+stream
+J3RF<3$]7K#D>EP:q/UcqYu@>@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?=!eho:R:1]PH`:a-nHr&qT$5Ec%8"n;ldu";eSPQ1`BsbG$<\6;3<GN0r
+9cCW4YYm"&3t6Xk(Tl8'QE+#_+]>gTBTjrhZ<qab?>ioG7G>(j^Imr19,3d"B#J-H
+\/Ej"))K=YE-Q2r(G06^A$Rk7eJ`q0cY.D=4VjAUUQ"?AEW&q@40@+LF1QcXf4h_K
+=lPf1h+$)%f])Zc/f_?G^#WMn>Zk,1R1e\(jBX<l;`!"jp*:Y"QZJeUk'/l"/g$:0
+k1IR7?GC-]#604(~>
+endstream
+endobj
+13 0 obj
+[ /Indexed /DeviceRGB 255 14 0 R ]
+endobj
+14 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 577
+>>
+stream
+J,g]_#S7%CJ:^&En72V&*5HGG'T@g!Ah<t3\R82%!o*eUGE_'lq$^^2IkQl3ns0-L
+^F=ZT8*BF<IV=5"-g$?_UOHo)+3LI[q4/*^6sn=\oLJikI_V?$&+p)(6%;^Le0">a
+qgN<e5M)+ljo'J>?@UR^n+j)is(kKc(\YlIZ8"Y6b%B-aNIKV>]U/+cK)D^b/MG;j
+o,1:9;)lG8-^^;iSl:B/TB10B4Kb$/Q.,5#g7B'a=2`9tEpOLS_hFH1EAIDb_Z_d(
+iFY#29ZAeBPYC638t=2CDOTUjq4/kEEPe2?-PNMMidGa88u3P"eK1VLV;(04r062d
+<N4:p2YlHX;:hFBl>u8S^3se>c6W-&S=]#TW!QBTS>aT)`4.43&p2!sBkkZD0WHU=
+mQ7U6ir,]IgUa/Yl:T'kWN&9cUq>olWhc[GMNY-KcN9-'XK*8*[&JmcRdi![Wg^N%
+.VaR$]S_#sX"90lU=$8D)c#%pBq%Yb47>i)rj\u/9[,rI\uQYsWj>Hl91lk8XKH<L
+\sC$L9ZX<:l^@Hk'EnM.KFeCb$TfRH]^UuXa8,i~>
+endstream
+endobj
+xref
+0 15
+0000000000 65535 f 
+0000000015 00000 n 
+0000000074 00000 n 
+0000000114 00000 n 
+0000000163 00000 n 
+0000000364 00000 n 
+0000000492 00000 n 
+0000001888 00000 n 
+0000002013 00000 n 
+0000002139 00000 n 
+0000002264 00000 n 
+0000002311 00000 n 
+0000004626 00000 n 
+0000005128 00000 n 
+0000005179 00000 n 
+trailer
+<<
+/Size 15
+/Root 3 0 R
+/Info 2 0 R
+>>
+startxref
+5846
+%%EOF

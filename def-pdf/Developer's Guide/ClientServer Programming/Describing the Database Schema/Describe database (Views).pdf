@@ -1,0 +1,670 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
+>>
+endobj
+2 0 obj
+<<
+/Producer (PyPDF2)
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F4 5 0 R
+/F6 7 0 R
+/F8 8 0 R
+/F11 9 0 R
+>>
+/ProcSet 10 0 R
+>>
+/Contents 11 0 R
+/Rotate 90
+/Thumb 12 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F4
+/BaseFont /Helvetica-Bold
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Type /Encoding
+/Differences [ 0 /grave /acute /circumflex /tilde /macron /breve /dotaccent /dieresis /ring /cedilla /hungarumlaut /ogonek /caron /dotlessi 39 /quotesingle 96 /grave 127 /bullet /bullet /bullet /quotesinglbase /florin /quotedblbase /ellipsis /dagger /daggerdbl /circumflex /perthousand /Scaron /guilsinglleft /OE /bullet /bullet /bullet /bullet /quoteleft /quoteright /quotedblleft /quotedblright /bullet /endash /emdash /tilde /trademark /scaron /guilsinglright /oe /bullet /bullet /Ydieresis /space 164 /currency 166 /brokenbar 168 /dieresis /copyright /ordfeminine 172 /logicalnot /hyphen /registered /macron /degree /plusminus /twosuperior /threesuperior /acute /mu 183 /periodcentered /cedilla /onesuperior /ordmasculine 188 /onequarter /onehalf /threequarters 192 /Agrave /Aacute /Acircumflex /Atilde /Adieresis /Aring /AE /Ccedilla /Egrave /Eacute /Ecircumflex /Edieresis /Igrave /Iacute /Icircumflex /Idieresis /Eth /Ntilde /Ograve /Oacute /Ocircumflex /Otilde /Odieresis /multiply /Oslash /Ugrave /Uacute /Ucircumflex /Udieresis /Yacute /Thorn /germandbls /agrave /aacute /acircumflex /atilde /adieresis /aring /ae /ccedilla /egrave /eacute /ecircumflex /edieresis /igrave /iacute /icircumflex /idieresis /eth /ntilde /ograve /oacute /ocircumflex /otilde /odieresis /divide /oslash /ugrave /uacute /ucircumflex /udieresis /yacute /thorn /ydieresis ]
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F6
+/BaseFont /Times-Roman
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+8 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F8
+/BaseFont /Times-Italic
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+9 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F11
+/BaseFont /Times-Bold
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+10 0 obj
+[ /PDF /Text /ImageB /ImageC ]
+endobj
+11 0 obj
+<<
+/Length 7464
+>>
+stream
+1 0 1 RG
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F4 1 Tf
+0 16.08 -16.08 0 71.875 99.485 Tm
+0 Tc
+0 Tw
+(Describe table \(Columns\))Tj
+/F8 1 Tf
+0 10.08 -10.08 0 91.555 99.485 Tm
+0.0019 Tc
+(Describe table \(Columns\) { tablename })Tj
+/F6 1 Tf
+16.119 0 Td
+-0.0009 Tc
+( creates a select table with one row for each column of the specified)Tj
+-16.119 -1.1905 Td
+0.0008 Tc
+(remote database table.  Each row contains the following columns:)Tj
+ET
+111.955 98.765 1.2 1.2 re
+f*
+111.955 98.765 1.2 1.2 re
+f*
+111.955 100.205 m
+111.955 162.605 l
+113.155 162.605 l
+113.155 100.205 l
+f*
+111.955 162.845 1.2 1.2 re
+f*
+111.955 164.285 1.2 253.2 re
+f*
+111.955 417.725 1.2 1.2 re
+f*
+111.955 417.725 1.2 1.2 re
+f*
+113.395 98.765 11.76 1.2 re
+f*
+113.395 162.845 11.76 0.48 re
+f*
+113.395 417.725 11.76 1.2 re
+f*
+1 1 0.898 rg
+113.395 100.205 m
+113.395 162.605 l
+125.155 162.605 l
+125.155 100.205 l
+f*
+BT
+0 g
+/F11 1 Tf
+0 10.08 -10.08 0 123.235 114.605 Tm
+-0.0176 Tc
+(Column)Tj
+ET
+1 1 0.898 rg
+113.395 163.565 11.76 253.92 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 123.235 168.605 Tm
+0 Tc
+(Meaning)Tj
+ET
+125.395 98.765 0.48 1.2 re
+f*
+125.395 100.205 m
+125.395 162.605 l
+125.875 162.605 l
+125.875 100.205 l
+f*
+125.395 162.845 0.48 0.48 re
+f*
+125.395 163.565 0.48 253.92 re
+f*
+125.395 417.725 0.48 1.2 re
+f*
+126.115 98.765 11.76 1.2 re
+f*
+126.115 162.845 11.76 0.48 re
+f*
+126.115 417.725 11.76 1.2 re
+f*
+1 1 0.898 rg
+126.115 100.205 m
+126.115 162.605 l
+137.875 162.605 l
+137.875 100.205 l
+f*
+BT
+0 g
+/F6 1 Tf
+0 10.08 -10.08 0 135.715 129.005 Tm
+(1)Tj
+ET
+1 1 0.898 rg
+126.115 163.565 11.76 253.92 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 135.715 168.605 Tm
+0.0046 Tc
+(the column name)Tj
+ET
+138.115 98.765 0.48 1.2 re
+f*
+138.115 100.205 m
+138.115 162.605 l
+138.595 162.605 l
+138.595 100.205 l
+f*
+138.115 162.845 0.48 0.48 re
+f*
+138.115 163.565 0.48 253.92 re
+f*
+138.115 417.725 0.48 1.2 re
+f*
+138.835 98.765 23.76 1.2 re
+f*
+138.835 162.845 23.76 0.48 re
+f*
+138.835 417.725 23.76 1.2 re
+f*
+1 1 0.898 rg
+138.835 100.205 m
+138.835 162.605 l
+150.595 162.605 l
+150.595 100.205 l
+f*
+BT
+0 g
+0 10.08 -10.08 0 148.435 129.005 Tm
+0 Tc
+(2)Tj
+ET
+1 1 0.898 rg
+150.835 100.205 m
+150.835 162.605 l
+162.595 162.605 l
+162.595 100.205 l
+f*
+138.835 163.565 11.76 253.92 re
+f*
+q
+138.115 163.565 12.72 254.16 re
+W n
+BT
+0 Tr
+0 g
+/F6 1 Tf
+0 10.08 -10.08 0 148.435 168.605 Tm
+-0.0013 Tc
+0 Tw
+(the equivalent Omnis data type \(CHARACTER, NUMBER,)Tj
+ET
+Q
+q
+421.25 595 -421 -595 re
+W n
+1 1 0.898 rg
+150.835 163.565 11.76 253.92 re
+f*
+Q
+BT
+0 Tr
+0 g
+/F6 1 Tf
+0 10.08 -10.08 0 160.435 168.605 Tm
+0 Tc
+0 Tw
+(DATETIME, etc\))Tj
+ET
+q
+421.25 595 -421 -595 re
+W n
+0 g
+162.835 98.765 0.48 1.2 re
+f*
+162.835 100.205 m
+162.835 162.605 l
+163.315 162.605 l
+163.315 100.205 l
+f*
+162.835 162.845 0.48 0.48 re
+f*
+162.835 163.565 0.48 253.92 re
+f*
+162.835 417.725 0.48 1.2 re
+f*
+163.555 98.765 11.76 1.2 re
+f*
+163.555 162.845 11.76 0.48 re
+f*
+163.555 417.725 11.76 1.2 re
+f*
+1 1 0.898 rg
+163.555 100.205 m
+163.555 162.605 l
+175.315 162.605 l
+175.315 100.205 l
+f*
+Q
+BT
+0 Tr
+0 g
+/F6 1 Tf
+0 10.08 -10.08 0 173.155 129.005 Tm
+0 Tc
+0 Tw
+(3)Tj
+ET
+q
+421.25 595 -421 -595 re
+W n
+1 1 0.898 rg
+163.555 163.565 11.76 253.92 re
+f*
+Q
+BT
+0 Tr
+0 g
+/F6 1 Tf
+0 10.08 -10.08 0 173.155 168.605 Tm
+0.0026 Tc
+0 Tw
+(the column width \(for character columns\))Tj
+ET
+q
+421.25 595 -421 -595 re
+W n
+0 g
+175.555 98.765 0.48 1.2 re
+f*
+175.555 100.205 m
+175.555 162.605 l
+176.035 162.605 l
+176.035 100.205 l
+f*
+175.555 162.845 0.48 0.48 re
+f*
+175.555 163.565 0.48 253.92 re
+f*
+175.555 417.725 0.48 1.2 re
+f*
+176.275 98.765 23.76 1.2 re
+f*
+176.275 162.845 23.76 0.48 re
+f*
+176.275 417.725 23.76 1.2 re
+f*
+1 1 0.898 rg
+176.275 100.205 m
+176.275 162.605 l
+188.035 162.605 l
+188.035 100.205 l
+f*
+Q
+BT
+0 Tr
+0 g
+/F6 1 Tf
+0 10.08 -10.08 0 185.875 129.005 Tm
+0 Tc
+0 Tw
+(4)Tj
+ET
+q
+421.25 595 -421 -595 re
+W n
+1 1 0.898 rg
+188.275 100.205 m
+188.275 162.605 l
+200.035 162.605 l
+200.035 100.205 l
+f*
+176.275 163.565 11.76 253.92 re
+f*
+Q
+BT
+0 Tr
+0 g
+/F6 1 Tf
+0 10.08 -10.08 0 185.875 168.605 Tm
+0 Tc
+0 Tw
+(the number of decimal places \(for numeric columns\), empty)Tj
+ET
+q
+421.25 595 -421 -595 re
+W n
+1 1 0.898 rg
+188.275 163.565 11.76 253.92 re
+f*
+Q
+BT
+0 Tr
+0 g
+/F6 1 Tf
+0 10.08 -10.08 0 197.875 168.605 Tm
+0 Tc
+0 Tw
+(for floating numbers)Tj
+ET
+q
+421.25 595 -421 -595 re
+W n
+0 g
+200.275 98.765 0.48 1.2 re
+f*
+200.275 100.205 m
+200.275 162.605 l
+200.755 162.605 l
+200.755 100.205 l
+f*
+200.275 162.845 0.48 0.48 re
+f*
+200.275 163.565 0.48 253.92 re
+f*
+200.275 417.725 0.48 1.2 re
+f*
+200.995 98.765 11.76 1.2 re
+f*
+200.995 162.845 11.76 0.48 re
+f*
+200.995 417.725 11.76 1.2 re
+f*
+1 1 0.898 rg
+200.995 100.205 m
+200.995 162.605 l
+212.755 162.605 l
+212.755 100.205 l
+f*
+Q
+BT
+0 Tr
+0 g
+/F6 1 Tf
+0 10.08 -10.08 0 210.595 129.005 Tm
+0 Tc
+0 Tw
+(5)Tj
+ET
+q
+421.25 595 -421 -595 re
+W n
+1 1 0.898 rg
+200.995 163.565 11.76 253.92 re
+f*
+Q
+BT
+0 Tr
+0 g
+/F6 1 Tf
+0 10.08 -10.08 0 210.595 168.605 Tm
+-0.0075 Tc
+0 Tw
+(NULL or NOT NULL)Tj
+ET
+q
+421.25 595 -421 -595 re
+W n
+0 g
+212.995 98.765 0.48 1.2 re
+f*
+212.995 100.205 m
+212.995 162.605 l
+213.475 162.605 l
+213.475 100.205 l
+f*
+212.995 162.845 0.48 0.48 re
+f*
+212.995 163.565 0.48 253.92 re
+f*
+212.995 417.725 0.48 1.2 re
+f*
+213.715 98.765 11.76 1.2 re
+f*
+213.715 162.845 11.76 0.48 re
+f*
+213.715 417.725 11.76 1.2 re
+f*
+1 1 0.898 rg
+213.715 100.205 m
+213.715 162.605 l
+225.475 162.605 l
+225.475 100.205 l
+f*
+Q
+BT
+0 Tr
+0 g
+/F6 1 Tf
+0 10.08 -10.08 0 223.315 129.005 Tm
+0 Tc
+0 Tw
+(6)Tj
+ET
+q
+421.25 595 -421 -595 re
+W n
+1 1 0.898 rg
+213.715 163.565 11.76 253.92 re
+f*
+Q
+BT
+0 Tr
+0 g
+/F6 1 Tf
+0 10.08 -10.08 0 223.315 168.605 Tm
+0.0015 Tc
+0 Tw
+(included for future expansion; this is currently empty)Tj
+ET
+q
+421.25 595 -421 -595 re
+W n
+0 g
+225.715 98.765 0.48 1.2 re
+f*
+225.715 100.205 m
+225.715 162.605 l
+226.195 162.605 l
+226.195 100.205 l
+f*
+225.715 162.845 0.48 0.48 re
+f*
+225.715 163.565 0.48 253.92 re
+f*
+225.715 417.725 0.48 1.2 re
+f*
+226.435 98.765 11.76 1.2 re
+f*
+238.435 98.765 1.2 1.2 re
+f*
+238.435 98.765 1.2 1.2 re
+f*
+238.435 100.205 m
+238.435 162.605 l
+239.635 162.605 l
+239.635 100.205 l
+f*
+226.435 162.845 11.76 0.48 re
+f*
+238.435 162.845 1.2 1.2 re
+f*
+238.435 164.285 1.2 253.2 re
+f*
+226.435 417.725 11.76 1.2 re
+f*
+238.435 417.725 1.2 1.2 re
+f*
+238.435 417.725 1.2 1.2 re
+f*
+1 1 0.898 rg
+226.435 100.205 m
+226.435 162.605 l
+238.195 162.605 l
+238.195 100.205 l
+f*
+Q
+BT
+0 Tr
+0 g
+/F6 1 Tf
+0 10.08 -10.08 0 236.035 129.005 Tm
+0 Tc
+0 Tw
+(7)Tj
+ET
+q
+421.25 595 -421 -595 re
+W n
+1 1 0.898 rg
+226.435 163.565 11.76 253.92 re
+f*
+Q
+BT
+0 Tr
+0 g
+/F6 1 Tf
+0 10.08 -10.08 0 236.035 168.605 Tm
+0.0024 Tc
+0 Tw
+(the remarks or description for the column where available.)Tj
+/F4 1 Tf
+0 16.08 -16.08 0 261.235 99.485 Tm
+0 Tc
+(Describe database \(Views\))Tj
+/F8 1 Tf
+0 10.08 -10.08 0 280.915 99.485 Tm
+-0.0026 Tc
+(Describe database \(Views\))Tj
+/F6 1 Tf
+10.7143 0 Td
+0 Tc
+( creates a select table with one row for each view available to the current session.)Tj
+-10.7143 -1.1905 Td
+0.0029 Tc
+(The single column contains the view name.)Tj
+ET
+
+endstream
+endobj
+12 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 13 0 R
+/BitsPerComponent 8
+/Length 427
+>>
+stream
+J3RF<3$]7K#D>EP:q/UcqYu@>@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?:?iVtg+:$5HCjQ^:mRSW-H$69m:6&E<)<4ZX!SPQ1`C,'Hl)N@at;!S\n
+"a7RdYZP^B3rH"drrn#=QC;Zfh/Bf.DH:Gqb3aDc>],[^c1_*S]uBBbMg['nL8Ekl
+(lW&[#ReGeYPC9*7Os_I>idkk*YtSMb3&-&SL(0c'[l5fnN4,H>rL3ti`_m"as3In
+j0;XE<f6]hcY*#PX+o=O[*8'LQEC`/SYk:P\J\.BAn,K*p1L_g[)9LYlpeHdT-cL@
+jmh<+Sbfg*\(^3G4?h&OdY7;i8O";b#OhGK5L90`!5M2h$L>LlHjKqMOB`WZ6-spH
+#s,;bM$kT-A2Oh6OQm%"THF~>
+endstream
+endobj
+13 0 obj
+[ /Indexed /DeviceRGB 255 14 0 R ]
+endobj
+14 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 577
+>>
+stream
+J,g]_#S7%CJ:^&En72V&*5HGG'T@g!Ah<t3\R82%!o*eUGE_'lq$^^2IkQl3ns0-L
+^F=ZT8*BF<IV=5"-g$?_UOHo)+3LI[q4/*^6sn=\oLJikI_V?$&+p)(6%;^Le0">a
+qgN<e5M)+ljo'J>?@UR^n+j)is(kKc(\YlIZ8"Y6b%B-aNIKV>]U/+cK)D^b/MG;j
+o,1:9;)lG8-^^;iSl:B/TB10B4Kb$/Q.,5#g7B'a=2`9tEpOLS_hFH1EAIDb_Z_d(
+iFY#29ZAeBPYC638t=2CDOTUjq4/kEEPe2?-PNMMidGa88u3P"eK1VLV;(04r062d
+<N4:p2YlHX;:hFBl>u8S^3se>c6W-&S=]#TW!QBTS>aT)`4.43&p2!sBkkZD0WHU=
+mQ7U6ir,]IgUa/Yl:T'kWN&9cUq>olWhc[GMNY-KcN9-'XK*8*[&JmcRdi![Wg^N%
+.VaR$]S_#sX"90lU=$8D)c#%pBq%Yb47>i)rj\u/9[,rI\uQYsWj>Hl91lk8XKH<L
+\sC$L9ZX<:l^@Hk'EnM.KFeCb$TfRH]^UuXa8,i~>
+endstream
+endobj
+xref
+0 15
+0000000000 65535 f 
+0000000015 00000 n 
+0000000074 00000 n 
+0000000114 00000 n 
+0000000163 00000 n 
+0000000364 00000 n 
+0000000492 00000 n 
+0000001888 00000 n 
+0000002013 00000 n 
+0000002139 00000 n 
+0000002264 00000 n 
+0000002311 00000 n 
+0000009828 00000 n 
+0000010405 00000 n 
+0000010456 00000 n 
+trailer
+<<
+/Size 15
+/Root 3 0 R
+/Info 2 0 R
+>>
+startxref
+11123
+%%EOF

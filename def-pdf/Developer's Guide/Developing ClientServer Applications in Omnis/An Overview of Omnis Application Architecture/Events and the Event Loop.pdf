@@ -1,0 +1,3051 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Type /Pages
+/Count 4
+/Kids [ 4 0 R 14 0 R 20 0 R 25 0 R ]
+>>
+endobj
+2 0 obj
+<<
+/Producer (PyPDF2)
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F4 5 0 R
+/F6 7 0 R
+/F8 8 0 R
+>>
+/ProcSet 9 0 R
+>>
+/Contents 10 0 R
+/Rotate 90
+/Thumb 11 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F4
+/BaseFont /Helvetica-Bold
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Type /Encoding
+/Differences [ 0 /grave /acute /circumflex /tilde /macron /breve /dotaccent /dieresis /ring /cedilla /hungarumlaut /ogonek /caron /dotlessi 39 /quotesingle 96 /grave 127 /bullet /bullet /bullet /quotesinglbase /florin /quotedblbase /ellipsis /dagger /daggerdbl /circumflex /perthousand /Scaron /guilsinglleft /OE /bullet /bullet /bullet /bullet /quoteleft /quoteright /quotedblleft /quotedblright /bullet /endash /emdash /tilde /trademark /scaron /guilsinglright /oe /bullet /bullet /Ydieresis /space 164 /currency 166 /brokenbar 168 /dieresis /copyright /ordfeminine 172 /logicalnot /hyphen /registered /macron /degree /plusminus /twosuperior /threesuperior /acute /mu 183 /periodcentered /cedilla /onesuperior /ordmasculine 188 /onequarter /onehalf /threequarters 192 /Agrave /Aacute /Acircumflex /Atilde /Adieresis /Aring /AE /Ccedilla /Egrave /Eacute /Ecircumflex /Edieresis /Igrave /Iacute /Icircumflex /Idieresis /Eth /Ntilde /Ograve /Oacute /Ocircumflex /Otilde /Odieresis /multiply /Oslash /Ugrave /Uacute /Ucircumflex /Udieresis /Yacute /Thorn /germandbls /agrave /aacute /acircumflex /atilde /adieresis /aring /ae /ccedilla /egrave /eacute /ecircumflex /edieresis /igrave /iacute /icircumflex /idieresis /eth /ntilde /ograve /oacute /ocircumflex /otilde /odieresis /divide /oslash /ugrave /uacute /ucircumflex /udieresis /yacute /thorn /ydieresis ]
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F6
+/BaseFont /Times-Roman
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+8 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F8
+/BaseFont /Times-Italic
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+9 0 obj
+[ /PDF /Text /ImageB /ImageC ]
+endobj
+10 0 obj
+<<
+/Length 2902
+>>
+stream
+1 0 1 RG
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F6 1 Tf
+0 10.08 -10.08 0 66.115 99.485 Tm
+0.0006 Tc
+0 Tw
+(In building an application, you work in exactly the same system, but with more tools. You have the tools)Tj
+0 -1.1905 Td
+0.0044 Tc
+(built into Omnis \()Tj
+/F8 1 Tf
+7.2143 0 Td
+-0.0103 Tc
+(browsers)Tj
+/F6 1 Tf
+3.5952 0 Td
+0.0104 Tc
+(, the )Tj
+/F8 1 Tf
+2.0238 0 Td
+0 Tc
+(programming editor)Tj
+/F6 1 Tf
+8.1429 0 Td
+0.0107 Tc
+(, and the )Tj
+/F8 1 Tf
+3.7619 0 Td
+0 Tc
+(debug)Tj
+2.4524 0 Td
+(ger)Tj
+/F6 1 Tf
+1.3333 0 Td
+(, for example\).  You can make use of)Tj
+-28.5238 -1.1905 Td
+0.0027 Tc
+(client/server tools for managing databases and libraries through the Omnis Workbench.  You can use local)Tj
+0 -1.1905 Td
+-0.0021 Tc
+(data files to prototype your database access or even to build a complete system if you don't need a full)Tj
+0 -1.1905 Td
+0.0018 Tc
+(client/server solution.  You can use the )Tj
+/F8 1 Tf
+15.9048 0 Td
+0 Tc
+(Version Control System)Tj
+/F6 1 Tf
+9.5238 0 Td
+( \(VCS\) to manage your library code and the)Tj
+/F8 1 Tf
+-25.4286 -1.1905 Td
+0.0024 Tc
+(Configuration Management System)Tj
+/F6 1 Tf
+14.2381 0 Td
+-0.0021 Tc
+( \(CMS\) to help you deploy library updates over your network to end)Tj
+-14.2381 -1.1905 Td
+0 Tc
+(users.)Tj
+/F4 1 Tf
+0 16.08 -16.08 0 164.995 99.485 Tm
+(Events and the Event Loop)Tj
+/F6 1 Tf
+0 10.08 -10.08 0 184.675 99.485 Tm
+0.0031 Tc
+(Understanding events is key to understanding how to build an Omnis program.  This sec)Tj
+35.619 0 Td
+-0.0058 Tc
+(tion shows you how)Tj
+-35.619 -1.1905 Td
+0.0022 Tc
+(an event-based program works.  It then outlines the Omnis event loop and how you use it as a programmer)Tj
+0 -1.1905 Td
+0 Tc
+(to do the work the user requests by causing the events.)Tj
+0 -1.8095 Td
+0.0019 Tc
+(The arrival of graphical user interfaces \(GUIs\) required application programs to react directly to your)Tj
+0 -1.1905 Td
+0.0029 Tc
+(commands instead of waiting for preprogrammed instructions.  A )Tj
+/F8 1 Tf
+26.619 0 Td
+0 Tc
+(user interface)Tj
+5.5714 0 Td
+( )Tj
+/F6 1 Tf
+0.2619 0 Td
+(is the way programs)Tj
+-32.4524 -1.1905 Td
+0.0064 Tc
+(interact with the )Tj
+/F8 1 Tf
+6.8571 0 Td
+0 Tc
+(end user)Tj
+/F6 1 Tf
+3.4286 0 Td
+0.0012 Tc
+(, the person who needs the work done.  As interactive computing be)Tj
+27.2381 0 Td
+-0.0055 Tc
+(came possible)Tj
+-37.5238 -1.1905 Td
+0.0028 Tc
+(with more powerful computers, user interfaces moved from interpreting input data to interpreting input)Tj
+0 -1.1905 Td
+0.0008 Tc
+(actions\227events.  Event-based programs handle not only the events you submit through the GUI but also)Tj
+0 -1.1905 Td
+0.002 Tc
+(events the program generates \(for exam)Tj
+15.9286 0 Td
+0.0048 Tc
+(ple, time events, interrupts, or err)Tj
+13.5 0 Td
+0.0068 Tc
+(ors in the program\).)Tj
+ET
+
+endstream
+endobj
+11 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 12 0 R
+/BitsPerComponent 8
+/Length 357
+>>
+stream
+J3RF<3$]7K#D>EP:q/UcqYu@>@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?:?iVtg+:$5HCjR.FZTMO`JH)+=-8#0$s<4ZX!SPG)?AlUh08gR97<bk[W
+,\hs=Ti`jEkfm;1B8Kcc'R@BtO_pUmY#cR=_X29S9r]q:h=ge?ZJ%!6\Ac2f/[]$L
+=I`@*).Tr3EL>NN;\,)88oaPEk!M5&Y3'R=N>.RJV3#<\g:[@h",4MVCN6I?U-5p=
+D(F>rk-J>nguA)b*)=\:>`\;4GYVMIQ-G0Wq@Od8:1;_Ap,bF>2flUfeG)-i/\dLm
+k1t>@ri.5"h=(,d?r-P'~>
+endstream
+endobj
+12 0 obj
+[ /Indexed /DeviceRGB 255 13 0 R ]
+endobj
+13 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 573
+>>
+stream
+J,g]_#S7%CJ:^&En72V&*5HGG'T@g"Q7SJ`!$Ca0g^4!"O@S?oo(`/J-""bunlPaR
+IX`H+jp1^6IUKpX2s(YHKUQABQd?E<"oSJ:5_%,clhQMos%H5;(\G`G1&joh\)oQC
+rFnK"?e1_>Vu::Xs-VLNp4WC<IqWcS,NJZpIS2Ggdqa,pN5k7.Or*3@q+6$9?^AfQ
+1.e>M8N=UZ-^%^SSGst1i?\&C7%T`gPgf,"R[tEr=-['fFkd\6_hOH0AX@+JY6?Me
+iMEgTFHTueTMstFb>cLuN6>mWHX6QlBf);Xk*)iNdS2"Nc)>a[[3!pXV;p^%MN'f>
+<OL+&1/=Y1^JCD&m;o<l8ngDre*!&:>k7+)4:3!#W%6&#I_-rN'/5ZOmCNLoVG>=A
+nib=99[#Rj)MXuel5Gh[,jHniW2_<sWj\k+b;SdeC-'58W9YppPGp22g8Lu$MV=l/
+M+b^^W/?bR[jeE]*tYf=F)[JQ.Dr[e4qH+qW3gBR32ro4Eg!CYM8ZWtbR1B,WN.I@
+d1a_rWlDN?B7W<E'So$TNh]/)$BNK3&jChr~>
+endstream
+endobj
+14 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F2 15 0 R
+/F6 7 0 R
+/F8 8 0 R
+>>
+/ProcSet 9 0 R
+>>
+/Contents 16 0 R
+/Rotate 90
+/Thumb 17 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+15 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F2
+/BaseFont /Helvetica
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+16 0 obj
+<<
+/Length 14444
+>>
+stream
+1 0 1 RG
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F6 1 Tf
+0 10.08 -10.08 0 66.115 99.485 Tm
+0.0026 Tc
+0 Tw
+(Programming in event-based)Tj
+0 -1.1905 Td
+-0.0036 Tc
+(systems works best with a)Tj
+0 -1.1905 Td
+0.005 Tc
+(different architecture than stan-)Tj
+0 -1.1905 Td
+0.0078 Tc
+(dard programs.  An )Tj
+/F8 1 Tf
+8.1667 0 Td
+0 Tc
+(event-based)Tj
+-8.1667 -1.1905 Td
+(system)Tj
+2.6667 0 Td
+( )Tj
+/F6 1 Tf
+0.2619 0 Td
+(is an application system)Tj
+-2.9286 -1.1905 Td
+(driven by events rather than by)Tj
+0 -1.1905 Td
+0.002 Tc
+(processes or data.  When an event)Tj
+0 -1.1905 Td
+0.0019 Tc
+(happens, the system picks it up)Tj
+0 -1.1905 Td
+0.0059 Tc
+(and takes the )Tj
+/F8 1 Tf
+5.5476 0 Td
+0 Tc
+(action)Tj
+/F6 1 Tf
+2.5238 0 Td
+( associated)Tj
+-8.0714 -1.1905 Td
+0.004 Tc
+(with the event.  Omnis)Tj
+0 -1.1905 Td
+0.0038 Tc
+(implements this as a loop, the)Tj
+/F8 1 Tf
+0 -1.1905 Td
+0.0058 Tc
+(event loop)Tj
+/F6 1 Tf
+4.1905 0 Td
+0.0021 Tc
+(, that constantly checks)Tj
+-4.1905 -1.1905 Td
+0.002 Tc
+(for events.  Whenever it finds an)Tj
+0 -1.1905 Td
+0.004 Tc
+(event, Omnis turns the event into)Tj
+0 -1.1905 Td
+-0.0019 Tc
+(a series of messages \(true-false)Tj
+0 -1.1905 Td
+0 Tc
+(Boolean variables\) that describe)Tj
+0 -1.1905 Td
+(the event)Tj
+3.6429 0 Td
+0.005 Tc
+(.  It then runs a series of)Tj
+-3.6429 -1.1905 Td
+0 Tc
+(procedures, eventually performing)Tj
+0 -1.1905 Td
+0.0052 Tc
+(the action that changes the state)Tj
+0 -1.1905 Td
+0 Tc
+(of the application.  After)Tj
+0 -1.1905 Td
+0.0048 Tc
+(performing this action, Omnis)Tj
+0 -1.1905 Td
+0.0027 Tc
+(waits for another event.  The)Tj
+0 -1.1905 Td
+0 Tc
+(following diagram shows a)Tj
+0 -1.1905 Td
+(simplified version of the event loop.)Tj
+ET
+1 g
+126.595 298.445 m
+122.275 298.925 l
+118.195 300.125 l
+114.355 301.805 l
+110.995 304.445 l
+107.635 307.325 l
+105.235 310.925 l
+103.555 314.765 l
+102.595 318.845 l
+102.115 323.165 l
+102.595 327.485 l
+103.555 331.565 l
+105.235 335.405 l
+107.635 339.005 l
+110.995 341.885 l
+114.355 344.285 l
+118.195 346.205 l
+122.275 347.405 l
+126.595 347.645 l
+130.915 347.405 l
+134.995 346.205 l
+139.075 344.285 l
+142.435 341.885 l
+145.315 339.005 l
+147.955 335.405 l
+149.635 331.565 l
+150.835 327.485 l
+151.075 323.165 l
+150.835 318.845 l
+149.635 314.765 l
+147.955 310.925 l
+145.315 307.325 l
+142.435 304.445 l
+139.075 301.805 l
+134.995 300.125 l
+130.915 298.925 l
+126.595 298.445 l
+f*
+q
+102.115 298.445 49.2 49.44 re
+W n
+0 G
+1 i 1 J 1 j 0.24 w 10 M []0 d
+126.595 298.445 m
+122.275 298.925 l
+118.195 300.125 l
+114.355 301.805 l
+110.995 304.445 l
+107.635 307.325 l
+105.235 310.925 l
+103.555 314.765 l
+102.595 318.845 l
+102.115 323.165 l
+102.595 327.485 l
+103.555 331.565 l
+105.235 335.405 l
+107.635 339.005 l
+110.995 341.885 l
+114.355 344.285 l
+118.195 346.205 l
+122.275 347.405 l
+126.595 347.645 l
+130.915 347.405 l
+134.995 346.205 l
+139.075 344.285 l
+142.435 341.885 l
+145.315 339.005 l
+147.955 335.405 l
+149.635 331.565 l
+150.835 327.485 l
+151.075 323.165 l
+150.835 318.845 l
+149.635 314.765 l
+147.955 310.925 l
+145.315 307.325 l
+142.435 304.445 l
+139.075 301.805 l
+134.995 300.125 l
+130.915 298.925 l
+126.595 298.445 l
+S
+Q
+BT
+0 Tr
+0 g
+/F2 1 Tf
+0 6.48 -6.24 0 121.075 313.805 Tm
+0.0256 Tc
+0 Tw
+(Set Up)Tj
+-0.4074 -1.1923 Td
+0.0152 Tc
+(Message)Tj
+-0.0741 -1.1923 Td
+0.0114 Tc
+(Variables)Tj
+ET
+q
+66.835 347.645 m
+66.835 379.565 l
+126.835 379.565 l
+126.835 347.645 l
+W n
+0 G
+1 i 1 J 1 j 0.24 w 10 M [ 1.68 6.24]0 d
+66.835 375.725 m
+72.595 377.645 l
+78.115 378.845 l
+83.875 379.325 l
+89.635 379.085 l
+95.155 378.125 l
+100.675 376.445 l
+105.715 374.045 l
+110.275 370.925 l
+114.595 367.325 l
+118.675 363.005 l
+121.795 358.445 l
+124.675 353.165 l
+126.595 347.645 l
+S
+Q
+q
+421.25 595 -421 -595 re
+W n
+0 g
+127.315 351.965 m
+126.595 347.645 l
+123.715 351.005 l
+127.315 351.965 l
+f*
+Q
+q
+123.715 347.645 3.84 4.56 re
+W n
+0 G
+1 i 1 J 1 j 0.24 w 10 M []0 d
+127.315 351.965 m
+126.595 347.645 l
+123.715 351.005 l
+127.315 351.965 l
+S
+Q
+BT
+0 Tr
+0 g
+/F2 1 Tf
+0 6.48 -6.24 0 101.155 346.685 Tm
+0.0116 Tc
+0 Tw
+(Key, Mouse, or Timer)Tj
+3.2593 -1.1923 Td
+0.0182 Tc
+(Event)Tj
+ET
+q
+65.635 247.805 262.8 290.88 re
+W n
+0 G
+1 i 1 J 1 j 0.96 w 10 M []0 d
+66.835 361.805 m
+66.835 389.885 l
+S
+Q
+q
+421.25 595 -421 -595 re
+W n
+1 g
+210.355 263.645 m
+206.275 263.885 l
+202.195 265.085 l
+198.115 267.005 l
+194.515 269.405 l
+191.635 272.285 l
+189.235 275.885 l
+187.315 279.725 l
+186.115 284.045 l
+185.875 288.125 l
+186.115 292.445 l
+187.315 296.765 l
+189.235 300.365 l
+191.635 303.965 l
+194.515 306.845 l
+198.115 309.485 l
+202.195 311.165 l
+206.275 312.365 l
+210.355 312.845 l
+214.675 312.365 l
+218.755 311.165 l
+222.595 309.485 l
+226.195 306.845 l
+229.315 303.965 l
+231.715 300.365 l
+233.635 296.765 l
+234.595 292.445 l
+235.075 288.125 l
+234.595 284.045 l
+233.635 279.725 l
+231.715 275.885 l
+229.315 272.285 l
+226.195 269.405 l
+222.595 267.005 l
+218.755 265.085 l
+214.675 263.885 l
+210.355 263.645 l
+f*
+Q
+q
+185.875 263.645 49.44 49.44 re
+W n
+0 G
+1 i 1 J 1 j 0.24 w 10 M []0 d
+210.355 263.645 m
+206.275 263.885 l
+202.195 265.085 l
+198.115 267.005 l
+194.515 269.405 l
+191.635 272.285 l
+189.235 275.885 l
+187.315 279.725 l
+186.115 284.045 l
+185.875 288.125 l
+186.115 292.445 l
+187.315 296.765 l
+189.235 300.365 l
+191.635 303.965 l
+194.515 306.845 l
+198.115 309.485 l
+202.195 311.165 l
+206.275 312.365 l
+210.355 312.845 l
+214.675 312.365 l
+218.755 311.165 l
+222.595 309.485 l
+226.195 306.845 l
+229.315 303.965 l
+231.715 300.365 l
+233.635 296.765 l
+234.595 292.445 l
+235.075 288.125 l
+234.595 284.045 l
+233.635 279.725 l
+231.715 275.885 l
+229.315 272.285 l
+226.195 269.405 l
+222.595 267.005 l
+218.755 265.085 l
+214.675 263.885 l
+210.355 263.645 l
+S
+Q
+BT
+0 Tr
+0 g
+/F2 1 Tf
+0 6.48 -6.24 0 208.435 275.405 Tm
+0.0207 Tc
+0 Tw
+(Run Field)Tj
+-0.1481 -1.1923 Td
+0.016 Tc
+(Procedure)Tj
+ET
+q
+421.25 595 -421 -595 re
+W n
+1 g
+253.075 340.685 m
+248.755 340.925 l
+244.675 342.125 l
+240.595 344.045 l
+237.235 346.445 l
+234.115 349.325 l
+231.715 352.925 l
+230.035 357.005 l
+228.835 361.085 l
+228.595 365.405 l
+228.835 369.725 l
+230.035 373.805 l
+231.715 377.405 l
+234.115 381.005 l
+237.235 384.125 l
+240.595 386.525 l
+244.675 388.445 l
+248.755 389.405 l
+253.075 389.885 l
+257.395 389.405 l
+261.475 388.445 l
+265.315 386.525 l
+268.675 384.125 l
+271.795 381.005 l
+274.435 377.405 l
+276.115 373.805 l
+277.075 369.725 l
+277.555 365.405 l
+277.075 361.085 l
+276.115 357.005 l
+274.435 352.925 l
+271.795 349.325 l
+268.675 346.445 l
+265.315 344.045 l
+261.475 342.125 l
+257.395 340.925 l
+253.075 340.685 l
+f*
+Q
+q
+228.595 340.685 49.2 49.44 re
+W n
+0 G
+1 i 1 J 1 j 0.24 w 10 M []0 d
+253.075 340.685 m
+248.755 340.925 l
+244.675 342.125 l
+240.595 344.045 l
+237.235 346.445 l
+234.115 349.325 l
+231.715 352.925 l
+230.035 357.005 l
+228.835 361.085 l
+228.595 365.405 l
+228.835 369.725 l
+230.035 373.805 l
+231.715 377.405 l
+234.115 381.005 l
+237.235 384.125 l
+240.595 386.525 l
+244.675 388.445 l
+248.755 389.405 l
+253.075 389.885 l
+257.395 389.405 l
+261.475 388.445 l
+265.315 386.525 l
+268.675 384.125 l
+271.795 381.005 l
+274.435 377.405 l
+276.115 373.805 l
+277.075 369.725 l
+277.555 365.405 l
+277.075 361.085 l
+276.115 357.005 l
+274.435 352.925 l
+271.795 349.325 l
+268.675 346.445 l
+265.315 344.045 l
+261.475 342.125 l
+257.395 340.925 l
+253.075 340.685 l
+S
+Q
+BT
+0 Tr
+0 g
+/F2 1 Tf
+0 6.48 -6.24 0 247.315 347.885 Tm
+0.0287 Tc
+0 Tw
+(Run Window)Tj
+1.1852 -1.2308 Td
+0.0122 Tc
+(Control)Tj
+-0.6296 -1.1923 Td
+0.016 Tc
+(Procedure)Tj
+ET
+q
+421.25 595 -421 -595 re
+W n
+1 g
+175.795 389.885 m
+171.475 390.365 l
+167.395 391.325 l
+163.555 393.245 l
+159.955 395.645 l
+157.075 398.765 l
+154.435 402.125 l
+152.755 405.965 l
+151.555 410.045 l
+151.075 414.365 l
+151.555 418.685 l
+152.755 422.765 l
+154.435 426.845 l
+157.075 430.205 l
+159.955 433.325 l
+163.555 435.725 l
+167.395 437.645 l
+171.475 438.605 l
+175.795 438.845 l
+180.115 438.605 l
+184.195 437.645 l
+188.035 435.725 l
+191.635 433.325 l
+194.515 430.205 l
+197.155 426.845 l
+198.835 422.765 l
+200.035 418.685 l
+200.515 414.365 l
+200.035 410.045 l
+198.835 405.965 l
+197.155 402.125 l
+194.515 398.765 l
+191.635 395.645 l
+188.035 393.245 l
+184.195 391.325 l
+180.115 390.365 l
+175.795 389.885 l
+f*
+Q
+q
+151.075 389.885 49.68 49.2 re
+W n
+0 G
+1 i 1 J 1 j 0.24 w 10 M []0 d
+175.795 389.885 m
+171.475 390.365 l
+167.395 391.325 l
+163.555 393.245 l
+159.955 395.645 l
+157.075 398.765 l
+154.435 402.125 l
+152.755 405.965 l
+151.555 410.045 l
+151.075 414.365 l
+151.555 418.685 l
+152.755 422.765 l
+154.435 426.845 l
+157.075 430.205 l
+159.955 433.325 l
+163.555 435.725 l
+167.395 437.645 l
+171.475 438.605 l
+175.795 438.845 l
+180.115 438.605 l
+184.195 437.645 l
+188.035 435.725 l
+191.635 433.325 l
+194.515 430.205 l
+197.155 426.845 l
+198.835 422.765 l
+200.035 418.685 l
+200.515 414.365 l
+200.035 410.045 l
+198.835 405.965 l
+197.155 402.125 l
+194.515 398.765 l
+191.635 395.645 l
+188.035 393.245 l
+184.195 391.325 l
+180.115 390.365 l
+175.795 389.885 l
+S
+Q
+BT
+0 Tr
+0 g
+/F2 1 Tf
+0 6.48 -6.24 0 173.875 393.245 Tm
+0.0104 Tc
+0 Tw
+(Perform Default)Tj
+1.963 -1.1923 Td
+0.022 Tc
+(Action)Tj
+ET
+q
+126.595 278.285 59.52 20.4 re
+W n
+0 G
+1 i 1 J 1 j 0.24 w 10 M []0 d
+126.595 298.445 m
+129.955 294.125 l
+133.315 289.805 l
+137.395 286.205 l
+141.715 283.085 l
+146.275 280.925 l
+151.075 279.485 l
+156.115 278.525 l
+161.395 278.285 l
+166.435 278.765 l
+171.475 280.205 l
+176.515 282.365 l
+181.315 284.765 l
+185.875 288.125 l
+S
+Q
+q
+421.25 595 -421 -595 re
+W n
+0 g
+181.555 287.165 m
+185.875 288.125 l
+184.195 284.045 l
+181.555 287.165 l
+f*
+Q
+q
+181.555 284.045 4.56 4.32 re
+W n
+0 G
+1 i 1 J 1 j 0.24 w 10 M []0 d
+181.555 287.165 m
+185.875 288.125 l
+184.195 284.045 l
+181.555 287.165 l
+S
+Q
+BT
+0 Tr
+0 g
+/F2 1 Tf
+0 6.48 -6.24 0 155.395 265.085 Tm
+0.0157 Tc
+0 Tw
+(Messages)Tj
+ET
+q
+210.355 312.125 42.96 28.8 re
+W n
+0 G
+1 i 1 J 1 j 0.24 w 10 M []0 d
+210.355 312.845 m
+215.635 312.125 l
+220.675 312.125 l
+225.715 312.845 l
+230.755 314.285 l
+235.315 316.445 l
+239.635 319.325 l
+243.475 322.685 l
+246.835 326.525 l
+249.475 331.085 l
+251.635 335.885 l
+253.075 340.685 l
+S
+Q
+q
+421.25 595 -421 -595 re
+W n
+0 g
+250.195 337.325 m
+253.075 340.685 l
+254.035 336.605 l
+250.195 337.325 l
+f*
+Q
+q
+250.195 336.605 4.08 4.32 re
+W n
+0 G
+1 i 1 J 1 j 0.24 w 10 M []0 d
+250.195 337.325 m
+253.075 340.685 l
+254.035 336.605 l
+250.195 337.325 l
+S
+Q
+q
+200.515 389.885 52.8 27.84 re
+W n
+0 G
+1 i 1 J 1 j 0.24 w 10 M []0 d
+253.075 389.885 m
+251.155 394.685 l
+248.755 399.245 l
+245.635 403.325 l
+242.275 407.165 l
+238.675 410.285 l
+234.355 412.925 l
+230.035 415.085 l
+225.235 416.525 l
+220.435 417.485 l
+215.395 417.485 l
+210.355 417.245 l
+205.315 416.045 l
+200.515 414.365 l
+S
+Q
+q
+421.25 595 -421 -595 re
+W n
+0 g
+204.595 413.885 m
+200.515 414.365 l
+203.395 417.485 l
+204.595 413.885 l
+f*
+Q
+q
+200.515 413.885 4.32 3.84 re
+W n
+0 G
+1 i 1 J 1 j 0.24 w 10 M []0 d
+204.595 413.885 m
+200.515 414.365 l
+203.395 417.485 l
+204.595 413.885 l
+S
+Q
+q
+175.795 438.845 81.12 63.84 re
+W n
+0 G
+1 i 1 J 1 j 0.24 w 10 M [ 1.68 6.24]0 d
+256.675 502.205 m
+249.715 502.445 l
+242.515 502.205 l
+235.555 501.005 l
+228.835 499.325 l
+222.115 497.165 l
+215.635 494.045 l
+209.635 490.685 l
+203.875 486.365 l
+198.355 481.805 l
+193.315 476.765 l
+188.995 471.005 l
+185.155 465.245 l
+181.795 459.005 l
+179.155 452.525 l
+177.235 445.805 l
+175.795 438.845 l
+S
+Q
+q
+421.25 595 -421 -595 re
+W n
+0 g
+178.435 442.445 m
+175.795 438.845 l
+174.595 443.165 l
+178.435 442.445 l
+f*
+Q
+q
+174.595 438.845 4.08 4.56 re
+W n
+0 G
+1 i 1 J 1 j 0.24 w 10 M []0 d
+178.435 442.445 m
+175.795 438.845 l
+174.595 443.165 l
+178.435 442.445 l
+S
+Q
+q
+65.635 247.805 262.8 290.88 re
+W n
+BT
+0 Tr
+0 g
+/F2 1 Tf
+0 6.48 -6.24 0 198.115 441.245 Tm
+0.0171 Tc
+0 Tw
+(SNA, SNA Do not perform default)Tj
+ET
+Q
+BT
+0 Tr
+0 g
+/F2 1 Tf
+0 6.48 -6.24 0 205.555 449.405 Tm
+0.0135 Tc
+0 Tw
+(action, or Do not pass event)Tj
+3.4444 -1.2308 Td
+0.0316 Tc
+(commands)Tj
+ET
+q
+94.915 417.965 m
+94.915 474.365 l
+95.155 474.365 l
+95.155 417.965 l
+W n
+0 G
+1 i 1 J 1 j 0.24 w 10 M []0 d
+94.915 417.965 m
+94.915 474.125 l
+S
+Q
+q
+66.835 417.965 m
+66.835 474.365 l
+67.075 474.365 l
+67.075 417.965 l
+W n
+0 G
+1 i 1 J 1 j 0.24 w 10 M []0 d
+66.835 417.965 m
+66.835 474.125 l
+S
+Q
+BT
+0 Tr
+0 g
+/F2 1 Tf
+0 6.48 -6.24 0 82.915 421.565 Tm
+0.0218 Tc
+0 Tw
+(Omnis Application)Tj
+ET
+q
+94.915 412.445 56.4 33.84 re
+W n
+0 G
+1 i 1 J 1 j 0.24 w 10 M []0 d
+151.075 414.365 m
+145.795 413.165 l
+140.035 412.445 l
+134.755 412.445 l
+128.995 413.165 l
+123.955 414.605 l
+118.675 416.525 l
+113.875 419.405 l
+109.555 422.525 l
+105.475 426.605 l
+101.875 430.925 l
+99.235 435.485 l
+96.595 440.525 l
+94.915 446.045 l
+S
+Q
+q
+421.25 595 -421 -595 re
+W n
+0 g
+94.195 441.725 m
+94.915 446.045 l
+98.035 442.925 l
+94.195 441.725 l
+f*
+Q
+q
+94.195 441.725 4.08 4.56 re
+W n
+0 G
+1 i 1 J 1 j 0.24 w 10 M []0 d
+94.195 441.725 m
+94.915 446.045 l
+98.035 442.925 l
+94.195 441.725 l
+S
+Q
+q
+421.25 595 -421 -595 re
+W n
+0 G
+1 i 1 J 1 j 0.96 w 10 M []0 d
+256.675 488.045 m
+256.675 516.125 l
+S
+Q
+q
+277.555 319.565 42.24 46.08 re
+W n
+0 G
+1 i 1 J 1 j 0.24 w 10 M [ 1.68 6.24]0 d
+319.555 319.565 m
+319.075 324.845 l
+317.635 330.365 l
+315.715 335.405 l
+313.075 340.445 l
+309.955 345.245 l
+306.355 349.565 l
+302.275 353.645 l
+297.715 357.005 l
+293.155 360.125 l
+288.115 362.285 l
+282.835 364.205 l
+277.555 365.405 l
+S
+Q
+q
+421.25 595 -421 -595 re
+W n
+0 g
+281.155 362.525 m
+277.555 365.405 l
+281.875 366.365 l
+281.155 362.525 l
+f*
+Q
+q
+277.555 362.525 4.56 4.08 re
+W n
+0 G
+1 i 1 J 1 j 0.24 w 10 M []0 d
+281.155 362.525 m
+277.555 365.405 l
+281.875 366.365 l
+281.155 362.525 l
+S
+Q
+BT
+0 Tr
+0 g
+/F2 1 Tf
+0 6.48 -6.24 0 304.435 324.605 Tm
+0.0118 Tc
+0 Tw
+(Set window control)Tj
+1.7778 -1.1923 Td
+0.016 Tc
+(procedure)Tj
+ET
+q
+421.25 595 -421 -595 re
+W n
+0 G
+1 i 1 J 1 j 0.96 w 10 M []0 d
+319.555 305.645 m
+319.555 333.725 l
+S
+Q
+
+endstream
+endobj
+17 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 18 0 R
+/BitsPerComponent 8
+/Length 519
+>>
+stream
+J3RF<3$]7K#D>EP:q/UcqYu@>@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?:?iVtg+:$5GhPa6"tHr+KU3Y[eZ8#+!O'X.^hIm&`h@T45Y;On]"<bRXg
+Pe*J#SChIqW=="M9Vb\R&P?:tXV%q^/,&5H;N!uBe>Y?Q2=>lpX]D1jlTOedB";+)
+=Gr1l<HEt(E`UC2,*eIUA1FukY')Bg^#:R]McBD*QdKP)OkeKI`Arh@nTV+"@l9FY
+kMs&-XBSmXhVi:>R+D72NSS:;g/u)(?"D@R17&JMH];U>nN&Lt`*]\j`^[9NNOAq/
+Vs7ce3_n0t^E:4;I6/K&.acqXo)=cB^3]4Z5Ah.oV(+.!'Z7Hlb6Ir2m>(bp2R$(]
+N'-CKG1iqCC`LWpms87G-#IFffIMgF4V,KXe,l#PYcH^?YqXUn`C05q@ckGKZuhm/
+aII#e\WR#f+3788M]p1->_s`8dUZ9(7?W=+L.[W1XXg&7q>p~>
+endstream
+endobj
+18 0 obj
+[ /Indexed /DeviceRGB 255 19 0 R ]
+endobj
+19 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 573
+>>
+stream
+J,g]_#S7%CJ:^&En72V&*5HGG'T@g"Q7SJ`!$Ca0g^4!"O@S?oo(`/J-""bunlPaR
+IX`H+jp1^6IUKpX2s(YHKUQABQd?E<"oSJ:5_%,clhQMos%H5;(\G`G1&joh\)oQC
+rFnK"?e1_>Vu::Xs-VLNp4WC<IqWcS,NJZpIS2Ggdqa,pN5k7.Or*3@q+6$9?^AfQ
+1.e>M8N=UZ-^%^SSGst1i?\&C7%T`gPgf,"R[tEr=-['fFkd\6_hOH0AX@+JY6?Me
+iMEgTFHTueTMstFb>cLuN6>mWHX6QlBf);Xk*)iNdS2"Nc)>a[[3!pXV;p^%MN'f>
+<OL+&1/=Y1^JCD&m;o<l8ngDre*!&:>k7+)4:3!#W%6&#I_-rN'/5ZOmCNLoVG>=A
+nib=99[#Rj)MXuel5Gh[,jHniW2_<sWj\k+b;SdeC-'58W9YppPGp22g8Lu$MV=l/
+M+b^^W/?bR[jeE]*tYf=F)[JQ.Dr[e4qH+qW3gBR32ro4Eg!CYM8ZWtbR1B,WN.I@
+d1a_rWlDN?B7W<E'So$TNh]/)$BNK3&jChr~>
+endstream
+endobj
+20 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F6 7 0 R
+/F8 8 0 R
+>>
+/ProcSet 9 0 R
+>>
+/Contents 21 0 R
+/Rotate 90
+/Thumb 22 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+21 0 obj
+<<
+/Length 2245
+>>
+stream
+1 0 1 RG
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F6 1 Tf
+0 10.08 -10.08 0 66.115 99.485 Tm
+0 Tc
+0 Tw
+(You build your program as a set of )Tj
+/F8 1 Tf
+14.2143 0 Td
+(procedures)Tj
+/F6 1 Tf
+4.5 0 Td
+( \(groups of Omnis commands\) associated with windows and)Tj
+-18.7143 -1.1905 Td
+0.0035 Tc
+(menus.  Everything that happens in Omnis happens within the event loop.  As well, whenever an event)Tj
+0 -1.1905 Td
+0.0043 Tc
+(happens, it usually happens in a particular field in a window.)Tj
+24.5952 0 Td
+0.0025 Tc
+(  If there is a procedure associated with that)Tj
+-24.5952 -1.1905 Td
+0 Tc
+(field \(a )Tj
+/F8 1 Tf
+3.119 0 Td
+0.0037 Tc
+(field procedure)Tj
+/F6 1 Tf
+6.1905 0 Td
+0.0023 Tc
+(\), Omnis executes it; it, in turn, executes other procedures, and so on.  Some events,)Tj
+-9.3095 -1.1905 Td
+0.0014 Tc
+(such as closing a window, aren\222t associated with a field.)Tj
+0 -1.8095 Td
+0.0015 Tc
+(You can also tell Omnis to execute a procedure as a part of the loop by making it a )Tj
+/F8 1 Tf
+33.4762 0 Td
+-0.0047 Tc
+(window control)Tj
+-33.4762 -1.1905 Td
+0 Tc
+(procedure)Tj
+/F6 1 Tf
+4.119 0 Td
+(.  You have complete control over the execution of the control procedures, since they are optional,)Tj
+-4.119 -1.1905 Td
+0.0027 Tc
+(whereas the field procedures are not.  After running these procedures, Omnis takes the default action, which)Tj
+0 -1.1905 Td
+0.0038 Tc
+(changes what\222s happening on the screen, then waits for the next event.)Tj
+0 -1.8095 Td
+0 Tc
+(You have a great deal of control over the default action)Tj
+22.1429 0 Td
+0.004 Tc
+( as well.  The )Tj
+/F8 1 Tf
+5.6667 0 Td
+0 Tc
+(SNA)Tj
+/F6 1 Tf
+1.7857 0 Td
+( commands)Tj
+4.5952 0 Td
+( \(Set Next Action\) let)Tj
+-34.1905 -1.1905 Td
+0.0009 Tc
+(you set a specific action for Omnis to perform when it gets to that part of the loop.  One of the )Tj
+/F8 1 Tf
+38 0 Td
+0 Tc
+(SNA)Tj
+/F6 1 Tf
+-38 -1.1905 Td
+(commands, )Tj
+/F8 1 Tf
+4.8571 0 Td
+0.0036 Tc
+(SNA Do not perform default action)Tj
+/F6 1 Tf
+14.1429 0 Td
+0.0051 Tc
+(, tells Omnis not to do anything at all here.)Tj
+-19 -1.8095 Td
+0.0017 Tc
+(The following diagram shows the event loop in a bit more detail.)Tj
+ET
+
+endstream
+endobj
+22 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 23 0 R
+/BitsPerComponent 8
+/Length 345
+>>
+stream
+J3RF<3$]7K#D>EP:q/UcqYu@>@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?:?iVtg+:$5HCjR.FZTMO`JH)+=-8#0$s<4ZX!SP+phAlUh08gR97<bk\B
+,\hs=Ti`jF.d^-Y;2iobp8UQaEGW-[D"A%*egFM!fPaePjSCr_]2\8:)3,39LW!,c
+fK:Fk)3'pAne.HN-S:1\`\4m7h<P$(\`I\^4)UAEUsnS(q?oJC3Lmp$/D2V>K5%`S
+D>+XEf']TQQg]/3c5oK6`oH/@4K_qUL!AfOqE1@A+03BHnG><XhYXpsn*W;"=D*uF
+kO_$sn.5~>
+endstream
+endobj
+23 0 obj
+[ /Indexed /DeviceRGB 255 24 0 R ]
+endobj
+24 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 573
+>>
+stream
+J,g]_#S7%CJ:^&En72V&*5HGG'T@g"Q7SJ`!$Ca0g^4!"O@S?oo(`/J-""bunlPaR
+IX`H+jp1^6IUKpX2s(YHKUQABQd?E<"oSJ:5_%,clhQMos%H5;(\G`G1&joh\)oQC
+rFnK"?e1_>Vu::Xs-VLNp4WC<IqWcS,NJZpIS2Ggdqa,pN5k7.Or*3@q+6$9?^AfQ
+1.e>M8N=UZ-^%^SSGst1i?\&C7%T`gPgf,"R[tEr=-['fFkd\6_hOH0AX@+JY6?Me
+iMEgTFHTueTMstFb>cLuN6>mWHX6QlBf);Xk*)iNdS2"Nc)>a[[3!pXV;p^%MN'f>
+<OL+&1/=Y1^JCD&m;o<l8ngDre*!&:>k7+)4:3!#W%6&#I_-rN'/5ZOmCNLoVG>=A
+nib=99[#Rj)MXuel5Gh[,jHniW2_<sWj\k+b;SdeC-'58W9YppPGp22g8Lu$MV=l/
+M+b^^W/?bR[jeE]*tYf=F)[JQ.Dr[e4qH+qW3gBR32ro4Eg!CYM8ZWtbR1B,WN.I@
+d1a_rWlDN?B7W<E'So$TNh]/)$BNK3&jChr~>
+endstream
+endobj
+25 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F2 15 0 R
+/F6 7 0 R
+/F8 8 0 R
+>>
+/ProcSet 9 0 R
+>>
+/Contents 26 0 R
+/Rotate 90
+/Thumb 27 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+26 0 obj
+<<
+/Length 23275
+>>
+stream
+1 0 1 RG
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F6 1 Tf
+0 10.08 -10.08 0 66.115 451.805 Tm
+0 Tc
+0 Tw
+(The )Tj
+/F8 1 Tf
+1.8333 0 Td
+0.0062 Tc
+(event queue)Tj
+4.8095 0 Td
+0 Tc
+( )Tj
+/F6 1 Tf
+0.2619 0 Td
+(is)Tj
+0.6667 0 Td
+( a)Tj
+-7.5714 -1.1905 Td
+(list of events that)Tj
+0 -1.1905 Td
+(makes each event)Tj
+0 -1.1905 Td
+0.0031 Tc
+(available in the same)Tj
+0 -1.1905 Td
+0 Tc
+(order you put it into)Tj
+0 -1.1905 Td
+(the queue \()Tj
+/F8 1 Tf
+4.4524 0 Td
+(first-in,)Tj
+-4.4524 -1.1905 Td
+(first-out)Tj
+/F6 1 Tf
+3.2381 0 Td
+0.0075 Tc
+(\).  There are)Tj
+-3.2381 -1.1905 Td
+0 Tc
+(several )Tj
+/F8 1 Tf
+3.0714 0 Td
+(Queue)Tj
+/F6 1 Tf
+-3.0714 -1.1905 Td
+(commands with)Tj
+0 -1.1905 Td
+(which your)Tj
+0 -1.1905 Td
+(procedures can queue)Tj
+0 -1.1905 Td
+(events in the event)Tj
+0 -1.1905 Td
+0.0027 Tc
+(queue.  Omnis first)Tj
+0 -1.1905 Td
+0 Tc
+(checks for direct)Tj
+0 -1.1905 Td
+(events, then for)Tj
+0 -1.1905 Td
+(events in the event)Tj
+0 -1.1905 Td
+(queue.  This lets you)Tj
+0 -1.1905 Td
+-0.0029 Tc
+(have a very fine level)Tj
+0 -1.1905 Td
+0 Tc
+(of control over what)Tj
+0 -1.1905 Td
+(happens in your)Tj
+0 -1.1905 Td
+(application without)Tj
+0 -1.1905 Td
+(having to write)Tj
+0 -1.1905 Td
+(complicated)Tj
+0 -1.1905 Td
+(procedures.)Tj
+ET
+q
+185.155 121.085 0.24 49.68 re
+W n
+0 G
+1 i 1 J 1 j 0.24 w 10 M []0 d
+185.155 121.085 m
+185.155 170.525 l
+S
+Q
+q
+160.195 121.085 0.24 49.68 re
+W n
+0 G
+1 i 1 J 1 j 0.24 w 10 M []0 d
+160.195 121.085 m
+160.195 170.525 l
+S
+Q
+BT
+0 Tr
+0 g
+/F2 1 Tf
+0 6.96 -6.72 0 174.835 126.605 Tm
+0.0129 Tc
+0 Tw
+(Event Queue)Tj
+ET
+q
+421.25 595 -421 -595 re
+W n
+1 g
+113.875 145.805 m
+110.035 146.285 l
+105.955 147.245 l
+102.595 149.165 l
+99.235 151.325 l
+96.595 154.445 l
+94.435 157.805 l
+92.995 161.405 l
+92.275 165.485 l
+92.275 169.565 l
+92.995 173.405 l
+94.435 177.245 l
+96.595 180.365 l
+99.235 183.485 l
+102.595 185.885 l
+105.955 187.805 l
+110.035 188.765 l
+113.875 189.245 l
+117.715 188.765 l
+121.795 187.805 l
+125.155 185.885 l
+128.515 183.485 l
+131.155 180.365 l
+133.315 177.245 l
+134.755 173.405 l
+135.235 169.565 l
+135.235 165.485 l
+134.755 161.405 l
+133.315 157.805 l
+131.155 154.445 l
+128.515 151.325 l
+125.155 149.165 l
+121.795 147.245 l
+117.715 146.285 l
+113.875 145.805 l
+f*
+Q
+q
+92.275 145.805 43.2 43.68 re
+W n
+0 G
+1 i 1 J 1 j 0.24 w 10 M []0 d
+113.875 145.805 m
+110.035 146.285 l
+105.955 147.245 l
+102.595 149.165 l
+99.235 151.325 l
+96.595 154.445 l
+94.435 157.805 l
+92.995 161.405 l
+92.275 165.485 l
+92.275 169.565 l
+92.995 173.405 l
+94.435 177.245 l
+96.595 180.365 l
+99.235 183.485 l
+102.595 185.885 l
+105.955 187.805 l
+110.035 188.765 l
+113.875 189.245 l
+117.715 188.765 l
+121.795 187.805 l
+125.155 185.885 l
+128.515 183.485 l
+131.155 180.365 l
+133.315 177.245 l
+134.755 173.405 l
+135.235 169.565 l
+135.235 165.485 l
+134.755 161.405 l
+133.315 157.805 l
+131.155 154.445 l
+128.515 151.325 l
+125.155 149.165 l
+121.795 147.245 l
+117.715 146.285 l
+113.875 145.805 l
+S
+Q
+BT
+0 Tr
+0 g
+/F2 1 Tf
+0 6.96 -6.72 0 116.035 148.925 Tm
+0.0102 Tc
+0 Tw
+(Queue event)Tj
+ET
+q
+73.555 102.365 m
+73.555 146.045 l
+114.115 146.045 l
+114.115 102.365 l
+W n
+0 G
+1 i 1 J 1 j 0.24 w 10 M [ 1.68 6.24]0 d
+73.555 102.365 m
+79.075 103.565 l
+84.355 105.485 l
+89.395 108.125 l
+94.435 111.245 l
+98.995 115.325 l
+103.075 119.645 l
+106.675 124.205 l
+109.555 129.485 l
+111.475 134.765 l
+113.155 140.285 l
+113.875 145.805 l
+S
+Q
+q
+421.25 595 -421 -595 re
+W n
+0 g
+111.475 141.725 m
+113.875 145.805 l
+115.795 141.245 l
+111.475 141.725 l
+f*
+Q
+q
+111.475 141.245 4.56 4.8 re
+W n
+0 G
+1 i 1 J 1 j 0.24 w 10 M []0 d
+111.475 141.725 m
+113.875 145.805 l
+115.795 141.245 l
+111.475 141.725 l
+S
+Q
+BT
+0 Tr
+0 g
+/F2 1 Tf
+0 6.96 -6.72 0 103.075 91.805 Tm
+0.016 Tc
+0 Tw
+(Queue command)Tj
+ET
+q
+421.25 595 -421 -595 re
+W n
+1 g
+212.995 195.245 m
+208.915 195.725 l
+205.075 196.685 l
+201.475 198.605 l
+198.355 201.005 l
+195.475 203.885 l
+193.555 207.245 l
+192.115 211.085 l
+191.155 214.925 l
+191.155 219.005 l
+192.115 223.085 l
+193.555 226.685 l
+195.475 230.045 l
+198.355 233.165 l
+201.475 235.325 l
+205.075 237.245 l
+208.915 238.205 l
+212.995 238.685 l
+216.835 238.205 l
+220.675 237.245 l
+224.275 235.325 l
+227.635 233.165 l
+230.275 230.045 l
+232.435 226.685 l
+233.875 223.085 l
+234.355 219.005 l
+234.355 214.925 l
+233.875 211.085 l
+232.435 207.245 l
+230.275 203.885 l
+227.635 201.005 l
+224.275 198.605 l
+220.675 196.685 l
+216.835 195.725 l
+212.995 195.245 l
+f*
+Q
+q
+191.155 195.245 43.44 43.68 re
+W n
+0 G
+1 i 1 J 1 j 0.24 w 10 M []0 d
+212.995 195.245 m
+208.915 195.725 l
+205.075 196.685 l
+201.475 198.605 l
+198.355 201.005 l
+195.475 203.885 l
+193.555 207.245 l
+192.115 211.085 l
+191.155 214.925 l
+191.155 219.005 l
+192.115 223.085 l
+193.555 226.685 l
+195.475 230.045 l
+198.355 233.165 l
+201.475 235.325 l
+205.075 237.245 l
+208.915 238.205 l
+212.995 238.685 l
+216.835 238.205 l
+220.675 237.245 l
+224.275 235.325 l
+227.635 233.165 l
+230.275 230.045 l
+232.435 226.685 l
+233.875 223.085 l
+234.355 219.005 l
+234.355 214.925 l
+233.875 211.085 l
+232.435 207.245 l
+230.275 203.885 l
+227.635 201.005 l
+224.275 198.605 l
+220.675 196.685 l
+216.835 195.725 l
+212.995 195.245 l
+S
+Q
+BT
+0 Tr
+0 g
+/F2 1 Tf
+0 6.96 -6.72 0 206.755 207.005 Tm
+0.0162 Tc
+0 Tw
+(Set Up)Tj
+-0.4828 -1.25 Td
+0.0135 Tc
+(Message)Tj
+-0.0345 -1.2143 Td
+0.0092 Tc
+(Variables)Tj
+ET
+q
+185.155 145.805 28.08 49.68 re
+W n
+0 G
+1 i 1 J 1 j 0.24 w 10 M []0 d
+185.155 145.805 m
+189.955 149.165 l
+194.755 153.485 l
+199.315 158.525 l
+203.155 164.045 l
+206.755 170.285 l
+209.395 176.525 l
+211.555 183.245 l
+212.515 189.245 l
+212.995 195.245 l
+S
+Q
+q
+421.25 595 -421 -595 re
+W n
+0 g
+210.835 190.925 m
+212.995 195.245 l
+215.155 190.925 l
+210.835 190.925 l
+f*
+Q
+q
+210.835 190.925 4.56 4.56 re
+W n
+0 G
+1 i 1 J 1 j 0.24 w 10 M []0 d
+210.835 190.925 m
+212.995 195.245 l
+215.155 190.925 l
+210.835 190.925 l
+S
+Q
+BT
+0 Tr
+0 g
+/F2 1 Tf
+0 6.96 -6.72 0 207.235 158.765 Tm
+0.0159 Tc
+0 Tw
+(Event)Tj
+ET
+q
+160.195 238.685 53.04 28.08 re
+W n
+0 G
+1 i 1 J 1 j 0.24 w 10 M [ 1.68 6.24]0 d
+160.195 263.405 m
+165.715 265.325 l
+170.995 266.285 l
+176.515 266.525 l
+182.035 266.045 l
+187.075 264.845 l
+192.115 262.925 l
+196.915 260.285 l
+201.235 257.165 l
+204.835 253.085 l
+208.195 248.765 l
+210.835 243.725 l
+212.995 238.685 l
+S
+Q
+q
+421.25 595 -421 -595 re
+W n
+0 g
+213.715 243.485 m
+212.995 238.685 l
+209.635 242.285 l
+213.715 243.485 l
+f*
+Q
+q
+209.635 238.685 4.32 5.04 re
+W n
+0 G
+1 i 1 J 1 j 0.24 w 10 M []0 d
+213.715 243.485 m
+212.995 238.685 l
+209.635 242.285 l
+213.715 243.485 l
+S
+Q
+BT
+0 Tr
+0 g
+/F2 1 Tf
+0 6.96 -6.72 0 189.955 240.845 Tm
+0.0079 Tc
+0 Tw
+(Key, Mouse, or)Tj
+0.6207 -1.25 Td
+0.0162 Tc
+(Timer Event)Tj
+ET
+q
+421.25 595 -421 -595 re
+W n
+0 G
+1 i 1 J 1 j 0.96 w 10 M []0 d
+160.195 251.165 m
+160.195 275.885 l
+S
+73.555 90.125 m
+73.555 114.845 l
+S
+1 g
+268.675 71.405 m
+264.835 71.885 l
+260.755 72.845 l
+257.395 74.765 l
+254.035 77.165 l
+251.395 80.045 l
+249.235 83.405 l
+247.795 87.245 l
+247.075 91.085 l
+247.075 95.165 l
+247.795 99.245 l
+249.235 102.845 l
+251.395 106.205 l
+254.035 109.325 l
+257.395 111.485 l
+260.755 113.405 l
+264.835 114.365 l
+268.675 114.845 l
+272.515 114.365 l
+276.595 113.405 l
+279.955 111.485 l
+283.315 109.325 l
+285.955 106.205 l
+288.115 102.845 l
+289.555 99.245 l
+290.035 95.165 l
+290.035 91.085 l
+289.555 87.245 l
+288.115 83.405 l
+285.955 80.045 l
+283.315 77.165 l
+279.955 74.765 l
+276.595 72.845 l
+272.515 71.885 l
+268.675 71.405 l
+f*
+Q
+q
+247.075 71.405 43.2 43.68 re
+W n
+0 G
+1 i 1 J 1 j 0.24 w 10 M []0 d
+268.675 71.405 m
+264.835 71.885 l
+260.755 72.845 l
+257.395 74.765 l
+254.035 77.165 l
+251.395 80.045 l
+249.235 83.405 l
+247.795 87.245 l
+247.075 91.085 l
+247.075 95.165 l
+247.795 99.245 l
+249.235 102.845 l
+251.395 106.205 l
+254.035 109.325 l
+257.395 111.485 l
+260.755 113.405 l
+264.835 114.365 l
+268.675 114.845 l
+272.515 114.365 l
+276.595 113.405 l
+279.955 111.485 l
+283.315 109.325 l
+285.955 106.205 l
+288.115 102.845 l
+289.555 99.245 l
+290.035 95.165 l
+290.035 91.085 l
+289.555 87.245 l
+288.115 83.405 l
+285.955 80.045 l
+283.315 77.165 l
+279.955 74.765 l
+276.595 72.845 l
+272.515 71.885 l
+268.675 71.405 l
+S
+Q
+BT
+0 Tr
+0 g
+/F2 1 Tf
+0 6.96 -6.72 0 266.755 78.845 Tm
+0.0212 Tc
+0 Tw
+(Run Field)Tj
+-0.1379 -1.2143 Td
+0.0139 Tc
+(Procedure)Tj
+ET
+q
+421.25 595 -421 -595 re
+W n
+1 g
+268.675 195.245 m
+264.835 195.725 l
+260.755 196.685 l
+257.395 198.605 l
+254.035 201.005 l
+251.395 203.885 l
+249.235 207.245 l
+247.795 211.085 l
+247.075 214.925 l
+247.075 219.005 l
+247.795 223.085 l
+249.235 226.685 l
+251.395 230.045 l
+254.035 233.165 l
+257.395 235.325 l
+260.755 237.245 l
+264.835 238.205 l
+268.675 238.685 l
+272.515 238.205 l
+276.595 237.245 l
+279.955 235.325 l
+283.315 233.165 l
+285.955 230.045 l
+288.115 226.685 l
+289.555 223.085 l
+290.035 219.005 l
+290.035 214.925 l
+289.555 211.085 l
+288.115 207.245 l
+285.955 203.885 l
+283.315 201.005 l
+279.955 198.605 l
+276.595 196.685 l
+272.515 195.725 l
+268.675 195.245 l
+f*
+Q
+q
+247.075 195.245 43.2 43.68 re
+W n
+0 G
+1 i 1 J 1 j 0.24 w 10 M []0 d
+268.675 195.245 m
+264.835 195.725 l
+260.755 196.685 l
+257.395 198.605 l
+254.035 201.005 l
+251.395 203.885 l
+249.235 207.245 l
+247.795 211.085 l
+247.075 214.925 l
+247.075 219.005 l
+247.795 223.085 l
+249.235 226.685 l
+251.395 230.045 l
+254.035 233.165 l
+257.395 235.325 l
+260.755 237.245 l
+264.835 238.205 l
+268.675 238.685 l
+272.515 238.205 l
+276.595 237.245 l
+279.955 235.325 l
+283.315 233.165 l
+285.955 230.045 l
+288.115 226.685 l
+289.555 223.085 l
+290.035 219.005 l
+290.035 214.925 l
+289.555 211.085 l
+288.115 207.245 l
+285.955 203.885 l
+283.315 201.005 l
+279.955 198.605 l
+276.595 196.685 l
+272.515 195.725 l
+268.675 195.245 l
+S
+Q
+BT
+0 Tr
+0 g
+/F2 1 Tf
+0 6.96 -6.72 0 262.435 197.885 Tm
+0.0292 Tc
+0 Tw
+(Run Window)Tj
+1.2414 -1.25 Td
+0.0146 Tc
+(Control)Tj
+-0.6897 -1.2143 Td
+0.0139 Tc
+(Procedure)Tj
+ET
+q
+421.25 595 -421 -595 re
+W n
+1 g
+268.675 257.165 m
+264.835 257.645 l
+260.755 258.605 l
+257.395 260.525 l
+254.035 262.925 l
+251.395 266.045 l
+249.235 269.165 l
+247.795 273.005 l
+247.075 276.845 l
+247.075 280.925 l
+247.795 285.005 l
+249.235 288.605 l
+251.395 291.965 l
+254.035 295.085 l
+257.395 297.245 l
+260.755 299.165 l
+264.835 300.125 l
+268.675 300.605 l
+272.515 300.125 l
+276.595 299.165 l
+279.955 297.245 l
+283.315 295.085 l
+285.955 291.965 l
+288.115 288.605 l
+289.555 285.005 l
+290.035 280.925 l
+290.035 276.845 l
+289.555 273.005 l
+288.115 269.165 l
+285.955 266.045 l
+283.315 262.925 l
+279.955 260.525 l
+276.595 258.605 l
+272.515 257.645 l
+268.675 257.165 l
+f*
+Q
+q
+247.075 257.165 43.2 43.68 re
+W n
+0 G
+1 i 1 J 1 j 0.24 w 10 M []0 d
+268.675 257.165 m
+264.835 257.645 l
+260.755 258.605 l
+257.395 260.525 l
+254.035 262.925 l
+251.395 266.045 l
+249.235 269.165 l
+247.795 273.005 l
+247.075 276.845 l
+247.075 280.925 l
+247.795 285.005 l
+249.235 288.605 l
+251.395 291.965 l
+254.035 295.085 l
+257.395 297.245 l
+260.755 299.165 l
+264.835 300.125 l
+268.675 300.605 l
+272.515 300.125 l
+276.595 299.165 l
+279.955 297.245 l
+283.315 295.085 l
+285.955 291.965 l
+288.115 288.605 l
+289.555 285.005 l
+290.035 280.925 l
+290.035 276.845 l
+289.555 273.005 l
+288.115 269.165 l
+285.955 266.045 l
+283.315 262.925 l
+279.955 260.525 l
+276.595 258.605 l
+272.515 257.645 l
+268.675 257.165 l
+S
+Q
+BT
+0 Tr
+0 g
+/F2 1 Tf
+0 6.96 -6.72 0 262.435 261.725 Tm
+0.0211 Tc
+0 Tw
+(Run Library)Tj
+0.9655 -1.25 Td
+0.0146 Tc
+(Control)Tj
+-0.931 -1.2143 Td
+0.0143 Tc
+(Procedures)Tj
+ET
+q
+421.25 595 -421 -595 re
+W n
+1 g
+268.675 133.325 m
+264.835 133.805 l
+260.755 134.765 l
+257.395 136.685 l
+254.035 139.085 l
+251.395 141.965 l
+249.235 145.325 l
+247.795 149.165 l
+247.075 153.005 l
+247.075 157.085 l
+247.795 161.165 l
+249.235 164.765 l
+251.395 168.125 l
+254.035 171.245 l
+257.395 173.405 l
+260.755 175.325 l
+264.835 176.285 l
+268.675 176.765 l
+272.515 176.285 l
+276.595 175.325 l
+279.955 173.405 l
+283.315 171.245 l
+285.955 168.125 l
+288.115 164.765 l
+289.555 161.165 l
+290.035 157.085 l
+290.035 153.005 l
+289.555 149.165 l
+288.115 145.325 l
+285.955 141.965 l
+283.315 139.085 l
+279.955 136.685 l
+276.595 134.765 l
+272.515 133.805 l
+268.675 133.325 l
+f*
+Q
+q
+247.075 133.325 43.2 43.68 re
+W n
+0 G
+1 i 1 J 1 j 0.24 w 10 M []0 d
+268.675 133.325 m
+264.835 133.805 l
+260.755 134.765 l
+257.395 136.685 l
+254.035 139.085 l
+251.395 141.965 l
+249.235 145.325 l
+247.795 149.165 l
+247.075 153.005 l
+247.075 157.085 l
+247.795 161.165 l
+249.235 164.765 l
+251.395 168.125 l
+254.035 171.245 l
+257.395 173.405 l
+260.755 175.325 l
+264.835 176.285 l
+268.675 176.765 l
+272.515 176.285 l
+276.595 175.325 l
+279.955 173.405 l
+283.315 171.245 l
+285.955 168.125 l
+288.115 164.765 l
+289.555 161.165 l
+290.035 157.085 l
+290.035 153.005 l
+289.555 149.165 l
+288.115 145.325 l
+285.955 141.965 l
+283.315 139.085 l
+279.955 136.685 l
+276.595 134.765 l
+272.515 133.805 l
+268.675 133.325 l
+S
+Q
+BT
+0 Tr
+0 g
+/F2 1 Tf
+0 6.96 -6.72 0 266.755 139.805 Tm
+0.0225 Tc
+0 Tw
+(Run Table)Tj
+0 -1.2143 Td
+0.0139 Tc
+(Procedure)Tj
+ET
+q
+421.25 595 -421 -595 re
+W n
+1 g
+212.995 309.965 m
+208.915 310.205 l
+205.075 311.405 l
+201.475 313.085 l
+198.355 315.485 l
+195.475 318.605 l
+193.555 321.965 l
+192.115 325.565 l
+191.155 329.405 l
+191.155 333.725 l
+192.115 337.565 l
+193.555 341.165 l
+195.475 344.525 l
+198.355 347.645 l
+201.475 350.045 l
+205.075 351.725 l
+208.915 352.925 l
+212.995 353.165 l
+216.835 352.925 l
+220.675 351.725 l
+224.275 350.045 l
+227.635 347.645 l
+230.275 344.525 l
+232.435 341.165 l
+233.875 337.565 l
+234.355 333.725 l
+234.355 329.405 l
+233.875 325.565 l
+232.435 321.965 l
+230.275 318.605 l
+227.635 315.485 l
+224.275 313.085 l
+220.675 311.405 l
+216.835 310.205 l
+212.995 309.965 l
+f*
+Q
+q
+191.155 309.965 43.44 43.44 re
+W n
+0 G
+1 i 1 J 1 j 0.24 w 10 M []0 d
+212.995 309.965 m
+208.915 310.205 l
+205.075 311.405 l
+201.475 313.085 l
+198.355 315.485 l
+195.475 318.605 l
+193.555 321.965 l
+192.115 325.565 l
+191.155 329.405 l
+191.155 333.725 l
+192.115 337.565 l
+193.555 341.165 l
+195.475 344.525 l
+198.355 347.645 l
+201.475 350.045 l
+205.075 351.725 l
+208.915 352.925 l
+212.995 353.165 l
+216.835 352.925 l
+220.675 351.725 l
+224.275 350.045 l
+227.635 347.645 l
+230.275 344.525 l
+232.435 341.165 l
+233.875 337.565 l
+234.355 333.725 l
+234.355 329.405 l
+233.875 325.565 l
+232.435 321.965 l
+230.275 318.605 l
+227.635 315.485 l
+224.275 313.085 l
+220.675 311.405 l
+216.835 310.205 l
+212.995 309.965 l
+S
+Q
+BT
+0 Tr
+0 g
+/F2 1 Tf
+0 6.96 -6.72 0 210.835 319.805 Tm
+0.0108 Tc
+0 Tw
+(Perform)Tj
+-1.2759 -1.25 Td
+0.0092 Tc
+(Default Action)Tj
+ET
+q
+212.995 93.245 34.32 102.24 re
+W n
+0 G
+1 i 1 J 1 j 0.24 w 10 M []0 d
+212.995 195.245 m
+212.995 185.645 l
+213.955 175.325 l
+215.875 164.045 l
+218.515 153.005 l
+221.875 141.725 l
+225.955 130.445 l
+230.755 119.885 l
+235.555 109.805 l
+241.315 100.925 l
+247.075 93.245 l
+S
+Q
+q
+421.25 595 -421 -595 re
+W n
+0 g
+245.875 97.805 m
+247.075 93.245 l
+242.515 95.165 l
+245.875 97.805 l
+f*
+Q
+q
+242.515 93.245 4.8 4.8 re
+W n
+0 G
+1 i 1 J 1 j 0.24 w 10 M []0 d
+245.875 97.805 m
+247.075 93.245 l
+242.515 95.165 l
+245.875 97.805 l
+S
+Q
+BT
+0 Tr
+0 g
+/F2 1 Tf
+0 6.96 -6.72 0 224.035 126.365 Tm
+0.014 Tc
+0 Tw
+(Messages)Tj
+ET
+q
+268.675 114.845 0.24 18.72 re
+W n
+0 G
+1 i 1 J 1 j 0.24 w 10 M []0 d
+268.675 114.845 m
+268.675 133.325 l
+S
+Q
+q
+421.25 595 -421 -595 re
+W n
+0 g
+266.275 129.005 m
+268.675 133.325 l
+270.835 129.005 l
+266.275 129.005 l
+f*
+Q
+q
+266.275 129.005 4.8 4.56 re
+W n
+0 G
+1 i 1 J 1 j 0.24 w 10 M []0 d
+266.275 129.005 m
+268.675 133.325 l
+270.835 129.005 l
+266.275 129.005 l
+S
+Q
+q
+268.675 176.765 0.24 18.72 re
+W n
+0 G
+1 i 1 J 1 j 0.24 w 10 M []0 d
+268.675 176.765 m
+268.675 195.245 l
+S
+Q
+q
+421.25 595 -421 -595 re
+W n
+0 g
+266.275 190.925 m
+268.675 195.245 l
+270.835 190.925 l
+266.275 190.925 l
+f*
+Q
+q
+266.275 190.925 4.8 4.56 re
+W n
+0 G
+1 i 1 J 1 j 0.24 w 10 M []0 d
+266.275 190.925 m
+268.675 195.245 l
+270.835 190.925 l
+266.275 190.925 l
+S
+Q
+q
+268.675 238.685 0.24 18.72 re
+W n
+0 G
+1 i 1 J 1 j 0.24 w 10 M []0 d
+268.675 238.685 m
+268.675 257.165 l
+S
+Q
+q
+421.25 595 -421 -595 re
+W n
+0 g
+266.275 252.845 m
+268.675 257.165 l
+270.835 252.845 l
+266.275 252.845 l
+f*
+Q
+q
+266.275 252.845 4.8 4.56 re
+W n
+0 G
+1 i 1 J 1 j 0.24 w 10 M []0 d
+266.275 252.845 m
+268.675 257.165 l
+270.835 252.845 l
+266.275 252.845 l
+S
+Q
+q
+135.475 145.805 24.96 21.84 re
+W n
+0 G
+1 i 1 J 1 j 0.24 w 10 M []0 d
+135.475 167.405 m
+138.355 167.165 l
+140.995 165.965 l
+143.635 164.045 l
+145.555 162.125 l
+146.995 159.485 l
+147.955 156.845 l
+148.675 153.725 l
+150.115 151.085 l
+152.275 149.165 l
+154.435 147.485 l
+157.315 146.285 l
+160.195 145.805 l
+S
+Q
+q
+421.25 595 -421 -595 re
+W n
+0 g
+156.355 148.925 m
+160.195 145.805 l
+155.635 144.605 l
+156.355 148.925 l
+f*
+Q
+q
+155.635 144.605 4.8 4.56 re
+W n
+0 G
+1 i 1 J 1 j 0.24 w 10 M []0 d
+156.355 148.925 m
+160.195 145.805 l
+155.635 144.605 l
+156.355 148.925 l
+S
+Q
+BT
+0 Tr
+0 g
+/F2 1 Tf
+0 6.96 -6.72 0 150.115 148.205 Tm
+0.0159 Tc
+0 Tw
+(Event)Tj
+ET
+q
+234.595 217.085 12.72 0.24 re
+W n
+0 G
+1 i 1 J 1 j 0.24 w 10 M []0 d
+234.595 217.085 m
+247.075 217.085 l
+S
+Q
+q
+421.25 595 -421 -595 re
+W n
+0 g
+242.755 219.245 m
+247.075 217.085 l
+242.755 214.925 l
+242.755 219.245 l
+f*
+Q
+q
+242.755 214.925 4.56 4.56 re
+W n
+0 G
+1 i 1 J 1 j 0.24 w 10 M []0 d
+242.755 219.245 m
+247.075 217.085 l
+242.755 214.925 l
+242.755 219.245 l
+S
+Q
+q
+290.275 93.245 24.96 124.08 re
+W n
+0 G
+1 i 1 J 1 j 0.24 w 10 M []0 d
+290.275 93.245 m
+295.555 99.245 l
+300.115 105.485 l
+304.435 112.445 l
+307.795 119.885 l
+310.675 127.325 l
+312.835 135.005 l
+314.275 142.925 l
+314.995 150.845 l
+314.995 159.245 l
+314.275 167.165 l
+312.835 175.085 l
+310.675 183.005 l
+307.795 190.445 l
+304.435 197.885 l
+300.115 204.605 l
+295.555 211.085 l
+290.275 217.085 l
+S
+Q
+q
+421.25 595 -421 -595 re
+W n
+0 g
+294.835 215.405 m
+290.275 217.085 l
+291.475 212.525 l
+294.835 215.405 l
+f*
+Q
+q
+290.275 212.525 4.8 4.8 re
+W n
+0 G
+1 i 1 J 1 j 0.24 w 10 M []0 d
+294.835 215.405 m
+290.275 217.085 l
+291.475 212.525 l
+294.835 215.405 l
+S
+Q
+BT
+0 Tr
+0 g
+/F2 1 Tf
+0 6.96 -6.72 0 317.155 123.245 Tm
+0.0131 Tc
+0 Tw
+(Messages \(No Table\))Tj
+ET
+q
+257.635 121.085 8.16 10.08 re
+W n
+0 G
+1 i 1 J 1 j 0.24 w 10 M []0 d
+257.635 130.925 m
+265.555 121.085 l
+S
+Q
+BT
+0 Tr
+0 g
+/F2 1 Tf
+0 6.96 -6.72 0 243.955 115.565 Tm
+0.014 Tc
+0 Tw
+(Messages)Tj
+0.6897 -1.2143 Td
+0.0181 Tc
+(\(Table\))Tj
+ET
+q
+234.595 300.605 34.32 31.2 re
+W n
+0 G
+1 i 1 J 1 j 0.24 w 10 M []0 d
+268.675 300.605 m
+267.715 305.645 l
+266.035 310.205 l
+263.635 314.765 l
+260.755 318.845 l
+257.395 322.445 l
+253.315 325.565 l
+248.995 327.965 l
+244.195 329.885 l
+239.635 331.085 l
+234.595 331.565 l
+S
+Q
+q
+421.25 595 -421 -595 re
+W n
+0 g
+238.675 329.165 m
+234.595 331.565 l
+239.155 333.485 l
+238.675 329.165 l
+f*
+Q
+q
+234.595 329.165 4.8 4.56 re
+W n
+0 G
+1 i 1 J 1 j 0.24 w 10 M []0 d
+238.675 329.165 m
+234.595 331.565 l
+239.155 333.485 l
+238.675 329.165 l
+S
+Q
+q
+212.995 353.165 94.08 26.64 re
+W n
+0 G
+1 i 1 J 1 j 0.24 w 10 M [ 1.68 6.24]0 d
+306.835 358.925 m
+301.795 363.725 l
+296.035 368.045 l
+290.275 371.885 l
+284.275 375.005 l
+278.035 377.165 l
+271.555 378.605 l
+264.835 379.565 l
+258.595 379.565 l
+251.875 378.605 l
+245.635 377.165 l
+239.395 375.005 l
+233.395 371.885 l
+227.875 368.045 l
+222.355 363.725 l
+217.555 358.925 l
+212.995 353.165 l
+S
+Q
+q
+421.25 595 -421 -595 re
+W n
+0 g
+217.315 355.325 m
+212.995 353.165 l
+213.715 357.965 l
+217.315 355.325 l
+f*
+Q
+q
+212.995 353.165 4.56 5.04 re
+W n
+0 G
+1 i 1 J 1 j 0.24 w 10 M []0 d
+217.315 355.325 m
+212.995 353.165 l
+213.715 357.965 l
+217.315 355.325 l
+S
+Q
+BT
+0 Tr
+0 g
+/F2 1 Tf
+0 6.96 -6.72 0 252.355 340.445 Tm
+0.0097 Tc
+0 Tw
+(SNA, SNA Do not perform)Tj
+-0.5862 -1.25 Td
+0.0081 Tc
+(default action, or Do not pass)Tj
+2.8276 -1.2143 Td
+0.0135 Tc
+(event command)Tj
+ET
+q
+166.435 306.845 0.24 49.68 re
+W n
+0 G
+1 i 1 J 1 j 0.24 w 10 M []0 d
+166.435 306.845 m
+166.435 356.285 l
+S
+Q
+q
+141.715 306.845 0.24 49.68 re
+W n
+0 G
+1 i 1 J 1 j 0.24 w 10 M []0 d
+141.715 306.845 m
+141.715 356.285 l
+S
+Q
+BT
+0 Tr
+0 g
+/F2 1 Tf
+0 6.96 -6.72 0 152.035 321.965 Tm
+0.0277 Tc
+0 Tw
+(Omnis)Tj
+-0.931 -1.25 Td
+0.0143 Tc
+(Application)Tj
+ET
+q
+166.435 331.565 24.96 0.24 re
+W n
+0 G
+1 i 1 J 1 j 0.24 w 10 M []0 d
+191.155 331.565 m
+166.435 331.565 l
+S
+Q
+q
+421.25 595 -421 -595 re
+W n
+0 g
+170.755 329.405 m
+166.435 331.565 l
+170.755 333.965 l
+170.755 329.405 l
+f*
+Q
+q
+166.435 329.405 4.56 4.8 re
+W n
+0 G
+1 i 1 J 1 j 0.24 w 10 M []0 d
+170.755 329.405 m
+166.435 331.565 l
+170.755 333.965 l
+170.755 329.405 l
+S
+Q
+q
+421.25 595 -421 -595 re
+W n
+0 G
+1 i 1 J 1 j 0.96 w 10 M []0 d
+306.835 348.845 m
+306.835 368.765 l
+S
+Q
+q
+290.275 214.685 46.56 25.44 re
+W n
+0 G
+1 i 1 J 1 j 0.24 w 10 M [ 1.68 6.24]0 d
+336.595 239.885 m
+334.435 234.845 l
+332.035 230.045 l
+328.675 225.965 l
+325.075 222.365 l
+320.755 219.245 l
+316.195 217.085 l
+311.155 215.645 l
+306.115 214.685 l
+300.835 214.685 l
+295.555 215.645 l
+290.275 217.085 l
+S
+Q
+q
+421.25 595 -421 -595 re
+W n
+0 g
+293.875 213.725 m
+290.275 217.085 l
+295.075 217.805 l
+293.875 213.725 l
+f*
+Q
+q
+290.275 213.725 5.04 4.32 re
+W n
+0 G
+1 i 1 J 1 j 0.24 w 10 M []0 d
+293.875 213.725 m
+290.275 217.085 l
+295.075 217.805 l
+293.875 213.725 l
+S
+Q
+BT
+0 Tr
+0 g
+/F2 1 Tf
+0 6.96 -6.72 0 312.355 201.245 Tm
+0.0104 Tc
+0 Tw
+(Set window)Tj
+1 -1.25 Td
+0.0113 Tc
+(control)Tj
+-0.7241 -1.2143 Td
+0.0148 Tc
+(procedure)Tj
+ET
+q
+290.275 275.885 46.56 23.76 re
+W n
+0 G
+1 i 1 J 1 j 0.24 w 10 M [ 1.68 6.24]0 d
+336.595 299.405 m
+334.435 294.365 l
+331.795 289.805 l
+328.435 285.725 l
+324.595 282.365 l
+320.275 279.725 l
+315.715 277.805 l
+310.675 276.365 l
+305.635 275.885 l
+300.355 276.125 l
+295.315 277.085 l
+290.275 279.005 l
+S
+Q
+q
+421.25 595 -421 -595 re
+W n
+0 g
+293.635 275.405 m
+290.275 279.005 l
+295.075 279.485 l
+293.635 275.405 l
+f*
+Q
+q
+290.275 275.405 5.04 4.32 re
+W n
+0 G
+1 i 1 J 1 j 0.24 w 10 M []0 d
+293.635 275.405 m
+290.275 279.005 l
+295.075 279.485 l
+293.635 275.405 l
+S
+Q
+BT
+0 Tr
+0 g
+/F2 1 Tf
+0 6.96 -6.72 0 311.875 263.885 Tm
+0.012 Tc
+0 Tw
+(Set library)Tj
+0.6897 -1.2143 Td
+0.0113 Tc
+(control)Tj
+-0.7241 -1.25 Td
+0.0148 Tc
+(procedure)Tj
+ET
+q
+65.155 70.445 272.64 381.36 re
+W n
+0 G
+1 i 1 J 1 j 0.96 w 10 M []0 d
+336.595 230.045 m
+336.595 249.725 l
+S
+Q
+q
+65.155 70.445 272.64 381.36 re
+W n
+0 G
+1 i 1 J 1 j 0.96 w 10 M []0 d
+336.595 289.565 m
+336.595 309.245 l
+S
+Q
+
+endstream
+endobj
+27 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 28 0 R
+/BitsPerComponent 8
+/Length 551
+>>
+stream
+J3RF<3$]7K#D>EP:q/UcqYu@>@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?=!WUTqWc=[g$ACarZTMT;VM53fG7fZ>^Zs#=6Po$,nBT]<:6BOd9cDsmb
+V(sK"YZ5E-qXo<B6a9<uG.G7hb8%*HD)1sI9&1Ypf];da]k6Rs]AFkKHgO.N35`aQ
+pC!PW4c?@L/i_(FL:;$!c`C8#XA\@)a@UB^foChJNR,PJZMb95c',]s@i9URp-2*Y
+;l^ejNfmVKVUBO35R!m1^rYIl>)F*l,CdYiC7C3+7P2NSo_!U7^FPj$\*bYhcC\0$
+LUKY;fLcXqs0DAsH6"(4?KLY4eRr6g`p8MQ[Y[VDfK+nrnDbqcC^RqODk#sI5]-sr
+"K-!%d-!9)Wm'85&%g^/2@-rNP!*`9$LU+i._^g+/BbWq`GlN$`PkZC7de37,!+_e
+mF'pV3Xenki\Af3?Q7(cKT=3gaOARs3>+qs.5B80W4g@=I'"s)o&>odbL.*B)9d)h
+))KMN9[nV8kQh~>
+endstream
+endobj
+28 0 obj
+[ /Indexed /DeviceRGB 255 29 0 R ]
+endobj
+29 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 573
+>>
+stream
+J,g]_#S7%CJ:^&En72V&*5HGG'T@g"Q7SJ`!$Ca0g^4!"O@S?oo(`/J-""bunlPaR
+IX`H+jp1^6IUKpX2s(YHKUQABQd?E<"oSJ:5_%,clhQMos%H5;(\G`G1&joh\)oQC
+rFnK"?e1_>Vu::Xs-VLNp4WC<IqWcS,NJZpIS2Ggdqa,pN5k7.Or*3@q+6$9?^AfQ
+1.e>M8N=UZ-^%^SSGst1i?\&C7%T`gPgf,"R[tEr=-['fFkd\6_hOH0AX@+JY6?Me
+iMEgTFHTueTMstFb>cLuN6>mWHX6QlBf);Xk*)iNdS2"Nc)>a[[3!pXV;p^%MN'f>
+<OL+&1/=Y1^JCD&m;o<l8ngDre*!&:>k7+)4:3!#W%6&#I_-rN'/5ZOmCNLoVG>=A
+nib=99[#Rj)MXuel5Gh[,jHniW2_<sWj\k+b;SdeC-'58W9YppPGp22g8Lu$MV=l/
+M+b^^W/?bR[jeE]*tYf=F)[JQ.Dr[e4qH+qW3gBR32ro4Eg!CYM8ZWtbR1B,WN.I@
+d1a_rWlDN?B7W<E'So$TNh]/)$BNK3&jChr~>
+endstream
+endobj
+xref
+0 30
+0000000000 65535 f 
+0000000015 00000 n 
+0000000095 00000 n 
+0000000135 00000 n 
+0000000184 00000 n 
+0000000373 00000 n 
+0000000501 00000 n 
+0000001897 00000 n 
+0000002022 00000 n 
+0000002148 00000 n 
+0000002194 00000 n 
+0000005149 00000 n 
+0000005656 00000 n 
+0000005707 00000 n 
+0000006370 00000 n 
+0000006561 00000 n 
+0000006685 00000 n 
+0000021183 00000 n 
+0000021852 00000 n 
+0000021903 00000 n 
+0000022566 00000 n 
+0000022746 00000 n 
+0000025044 00000 n 
+0000025539 00000 n 
+0000025590 00000 n 
+0000026253 00000 n 
+0000026444 00000 n 
+0000049773 00000 n 
+0000050474 00000 n 
+0000050525 00000 n 
+trailer
+<<
+/Size 30
+/Root 3 0 R
+/Info 2 0 R
+>>
+startxref
+51188
+%%EOF

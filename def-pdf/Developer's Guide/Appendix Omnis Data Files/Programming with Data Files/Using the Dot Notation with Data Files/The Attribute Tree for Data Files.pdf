@@ -1,0 +1,230 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
+>>
+endobj
+2 0 obj
+<<
+/Producer (PyPDF2)
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F4 5 0 R
+/F6 7 0 R
+/F8 8 0 R
+/F20 9 0 R
+>>
+/ProcSet 10 0 R
+>>
+/Contents 11 0 R
+/Rotate 90
+/Thumb 12 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F4
+/BaseFont /Helvetica-Bold
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Type /Encoding
+/Differences [ 0 /grave /acute /circumflex /tilde /macron /breve /dotaccent /dieresis /ring /cedilla /hungarumlaut /ogonek /caron /dotlessi 39 /quotesingle 96 /grave 127 /bullet /bullet /bullet /quotesinglbase /florin /quotedblbase /ellipsis /dagger /daggerdbl /circumflex /perthousand /Scaron /guilsinglleft /OE /bullet /bullet /bullet /bullet /quoteleft /quoteright /quotedblleft /quotedblright /bullet /endash /emdash /tilde /trademark /scaron /guilsinglright /oe /bullet /bullet /Ydieresis /space 164 /currency 166 /brokenbar 168 /dieresis /copyright /ordfeminine 172 /logicalnot /hyphen /registered /macron /degree /plusminus /twosuperior /threesuperior /acute /mu 183 /periodcentered /cedilla /onesuperior /ordmasculine 188 /onequarter /onehalf /threequarters 192 /Agrave /Aacute /Acircumflex /Atilde /Adieresis /Aring /AE /Ccedilla /Egrave /Eacute /Ecircumflex /Edieresis /Igrave /Iacute /Icircumflex /Idieresis /Eth /Ntilde /Ograve /Oacute /Ocircumflex /Otilde /Odieresis /multiply /Oslash /Ugrave /Uacute /Ucircumflex /Udieresis /Yacute /Thorn /germandbls /agrave /aacute /acircumflex /atilde /adieresis /aring /ae /ccedilla /egrave /eacute /ecircumflex /edieresis /igrave /iacute /icircumflex /idieresis /eth /ntilde /ograve /oacute /ocircumflex /otilde /odieresis /divide /oslash /ugrave /uacute /ucircumflex /udieresis /yacute /thorn /ydieresis ]
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F6
+/BaseFont /Times-Roman
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+8 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F8
+/BaseFont /Times-Italic
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+9 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F20
+/BaseFont /Courier
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+10 0 obj
+[ /PDF /Text /ImageB /ImageC ]
+endobj
+11 0 obj
+<<
+/Length 1606
+>>
+stream
+1 0 1 RG
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F6 1 Tf
+0 10.08 -10.08 0 66.115 99.485 Tm
+0.0021 Tc
+0 Tw
+(Generally, sorting of large numbers of records is time consuming and Omnis will try to use an index to)Tj
+0 -1.1905 Td
+0 Tc
+(avoid sorting if possible.)Tj
+0 -1.8095 Td
+0.0026 Tc
+(A typical use of the Build list from file command is to add all the child records that have the same parent)Tj
+0 -1.1905 Td
+0.0015 Tc
+(record to a list.  For example, to compile a list of child records \(field CF1\) that have the same value of a)Tj
+0 -1.1905 Td
+0.0024 Tc
+(parent field PF1, the procedure is:)Tj
+/F20 1 Tf
+0 -1.6429 Td
+-0.0049 Tc
+(; Locate parent record first and define the list)Tj
+0 -1.6905 Td
+-0.0052 Tc
+(Set main file)Tj
+7.7381 0 Td
+0 Tc
+( {Child})Tj
+-7.7381 -1.6905 Td
+-0.005 Tc
+(Build list from file)Tj
+11.9048 0 Td
+-0.005 Tc
+( on PF1 \(Exact match\))Tj
+/F6 1 Tf
+-11.9048 -1.8571 Td
+0 Tc
+(The )Tj
+/F8 1 Tf
+1.8333 0 Td
+0.0053 Tc
+(Exact match)Tj
+/F6 1 Tf
+5.0238 0 Td
+0.0034 Tc
+( option compares the parent field of each child record with the current parent in the CRB.)Tj
+-6.8571 -1.1905 Td
+0.0021 Tc
+(Omnis uses the connection index to build the child list quickly.)Tj
+/F4 1 Tf
+0 16.08 -16.08 0 228.595 99.485 Tm
+0 Tc
+(Using the Dot Notation with Data Files)Tj
+0 12 -12 0 250.435 99.485 Tm
+0.003 Tc
+(The Attribute Tree for Data Files)Tj
+/F6 1 Tf
+0 10.08 -10.08 0 266.035 99.485 Tm
+0.001 Tc
+(The Omnis attribute tree has several object types relating to data files, all subtypes of Standard:)Tj
+ET
+
+endstream
+endobj
+12 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 13 0 R
+/BitsPerComponent 8
+/Length 303
+>>
+stream
+J3RF<3$]7K#D>EP:q/UcqYu@>@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?:?iVtg+:$5HCjR.FZTMOTH8>G1(8#0"Z;Q;#qSJJ*Ol;8IZ:8LsH;JT:D
+j`\=AN)hFX]+p?9A[>%3(7AI2fdX1-kna,Ld\h)q?>al^FkTV/]jPeZaM%<G+2_OI
+\=?N2)3)MQW&ZmS;Jg0i=n=EHIVpO(cW)e[h&S:EE7<&(10k*F>G9[3[Q2$mB5<U`
+j**JbhB.)nhqbe$:*%*-CkctU>eX_XrrE~>
+endstream
+endobj
+13 0 obj
+[ /Indexed /DeviceRGB 255 14 0 R ]
+endobj
+14 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 577
+>>
+stream
+J,g]_#S7%CJ:^&En72V&*5HGG'T@g!Ah<t3\R82%!o*eUGE_'lq$^^2IkQl3ns0-L
+^F=ZT8*BF<IV=5"-g$?_UOHo)+3LI[q4/*^6sn=\oLJikI_V?$&+p)(6%;^Le0">a
+qgN<e5M)+ljo'J>?@UR^n+j)is(kKc(\YlIZ8"Y6b%B-aNIKV>]U/+cK)D^b/MG;j
+o,1:9;)lG8-^^;iSl:B/TB10B4Kb$/Q.,5#g7B'a=2`9tEpOLS_hFH1EAIDb_Z_d(
+iFY#29ZAeBPYC638t=2CDOTUjq4/kEEPe2?-PNMMidGa88u3P"eK1VLV;(04r062d
+<N4:p2YlHX;:hFBl>u8S^3se>c6W-&S=]#TW!QBTS>aT)`4.43&p2!sBkkZD0WHU=
+mQ7U6ir,]IgUa/Yl:T'kWN&9cUq>olWhc[GMNY-KcN9-'XK*8*[&JmcRdi![Wg^N%
+.VaR$]S_#sX"90lU=$8D)c#%pBq%Yb47>i)rj\u/9[,rI\uQYsWj>Hl91lk8XKH<L
+\sC$L9ZX<:l^@Hk'EnM.KFeCb$TfRH]^UuXa8,i~>
+endstream
+endobj
+xref
+0 15
+0000000000 65535 f 
+0000000015 00000 n 
+0000000074 00000 n 
+0000000114 00000 n 
+0000000163 00000 n 
+0000000364 00000 n 
+0000000492 00000 n 
+0000001888 00000 n 
+0000002013 00000 n 
+0000002139 00000 n 
+0000002261 00000 n 
+0000002308 00000 n 
+0000003967 00000 n 
+0000004420 00000 n 
+0000004471 00000 n 
+trailer
+<<
+/Size 15
+/Root 3 0 R
+/Info 2 0 R
+>>
+startxref
+5138
+%%EOF

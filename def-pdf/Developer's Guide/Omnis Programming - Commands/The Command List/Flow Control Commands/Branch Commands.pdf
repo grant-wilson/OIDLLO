@@ -1,0 +1,366 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Type /Pages
+/Count 2
+/Kids [ 4 0 R 15 0 R ]
+>>
+endobj
+2 0 obj
+<<
+/Producer (PyPDF2)
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F4 5 0 R
+/F6 7 0 R
+/F8 8 0 R
+/F20 9 0 R
+>>
+/ProcSet 10 0 R
+>>
+/Contents 11 0 R
+/Rotate 90
+/Thumb 12 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F4
+/BaseFont /Helvetica-Bold
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Type /Encoding
+/Differences [ 0 /grave /acute /circumflex /tilde /macron /breve /dotaccent /dieresis /ring /cedilla /hungarumlaut /ogonek /caron /dotlessi 39 /quotesingle 96 /grave 127 /bullet /bullet /bullet /quotesinglbase /florin /quotedblbase /ellipsis /dagger /daggerdbl /circumflex /perthousand /Scaron /guilsinglleft /OE /bullet /bullet /bullet /bullet /quoteleft /quoteright /quotedblleft /quotedblright /bullet /endash /emdash /tilde /trademark /scaron /guilsinglright /oe /bullet /bullet /Ydieresis /space 164 /currency 166 /brokenbar 168 /dieresis /copyright /ordfeminine 172 /logicalnot /hyphen /registered /macron /degree /plusminus /twosuperior /threesuperior /acute /mu 183 /periodcentered /cedilla /onesuperior /ordmasculine 188 /onequarter /onehalf /threequarters 192 /Agrave /Aacute /Acircumflex /Atilde /Adieresis /Aring /AE /Ccedilla /Egrave /Eacute /Ecircumflex /Edieresis /Igrave /Iacute /Icircumflex /Idieresis /Eth /Ntilde /Ograve /Oacute /Ocircumflex /Otilde /Odieresis /multiply /Oslash /Ugrave /Uacute /Ucircumflex /Udieresis /Yacute /Thorn /germandbls /agrave /aacute /acircumflex /atilde /adieresis /aring /ae /ccedilla /egrave /eacute /ecircumflex /edieresis /igrave /iacute /icircumflex /idieresis /eth /ntilde /ograve /oacute /ocircumflex /otilde /odieresis /divide /oslash /ugrave /uacute /ucircumflex /udieresis /yacute /thorn /ydieresis ]
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F6
+/BaseFont /Times-Roman
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+8 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F8
+/BaseFont /Times-Italic
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+9 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F20
+/BaseFont /Courier
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+10 0 obj
+[ /PDF /Text /ImageB /ImageC ]
+endobj
+11 0 obj
+<<
+/Length 1232
+>>
+stream
+1 0 1 RG
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F4 1 Tf
+0 12 -12 0 68.275 99.485 Tm
+0 Tc
+0 Tw
+(Branch Commands)Tj
+/F6 1 Tf
+0 10.08 -10.08 0 83.875 99.485 Tm
+(The )Tj
+/F8 1 Tf
+1.8333 0 Td
+(If)Tj
+/F6 1 Tf
+0.619 0 Td
+0.0025 Tc
+( command lets you test the flag, a calculation, or a Cancel event.  The )Tj
+/F8 1 Tf
+28.2857 0 Td
+0 Tc
+(Else)Tj
+/F6 1 Tf
+1.7381 0 Td
+( command lets you take an)Tj
+-32.4762 -1.1905 Td
+0.0021 Tc
+(alternative action when the If evaluates to false.  The )Tj
+/F8 1 Tf
+21.5238 0 Td
+0.0072 Tc
+(Else if)Tj
+/F6 1 Tf
+2.5714 0 Td
+0 Tc
+( command lets you have a series of tests.  The)Tj
+/F8 1 Tf
+-24.0952 -1.1905 Td
+(End if)Tj
+/F6 1 Tf
+2.4524 0 Td
+0.0052 Tc
+( command terminates the )Tj
+/F8 1 Tf
+10.4524 0 Td
+0 Tc
+(If)Tj
+/F6 1 Tf
+0.619 0 Td
+( command.)Tj
+-13.5238 -1.8095 Td
+(A simple test of the flag looks like this:)Tj
+/F20 1 Tf
+0 -1.6429 Td
+-0.0052 Tc
+(If flag true)Tj
+1.7857 -1.6905 Td
+-0.0051 Tc
+(Call procedure)Tj
+8.3333 0 Td
+-0.0052 Tc
+( STARTUP/50)Tj
+-10.119 -1.6905 Td
+0 Tc
+(End if)Tj
+/F6 1 Tf
+0 -1.8571 Td
+0.0012 Tc
+(You can do a sequential checking of values using a calculation expression:)Tj
+ET
+
+endstream
+endobj
+12 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 13 0 R
+/BitsPerComponent 8
+/Length 302
+>>
+stream
+J3RF<3$]7K#D>EP:q/UcqYu@>@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?:?iVtg+:$5G(9[\2NMpJ,9M8^*G7\Wao<-hgsR89_[B[Y$,<eFGS74;"_
+9m43WY1@')]+jhX&?o>S2Hq3-ZY-.:mEt6Rc;f#!9^aeG`U6NNZX>+]=j@e*L;[Nj
+;e^CK"WbWnj#J*E?RmYLAa<L"^2eRl]kA[ZSJIDTVU'!5R]P)H0<WIa10Z;Ydfm1q
+DD0bFhX^9P]5TBM.sDWZ%-2GS>dtaP!W~>
+endstream
+endobj
+13 0 obj
+[ /Indexed /DeviceRGB 255 14 0 R ]
+endobj
+14 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 577
+>>
+stream
+J,g]_#S7%CJ:^&En72V&*5HGG'T@g!Ah<t3\R82%!o*eUGE_'lq$^^2IkQl3ns0-L
+^F=ZT8*BF<IV=5"-g$?_UOHo)+3LI[q4/*^6sn=\oLJikI_V?$&+p)(6%;^Le0">a
+qgN<e5M)+ljo'J>?@UR^n+j)is(kKc(\YlIZ8"Y6b%B-aNIKV>]U/+cK)D^b/MG;j
+o,1:9;)lG8-^^;iSl:B/TB10B4Kb$/Q.,5#g7B'a=2`9tEpOLS_hFH1EAIDb_Z_d(
+iFY#29ZAeBPYC638t=2CDOTUjq4/kEEPe2?-PNMMidGa88u3P"eK1VLV;(04r062d
+<N4:p2YlHX;:hFBl>u8S^3se>c6W-&S=]#TW!QBTS>aT)`4.43&p2!sBkkZD0WHU=
+mQ7U6ir,]IgUa/Yl:T'kWN&9cUq>olWhc[GMNY-KcN9-'XK*8*[&JmcRdi![Wg^N%
+.VaR$]S_#sX"90lU=$8D)c#%pBq%Yb47>i)rj\u/9[,rI\uQYsWj>Hl91lk8XKH<L
+\sC$L9ZX<:l^@Hk'EnM.KFeCb$TfRH]^UuXa8,i~>
+endstream
+endobj
+15 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F20 9 0 R
+>>
+/ProcSet 10 0 R
+>>
+/Contents 16 0 R
+/Rotate 90
+/Thumb 17 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+16 0 obj
+<<
+/Length 1049
+>>
+stream
+1 0 1 RG
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F20 1 Tf
+0 10.08 -10.08 0 64.435 99.485 Tm
+-0.0049 Tc
+0 Tw
+(; Choose action on value of field LV_Tour_Country)Tj
+0 -1.6905 Td
+-0.005 Tc
+(; and LV_Tour_Duration)Tj
+0 -1.6905 Td
+-0.005 Tc
+(If LV_Tour_Country='USA')Tj
+17.8571 0 Td
+-0.0051 Tc
+(; tour within USA)Tj
+-16.0714 -1.6905 Td
+-0.0051 Tc
+(Call procedure)Tj
+8.3333 0 Td
+0 Tc
+( Tours/50)Tj
+-10.119 -1.6905 Td
+(Else)Tj
+2.381 0 Td
+-0.005 Tc
+( If LV_Tour_Duration<21)Tj
+15.4762 0 Td
+0 Tc
+(;)Tj
+0.5952 0 Td
+-0.005 Tc
+( tour is foreign and)Tj
+-0.5952 -1.6905 Td
+-0.005 Tc
+(;less than 3 weeks)Tj
+-16.0714 -1.6905 Td
+-0.0051 Tc
+(Call procedure)Tj
+8.3333 0 Td
+-0.0049 Tc
+( STARTUP/51 {LV_Tour_Duration})Tj
+-10.119 -1.6905 Td
+0 Tc
+(Else)Tj
+2.381 0 Td
+-0.0049 Tc
+(   ; tour is foreign and >= 3 weeks)Tj
+-0.5952 -1.6905 Td
+-0.0053 Tc
+(OK message)Tj
+5.9524 0 Td
+-0.0049 Tc
+( {\221You will need a visa for this tour.\222})Tj
+-7.7381 -1.6905 Td
+0 Tc
+(End If)Tj
+ET
+
+endstream
+endobj
+17 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 18 0 R
+/BitsPerComponent 8
+/Length 298
+>>
+stream
+J3RF<3$]7K#D>EP:q/UcqYu@>@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?=!eho:R:1]QC_r:VYT26p,g&1+u329Ac&NU@:RnocsWYGi"/sA;r;^dk[
+jV"a4XOlaBWgu2q9o)qgZF^R'?#>j.BJo%&_VH]R>-.J1eW0)f]3jX/*#,"Q=MrCf
+R$d:p)&^J)iqXRYmji4tbAs#<Nc-p3ccl#B/KBs;SC?VC3IP48>E[Uup,L<g-YnLl
+iHI75h>_hGhqPY!-ta?Ua5fMCn.5~>
+endstream
+endobj
+18 0 obj
+[ /Indexed /DeviceRGB 255 19 0 R ]
+endobj
+19 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 577
+>>
+stream
+J,g]_#S7%CJ:^&En72V&*5HGG'T@g!Ah<t3\R82%!o*eUGE_'lq$^^2IkQl3ns0-L
+^F=ZT8*BF<IV=5"-g$?_UOHo)+3LI[q4/*^6sn=\oLJikI_V?$&+p)(6%;^Le0">a
+qgN<e5M)+ljo'J>?@UR^n+j)is(kKc(\YlIZ8"Y6b%B-aNIKV>]U/+cK)D^b/MG;j
+o,1:9;)lG8-^^;iSl:B/TB10B4Kb$/Q.,5#g7B'a=2`9tEpOLS_hFH1EAIDb_Z_d(
+iFY#29ZAeBPYC638t=2CDOTUjq4/kEEPe2?-PNMMidGa88u3P"eK1VLV;(04r062d
+<N4:p2YlHX;:hFBl>u8S^3se>c6W-&S=]#TW!QBTS>aT)`4.43&p2!sBkkZD0WHU=
+mQ7U6ir,]IgUa/Yl:T'kWN&9cUq>olWhc[GMNY-KcN9-'XK*8*[&JmcRdi![Wg^N%
+.VaR$]S_#sX"90lU=$8D)c#%pBq%Yb47>i)rj\u/9[,rI\uQYsWj>Hl91lk8XKH<L
+\sC$L9ZX<:l^@Hk'EnM.KFeCb$TfRH]^UuXa8,i~>
+endstream
+endobj
+xref
+0 20
+0000000000 65535 f 
+0000000015 00000 n 
+0000000081 00000 n 
+0000000121 00000 n 
+0000000170 00000 n 
+0000000371 00000 n 
+0000000499 00000 n 
+0000001895 00000 n 
+0000002020 00000 n 
+0000002146 00000 n 
+0000002268 00000 n 
+0000002315 00000 n 
+0000003600 00000 n 
+0000004052 00000 n 
+0000004103 00000 n 
+0000004770 00000 n 
+0000004942 00000 n 
+0000006044 00000 n 
+0000006492 00000 n 
+0000006543 00000 n 
+trailer
+<<
+/Size 20
+/Root 3 0 R
+/Info 2 0 R
+>>
+startxref
+7210
+%%EOF

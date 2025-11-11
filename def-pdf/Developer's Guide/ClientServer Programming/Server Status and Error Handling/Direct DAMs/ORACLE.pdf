@@ -1,0 +1,391 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
+>>
+endobj
+2 0 obj
+<<
+/Producer (PyPDF2)
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F4 5 0 R
+/F6 7 0 R
+/F8 8 0 R
+/F11 9 0 R
+/T156 10 0 R
+>>
+/ProcSet 15 0 R
+>>
+/Contents 16 0 R
+/Rotate 90
+/Thumb 17 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F4
+/BaseFont /Helvetica-Bold
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Type /Encoding
+/Differences [ 0 /grave /acute /circumflex /tilde /macron /breve /dotaccent /dieresis /ring /cedilla /hungarumlaut /ogonek /caron /dotlessi 39 /quotesingle 96 /grave 127 /bullet /bullet /bullet /quotesinglbase /florin /quotedblbase /ellipsis /dagger /daggerdbl /circumflex /perthousand /Scaron /guilsinglleft /OE /bullet /bullet /bullet /bullet /quoteleft /quoteright /quotedblleft /quotedblright /bullet /endash /emdash /tilde /trademark /scaron /guilsinglright /oe /bullet /bullet /Ydieresis /space 164 /currency 166 /brokenbar 168 /dieresis /copyright /ordfeminine 172 /logicalnot /hyphen /registered /macron /degree /plusminus /twosuperior /threesuperior /acute /mu 183 /periodcentered /cedilla /onesuperior /ordmasculine 188 /onequarter /onehalf /threequarters 192 /Agrave /Aacute /Acircumflex /Atilde /Adieresis /Aring /AE /Ccedilla /Egrave /Eacute /Ecircumflex /Edieresis /Igrave /Iacute /Icircumflex /Idieresis /Eth /Ntilde /Ograve /Oacute /Ocircumflex /Otilde /Odieresis /multiply /Oslash /Ugrave /Uacute /Ucircumflex /Udieresis /Yacute /Thorn /germandbls /agrave /aacute /acircumflex /atilde /adieresis /aring /ae /ccedilla /egrave /eacute /ecircumflex /edieresis /igrave /iacute /icircumflex /idieresis /eth /ntilde /ograve /oacute /ocircumflex /otilde /odieresis /divide /oslash /ugrave /uacute /ucircumflex /udieresis /yacute /thorn /ydieresis ]
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F6
+/BaseFont /Times-Roman
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+8 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F8
+/BaseFont /Times-Italic
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+9 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F11
+/BaseFont /Times-Bold
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+10 0 obj
+<<
+/Type /Font
+/Subtype /Type3
+/Name /T156
+/CharProcs 11 0 R
+/FontBBox [ 0 0 34 30 ]
+/FontMatrix [ 0.0238 0 0 0.0238 0 0 ]
+/FirstChar 32
+/LastChar 113
+/Widths [ 42 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 37 ]
+/Encoding 14 0 R
+>>
+endobj
+11 0 obj
+<<
+/G71 12 0 R
+/G20 13 0 R
+>>
+endobj
+12 0 obj
+<<
+/Length 244
+>>
+stream
+37 0 4 0 34 30 d1
+q
+30 0 0 30 4 0 cm
+BI
+/W 30
+/H 30
+/BPC 1
+/IM true
+/F /A85
+ID
+!!!!=!!!!-5QC`d5QC``5QC``5QC``5QC``5QC``5QC``5QC``5QC``5QC``5QC``
+5QC``5QC``5QC``5QC``5QC``5QC``5QC``5QC``5QC``5QC``5QC``zzzJ,fQL^]4?7
+huE`W~>
+EI
+Q
+
+
+endstream
+endobj
+13 0 obj
+<<
+/Length 19
+>>
+stream
+42 0 0 0 0 0 d1
+
+
+endstream
+endobj
+14 0 obj
+<<
+/Type /Encoding
+/Differences [ 32 /G20 113 /G71 ]
+>>
+endobj
+15 0 obj
+[ /PDF /Text /ImageB /ImageC ]
+endobj
+16 0 obj
+<<
+/Length 2718
+>>
+stream
+1 0 1 RG
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/T156 1 Tf
+0 10.08 -10.08 0 66.115 99.485 Tm
+0 Tc
+0 Tw
+(q )Tj
+/F6 1 Tf
+1.7857 0 Td
+(INFORMIX closes the cursor and deallocates it when you use the )Tj
+/F8 1 Tf
+26.4762 0 Td
+(Close cursor)Tj
+/F6 1 Tf
+5.1429 0 Td
+(, )Tj
+/F8 1 Tf
+0.5238 0 Td
+(Quit cursor)Tj
+/F6 1 Tf
+4.6429 0 Td
+(, or )Tj
+/F8 1 Tf
+1.619 0 Td
+(Reset)Tj
+-38.4286 -1.1905 Td
+(cursor)Tj
+/F6 1 Tf
+2.5952 0 Td
+0.0024 Tc
+( commands.  You must )Tj
+/F8 1 Tf
+9.5476 0 Td
+0 Tc
+(Declare cursor)Tj
+/F6 1 Tf
+6.0952 0 Td
+0.0017 Tc
+( after any of these commands in order to reopen the)Tj
+-18.2381 -1.1905 Td
+0 Tc
+(cursor.)Tj
+/T156 1 Tf
+-1.7619 -1.8095 Td
+(q )Tj
+/F6 1 Tf
+1.7857 0 Td
+(INFORMIX closes all cursors when you commit or roll back a transaction.)Tj
+/T156 1 Tf
+-1.7857 -1.8095 Td
+(q )Tj
+/F6 1 Tf
+1.7857 0 Td
+(INFORMIX does not support the )Tj
+/F8 1 Tf
+13.5 0 Td
+0.003 Tc
+(Set SQL blob preferences)Tj
+/F6 1 Tf
+10.2619 0 Td
+0 Tc
+( command.)Tj
+/F4 1 Tf
+0 12 -12 0 146.995 99.485 Tm
+(Omnis SQL)Tj
+/T156 1 Tf
+0 10.08 -10.08 0 162.595 99.485 Tm
+(q )Tj
+/F6 1 Tf
+1.7857 0 Td
+0.0024 Tc
+(Version 3 Omnis SQL requires that you supply a host name using the Set hostname command)Tj
+-1.7857 -1.8095 Td
+0.0018 Tc
+(The string you supply must contain the name of the Omnis data file, which must already exist.  If you don\222t)Tj
+0 -1.1905 Td
+0.0029 Tc
+(supply a host name, or if your host name is not the name of an existing data file, then you get the error)Tj
+0 -1.1905 Td
+0 Tc
+(\2231201, file not found\224.)Tj
+/T156 1 Tf
+0 -1.8095 Td
+(q )Tj
+/F8 1 Tf
+1.7857 0 Td
+(Fetch first)Tj
+/F6 1 Tf
+4.1667 0 Td
+(, )Tj
+/F8 1 Tf
+0.5238 0 Td
+0.005 Tc
+(Fetch next)Tj
+/F6 1 Tf
+4.2381 0 Td
+0.0136 Tc
+(, and )Tj
+/F8 1 Tf
+2.2619 0 Td
+0 Tc
+(Fetch current row)Tj
+/F6 1 Tf
+7.2619 0 Td
+0.0022 Tc
+( are the only valid Fetch commands; )Tj
+/F8 1 Tf
+14.881 0 Td
+0 Tc
+(Fetch previous)Tj
+/F6 1 Tf
+6 0 Td
+0.0147 Tc
+( and)Tj
+/F8 1 Tf
+-39.3571 -1.1905 Td
+0 Tc
+(Fetch last)Tj
+/F6 1 Tf
+4 0 Td
+0.0024 Tc
+( are not valid for Omnis SQL)Tj
+/F4 1 Tf
+0 12 -12 0 255.475 99.485 Tm
+0 Tc
+(ORACLE)Tj
+/T156 1 Tf
+0 10.08 -10.08 0 271.315 99.485 Tm
+(q )Tj
+/F11 1 Tf
+1.7857 0 Td
+(On the Macintosh, ORACLE Settings file missing from the System Folder)Tj
+/F6 1 Tf
+-0.0238 -1.1905 Td
+-0.0021 Tc
+(copy the file from the ORACLE folder into your )Tj
+/F11 1 Tf
+19.5952 0 Td
+0 Tc
+(System Folder)Tj
+/F6 1 Tf
+6.0952 0 Td
+0.0027 Tc
+(;  DO NOT put it into your )Tj
+/F11 1 Tf
+11.0714 0 Td
+0 Tc
+(Omnis)Tj
+-36.7619 -1.2143 Td
+-0.0072 Tc
+(Extensions)Tj
+/F6 1 Tf
+4.5476 0 Td
+0 Tc
+( folder)Tj
+ET
+
+endstream
+endobj
+17 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 18 0 R
+/BitsPerComponent 8
+/Length 342
+>>
+stream
+J3RF<3$]7K#D>EP:q/UcqYu@>@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?:?iVtg+:$5HCjR.FZTMO`JH)0!\8#0$s<4ZX!SO\Z:AlUh08h!<29PW+H
+jGG`hYZPU[]%qP9AVf!@<7uDgbqcb4jn=Rc@Vp.LhC_jo%JGL)^ej;TX*rE9Fi7_Y
+;g_=r(O!gL-(%<la!igJe+30:h4?]DctIH&4RL$NU:]9fg0"=mPH9`.p)#d?UMVI5
+D"F-qDH_\*YAbdlSeOtW`JF'['+S92Q,r.YH9<gP"09*#m^kPEhSZt,n*+8P5:;fB
+"+S*O~>
+endstream
+endobj
+18 0 obj
+[ /Indexed /DeviceRGB 255 19 0 R ]
+endobj
+19 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 570
+>>
+stream
+J,g]_#S7%CJ:^&En72V&*5HGG'T@g!Ah<t6`ZO`,'PmdgNQ0<+nbR]*^QLP:O80pr
+r]`'Zcgp`+]mh\RbMVmd/AXP'T;Ul<q>5Vis.>A(o*SY"QCk"Wl#$9$rg#cebUY(;
+b'pY2XLILKqT/X80XID<l2*O@cJPtJa7h@eP%-\Q<im#AL">Q70?K.CK)DR^/<XBd
+F$'kkDhX>!jHqANr_5_qaf*j;2(Io?VdO'N/1dNt.D![&Ql/nV$S&GSm]t#:#$Gi\
+b9M&\*4f]GVb=(6R>*4.Q-a9SS*>mWB/QS\k;K<0Q:K;jd&GJt26(Faa%YXg$?Y.(
+C7Ed"I6#PuSN3rYV`&@Mc?F*&:@8msh9S.NW(AJ1Y,uF/lC+q.\koRgbR/lf]+3$(
+p:fcA0'oN/&r<_>8j\8r.$!#SW$mOtfV0l)e$u)"b6#>O/;cJ^UcZb/TVO1J@Z\-s
+%g%uhW[dl!VDIR\5gd!A\m3T/mb>nY^Ffkdd5')&Uo6_^6DDl)o"(YNWf(nnX<eB>
+9e`T*'&7o,"T^kd+Tqj+O/)<84HLg:#Q~>
+endstream
+endobj
+xref
+0 20
+0000000000 65535 f 
+0000000015 00000 n 
+0000000074 00000 n 
+0000000114 00000 n 
+0000000163 00000 n 
+0000000377 00000 n 
+0000000505 00000 n 
+0000001901 00000 n 
+0000002026 00000 n 
+0000002152 00000 n 
+0000002277 00000 n 
+0000002642 00000 n 
+0000002688 00000 n 
+0000002984 00000 n 
+0000003054 00000 n 
+0000003126 00000 n 
+0000003173 00000 n 
+0000005944 00000 n 
+0000006436 00000 n 
+0000006487 00000 n 
+trailer
+<<
+/Size 20
+/Root 3 0 R
+/Info 2 0 R
+>>
+startxref
+7147
+%%EOF

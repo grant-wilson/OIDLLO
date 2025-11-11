@@ -1,0 +1,256 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
+>>
+endobj
+2 0 obj
+<<
+/Producer (PyPDF2)
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F4 5 0 R
+/F6 7 0 R
+/F8 8 0 R
+/F20 9 0 R
+>>
+/ProcSet 10 0 R
+>>
+/Contents 11 0 R
+/Rotate 90
+/Thumb 12 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F4
+/BaseFont /Helvetica-Bold
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Type /Encoding
+/Differences [ 0 /grave /acute /circumflex /tilde /macron /breve /dotaccent /dieresis /ring /cedilla /hungarumlaut /ogonek /caron /dotlessi 39 /quotesingle 96 /grave 127 /bullet /bullet /bullet /quotesinglbase /florin /quotedblbase /ellipsis /dagger /daggerdbl /circumflex /perthousand /Scaron /guilsinglleft /OE /bullet /bullet /bullet /bullet /quoteleft /quoteright /quotedblleft /quotedblright /bullet /endash /emdash /tilde /trademark /scaron /guilsinglright /oe /bullet /bullet /Ydieresis /space 164 /currency 166 /brokenbar 168 /dieresis /copyright /ordfeminine 172 /logicalnot /hyphen /registered /macron /degree /plusminus /twosuperior /threesuperior /acute /mu 183 /periodcentered /cedilla /onesuperior /ordmasculine 188 /onequarter /onehalf /threequarters 192 /Agrave /Aacute /Acircumflex /Atilde /Adieresis /Aring /AE /Ccedilla /Egrave /Eacute /Ecircumflex /Edieresis /Igrave /Iacute /Icircumflex /Idieresis /Eth /Ntilde /Ograve /Oacute /Ocircumflex /Otilde /Odieresis /multiply /Oslash /Ugrave /Uacute /Ucircumflex /Udieresis /Yacute /Thorn /germandbls /agrave /aacute /acircumflex /atilde /adieresis /aring /ae /ccedilla /egrave /eacute /ecircumflex /edieresis /igrave /iacute /icircumflex /idieresis /eth /ntilde /ograve /oacute /ocircumflex /otilde /odieresis /divide /oslash /ugrave /uacute /ucircumflex /udieresis /yacute /thorn /ydieresis ]
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F6
+/BaseFont /Times-Roman
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+8 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F8
+/BaseFont /Times-Italic
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+9 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F20
+/BaseFont /Courier
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+10 0 obj
+[ /PDF /Text /ImageB /ImageC ]
+endobj
+11 0 obj
+<<
+/Length 2356
+>>
+stream
+1 0 1 RG
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F4 1 Tf
+0 12 -12 0 68.275 99.485 Tm
+0 Tc
+0 Tw
+(Views and Searching)Tj
+/F8 1 Tf
+0 10.08 -10.08 0 83.875 99.485 Tm
+(NSF Build View)Tj
+/F6 1 Tf
+6.4286 0 Td
+0.002 Tc
+( lets you move the data from a view into an Omnis list in a way similar to )Tj
+/F8 1 Tf
+29.8095 0 Td
+0.0039 Tc
+(Build list from)Tj
+-36.2381 -1.1905 Td
+0.0062 Tc
+(select table)Tj
+/F6 1 Tf
+4.5952 0 Td
+0.0043 Tc
+(.  You can also search the primary index with a text key, either using a partial or full match on)Tj
+-4.5952 -1.1905 Td
+0.0034 Tc
+(the index.  The search is insensitive to diacritical marks.  The first two parameters, the name of the view)Tj
+0 -1.1905 Td
+0.004 Tc
+(and the name of the list to hold the data, are required.  As Omnis opens each note, its fields are read into)Tj
+0 -1.1905 Td
+0.003 Tc
+(the Omnis CRB and then added to the list.  Thus, the last note found in the view is always loaded into the)Tj
+0 -1.1905 Td
+0 Tc
+(mapped variables.  There is no way to prevent the values from being added to the list unless you were to)Tj
+0 -1.1905 Td
+0.0011 Tc
+(redefine the columns of the list to be different to the map.)Tj
+/F20 1 Tf
+0 -1.6429 Td
+-0.0051 Tc
+(Set current list)Tj
+9.5238 0 Td
+0 Tc
+( #L2)Tj
+-9.5238 -1.6905 Td
+-0.0048 Tc
+(Define list \(Store long data\) {Note_ID,LastName,FirstName,PhoneNumber})Tj
+0 -1.6905 Td
+-0.0049 Tc
+(NSF Map Fields \('#L2'\) with return value %%Return)Tj
+0 -1.6905 Td
+-0.0049 Tc
+(NSF Build View \('People','#L2'\) with return value #1)Tj
+0 -1.6905 Td
+-0.0051 Tc
+(Redraw windows)Tj
+8.3333 0 Td
+( \(All windows\))Tj
+/F6 1 Tf
+-8.3333 -1.8571 Td
+0 Tc
+(The )Tj
+/F8 1 Tf
+1.8333 0 Td
+(NSF Build View)Tj
+/F6 1 Tf
+6.4286 0 Td
+0.0025 Tc
+( command returns the number of notes found in the view in the specified return value.)Tj
+-8.2619 -1.8095 Td
+0.0031 Tc
+(If you add a third parameter to the command, Notes searches for a matching value in the primary index for)Tj
+0 -1.1905 Td
+0 Tc
+(that view:)Tj
+/F20 1 Tf
+0 7.92 -7.92 0 304.435 99.485 Tm
+0.0062 Tc
+(NSF Build View \('People','#L2','Pon'\) with return value #1)Tj
+/F6 1 Tf
+0 10.08 -10.08 0 321.955 99.485 Tm
+0.0049 Tc
+(A fourth parameter Partial searches for a partial match begining with the text value in parameter 3.)Tj
+ET
+
+endstream
+endobj
+12 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 13 0 R
+/BitsPerComponent 8
+/Length 342
+>>
+stream
+J3RF<3$]7K#D>EP:q/UcqYu@>@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?:?iVtg+:$5GhPa6#HTLJ&62oO^62l"c6e@J((Pte2Ul;<EZ#-AK;e`t\P
+KdscCYZP^B4!de4B8K\A',sp=h)VuLmT1@(cHU.2gM[_:<Kd;iX5:%#S*g39K8O'A
+&kjns*KS!4Z#gt'6S0t1AE3Jj[U/cuT&t,,XVQrcVO#tS]">DW?#Ic!2)1Opet'7J
+mODGCY/b*'ddQ1C*Yi1CK]C;P1[\R*Rj[C?31PGi(TYF=n,#1!hP7][n*&`%5:;fB
+"+S*O~>
+endstream
+endobj
+13 0 obj
+[ /Indexed /DeviceRGB 255 14 0 R ]
+endobj
+14 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 577
+>>
+stream
+J,g]_#S7%CJ:^&En72V&*5HGG'T@g!Ah=gM42;5C"9%(PNQ5Ptq'#[M5>TDQnojr%
+s!Jn\a6!,Zra_Xh0BQ")PQ#,ARA]1(,lJ%!6>t5CoHF)1B21\?PP!u83PS==dtd>d
+ST+U6:Y-EU`r0oW>T^`CG,,#85AFQZS+`g(rp4!UbpYFFmB1(X]Nul&q+6$9?^@&?
+npDFGD1n*JYnCdCT*m)4b%S;!9d^Z)VVWVA*$h\fLm?P&Q\fR/#q`FA-+8)Aia6Q>
+9C=crI$.nbR*B;E)3&sq1WJI])EhuqK/B&lV\L)Vo%Q'e8\/u#/Oj_O[a$>4)78\,
+;4U_SZ`;fMXZWi;B9lb<o$`hm:Ta:-p!29`0$OL:U883[^pb^B_Jm@J8Qs!dY_j?4
+mCSE8i;Fr1e$u-NW]J"kWG41dUV"[;VPC0WHB,,6Y54$OXD80+Z`-MgQLM$AR[1Ld
+l<<P>]P;2?W[pepT$];J)bemC8W-'/43p:Tr]#e)9$G2qWi$[_C84In91l;(X0*qP
+[["O'9ZX99X,6Op'EnM.KFeCb$TfVt]^UrWM'<!~>
+endstream
+endobj
+xref
+0 15
+0000000000 65535 f 
+0000000015 00000 n 
+0000000074 00000 n 
+0000000114 00000 n 
+0000000163 00000 n 
+0000000364 00000 n 
+0000000492 00000 n 
+0000001888 00000 n 
+0000002013 00000 n 
+0000002139 00000 n 
+0000002261 00000 n 
+0000002308 00000 n 
+0000004717 00000 n 
+0000005209 00000 n 
+0000005260 00000 n 
+trailer
+<<
+/Size 15
+/Root 3 0 R
+/Info 2 0 R
+>>
+startxref
+5927
+%%EOF

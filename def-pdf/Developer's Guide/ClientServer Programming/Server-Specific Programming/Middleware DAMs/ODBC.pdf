@@ -1,0 +1,343 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Type /Pages
+/Count 2
+/Kids [ 4 0 R 13 0 R ]
+>>
+endobj
+2 0 obj
+<<
+/Producer (PyPDF2)
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F4 5 0 R
+/F6 7 0 R
+>>
+/ProcSet 8 0 R
+>>
+/Contents 9 0 R
+/Rotate 90
+/Thumb 10 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F4
+/BaseFont /Helvetica-Bold
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Type /Encoding
+/Differences [ 0 /grave /acute /circumflex /tilde /macron /breve /dotaccent /dieresis /ring /cedilla /hungarumlaut /ogonek /caron /dotlessi 39 /quotesingle 96 /grave 127 /bullet /bullet /bullet /quotesinglbase /florin /quotedblbase /ellipsis /dagger /daggerdbl /circumflex /perthousand /Scaron /guilsinglleft /OE /bullet /bullet /bullet /bullet /quoteleft /quoteright /quotedblleft /quotedblright /bullet /endash /emdash /tilde /trademark /scaron /guilsinglright /oe /bullet /bullet /Ydieresis /space 164 /currency 166 /brokenbar 168 /dieresis /copyright /ordfeminine 172 /logicalnot /hyphen /registered /macron /degree /plusminus /twosuperior /threesuperior /acute /mu 183 /periodcentered /cedilla /onesuperior /ordmasculine 188 /onequarter /onehalf /threequarters 192 /Agrave /Aacute /Acircumflex /Atilde /Adieresis /Aring /AE /Ccedilla /Egrave /Eacute /Ecircumflex /Edieresis /Igrave /Iacute /Icircumflex /Idieresis /Eth /Ntilde /Ograve /Oacute /Ocircumflex /Otilde /Odieresis /multiply /Oslash /Ugrave /Uacute /Ucircumflex /Udieresis /Yacute /Thorn /germandbls /agrave /aacute /acircumflex /atilde /adieresis /aring /ae /ccedilla /egrave /eacute /ecircumflex /edieresis /igrave /iacute /icircumflex /idieresis /eth /ntilde /ograve /oacute /ocircumflex /otilde /odieresis /divide /oslash /ugrave /uacute /ucircumflex /udieresis /yacute /thorn /ydieresis ]
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F6
+/BaseFont /Times-Roman
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+8 0 obj
+[ /PDF /Text /ImageB /ImageC ]
+endobj
+9 0 obj
+<<
+/Length 2114
+>>
+stream
+1 0 1 RG
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F4 1 Tf
+0 12 -12 0 71.395 99.485 Tm
+0 Tc
+0 Tw
+(ODBC)Tj
+/F6 1 Tf
+0 10.08 -10.08 0 86.995 99.485 Tm
+0.0006 Tc
+(The ODBC DAM turns the server autocommit off when you logon to let Omnis directly control transaction)Tj
+0 -1.1905 Td
+-0.0024 Tc
+(behavior.  Consequently, you may need to modify ODBC.INI for some ODBC data sources for various data)Tj
+0 -1.1905 Td
+0 Tc
+(isolation levels.)Tj
+0 -1.8095 Td
+(When Omnis autocommit is off, any DDL operation \(CREATE, AltER, DROP\) or GRANT and REVOKE)Tj
+0 -1.1905 Td
+0.0024 Tc
+(causes the current transaction to commit immediately.)Tj
+0 -1.8095 Td
+0.0024 Tc
+(A DDL operation in a multiple-statement block causes an error.)Tj
+0 -1.8095 Td
+0.0013 Tc
+(A result set from a select operation is not valid across transaction boundaries.  If you commit or roll back a)Tj
+0 -1.1905 Td
+0.0012 Tc
+(transaction, you should execute the select again.)Tj
+0 -1.8095 Td
+0.0012 Tc
+(When autocommit is on, Omnis commits only groups of statements containing UPDATE, INSERT or)Tj
+0 -1.1905 Td
+0.004 Tc
+(DELETE statements, and then only if there is no pending result set.)Tj
+0 -1.8095 Td
+0.004 Tc
+(Within a group of statements beginning with Begin SQL script and ending with End SQL script, Omnis)Tj
+0 -1.1905 Td
+0.0028 Tc
+(immediately executes each statement as soon as it parses the statement rather than at the subsequent)Tj
+0 -1.1905 Td
+0 Tc
+(Execute SQL script command.)Tj
+0 -1.8095 Td
+0.0005 Tc
+(Generally, turning autocommit off results in much increased performance because the DAM does not force)Tj
+0 -1.1905 Td
+0.003 Tc
+(a commit after each statement.)Tj
+0 -1.8095 Td
+0 Tc
+(For best results, the ODBC driver should conform to the core SQL language.  However, many drivers)Tj
+0 -1.1905 Td
+0.0011 Tc
+(support core SQL with only minimal data types.  You should use the createnames\(\) function to create a)Tj
+0 -1.1905 Td
+0.0021 Tc
+(suitable SQL column specification rather than relying on a fixed data type syntax in an explicit SQL)Tj
+ET
+
+endstream
+endobj
+10 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 11 0 R
+/BitsPerComponent 8
+/Length 339
+>>
+stream
+J3RF<3$]7K#D>EP:q/UcqYu@>@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?:?iVtg(:1f]XjBd$nTL>^M)@[0&2Pa(3<17ANSP?%]l-noD<eXSU;6(?K
+eS\YuHrt2c4!g39<NarMG+2I.fklo,mLjl:o"eqN?7U4MXEs>\^gM+^B[-,F)Sb5#
+<]QHb%iE7Enl\)05$s>n9-Z;4DEfkDM;@=f*??@r@aaOa)SJ>D9r=q(-!$Pt:Cj)N
+8@*X@<kE^keo3S#?-U!>1Yq-f=?K(pj3Eg*2a&aZ;aK!Yp+kI*pHn-$O2F(d5:;a$s+#V~>
+endstream
+endobj
+11 0 obj
+[ /Indexed /DeviceRGB 255 12 0 R ]
+endobj
+12 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 577
+>>
+stream
+J,g]_#S7%CJ:^&En72V&*5HGG'T@g!Ah=gM42;5C"9%(PNQ5Ptq'#[M5>TDQnojr%
+s!Jn\a6!,Zra_Xh0BQ")PQ#,ARA]1(,lJ%!6>t5CoHF)1B21\?PP!u83PS==dtd>d
+ST+U6:Y-EU`r0oW>T^`CG,,#85AFQZS+`g(rp4!UbpYFFmB1(X]Nul&q+6$9?^@&?
+npDFGD1n*JYnCdCT*m)4b%S;!9d^Z)VVWVA*$h\fLm?P&Q\fR/#q`FA-+8)Aia6Q>
+9C=crI$.nbR*B;E)3&sq1WJI])EhuqK/B&lV\L)Vo%Q'e8\/u#/Oj_O[a$>4)78\,
+;4U_SZ`;fMXZWi;B9lb<o$`hm:Ta:-p!29`0$OL:U883[^pb^B_Jm@J8Qs!dY_j?4
+mCSE8i;Fr1e$u-NW]J"kWG41dUV"[;VPC0WHB,,6Y54$OXD80+Z`-MgQLM$AR[1Ld
+l<<P>]P;2?W[pepT$];J)bemC8W-'/43p:Tr]#e)9$G2qWi$[_C84In91l;(X0*qP
+[["O'9ZX99X,6Op'EnM.KFeCb$TfVt]^UrWM'<!~>
+endstream
+endobj
+13 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F6 7 0 R
+>>
+/ProcSet 8 0 R
+>>
+/Contents 14 0 R
+/Rotate 90
+/Thumb 15 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+14 0 obj
+<<
+/Length 2482
+>>
+stream
+1 0 1 RG
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F6 1 Tf
+0 10.08 -10.08 0 66.115 99.485 Tm
+0.0037 Tc
+0 Tw
+(statement.  If a back-end database cannot map a data type, createnames\(\) returns the string "\(#####\)".  This)Tj
+0 -1.1905 Td
+0 Tc
+(function does not set the flag.)Tj
+0 -1.8095 Td
+0.0009 Tc
+(If you use the /N modifier in the createnames\(\) function with Omnis 7 version 2.0, your library may not be)Tj
+0 -1.1905 Td
+0.0012 Tc
+(portable, as /N causes createnames\(\) to insert the column modifier NULL.  The ODBC DAM ignores the /N)Tj
+0 -1.1905 Td
+0.0009 Tc
+(modifier, as "NULL" is the default in ISO and X/OPEN SQL.  For SQL Server bit columns, the DAM)Tj
+0 -1.1905 Td
+0 Tc
+(automatically appends NOT NULL to the column.)Tj
+0 -1.8095 Td
+0.001 Tc
+(It is possible to get different results using createnames\(\) while connected to the same database, depending)Tj
+0 -1.1905 Td
+0.0026 Tc
+(on the particular ODBC driver used for the Data Source.  For example, when performing a createnames\(\))Tj
+0 -1.1905 Td
+0 Tc
+(for a Number 2 dp type, the resulting type is NUMERIC with the dBase ODBC driver but FLOAT\(15,2\))Tj
+0 -1.1905 Td
+0.003 Tc
+(with the Q+E dBASE driver.)Tj
+0 -1.8095 Td
+0.0006 Tc
+(Omnis Binary and Picture data types will map to VARBINARY\(32000\) with createnames\(\).)Tj
+0 -1.8095 Td
+0.001 Tc
+(Omnis maps boolean values to the closest representation possible on the target server.  If BIT is not)Tj
+0 -1.1905 Td
+0.0005 Tc
+(available, Omnis will generally map a boolean to a numeric type. It represents TRUE and FALSE values by)Tj
+0 -1.1905 Td
+0 Tc
+(1 and 0, respectively. When these values come into Omnis target variables of type BOOLEAN, Omnis)Tj
+0 -1.1905 Td
+(converts them.  Otherwise, Omnis converts the values to appropriately sized NUMBER values.)Tj
+0 -1.8095 Td
+0.0042 Tc
+(Omnis currently expands numeric and boolean deferred bind variables inline rather than deferring the)Tj
+0 -1.1905 Td
+0.0073 Tc
+(binding.)Tj
+0 -1.8095 Td
+0.0011 Tc
+(When you map date and timestamp data types in the commands Describe table \(columns\), Describe results,)Tj
+0 -1.1905 Td
+0 Tc
+(and Make file format from table, the types map to Omnis types Date1980 and DateTime1980, respectively.)Tj
+0 -1.1905 Td
+0.0024 Tc
+(Omnis maintains the correct date; the 1980 in the type name refers to setting the default if you don't supply)Tj
+0 -1.1905 Td
+0 Tc
+(the full year.)Tj
+ET
+
+endstream
+endobj
+15 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 16 0 R
+/BitsPerComponent 8
+/Length 366
+>>
+stream
+J3RF<3$]7K#D>EP:q/UcqYu@>@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?:?iVtg+:$5HCjR.FZTMOb!aM["s8#0$p;H]hKSJS0Pl;9$j:8_*JdVDjo
+j`\=CMcM=WlP5FkAYDq;<bW;Sc"3YEmPK9TiobNt?>d6aV=nb7[oi#5]HsHbKtlOo
+[JXVq*JpLuC0(g]9,3bu7WJ7:I"Kb5VIm0'4KN<_TTeTHR_:7N.=AdE03@P4`p"Ai
+l6H1se9?2Ogh=-$4f8s1Z/G*tg\t5\RjmK@id"72<k2&k9"I0TDD(\=meAY'0-?C%
+k0J?9riPq$g[=/#.M0q(fBr<`5N!X~>
+endstream
+endobj
+16 0 obj
+[ /Indexed /DeviceRGB 255 17 0 R ]
+endobj
+17 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 577
+>>
+stream
+J,g]_#S7%CJ:^&En72V&*5HGG'T@g!Ah=gM42;5C"9%(PNQ5Ptq'#[M5>TDQnojr%
+s!Jn\a6!,Zra_Xh0BQ")PQ#,ARA]1(,lJ%!6>t5CoHF)1B21\?PP!u83PS==dtd>d
+ST+U6:Y-EU`r0oW>T^`CG,,#85AFQZS+`g(rp4!UbpYFFmB1(X]Nul&q+6$9?^@&?
+npDFGD1n*JYnCdCT*m)4b%S;!9d^Z)VVWVA*$h\fLm?P&Q\fR/#q`FA-+8)Aia6Q>
+9C=crI$.nbR*B;E)3&sq1WJI])EhuqK/B&lV\L)Vo%Q'e8\/u#/Oj_O[a$>4)78\,
+;4U_SZ`;fMXZWi;B9lb<o$`hm:Ta:-p!29`0$OL:U883[^pb^B_Jm@J8Qs!dY_j?4
+mCSE8i;Fr1e$u-NW]J"kWG41dUV"[;VPC0WHB,,6Y54$OXD80+Z`-MgQLM$AR[1Ld
+l<<P>]P;2?W[pepT$];J)bemC8W-'/43p:Tr]#e)9$G2qWi$[_C84In91l;(X0*qP
+[["O'9ZX99X,6Op'EnM.KFeCb$TfVt]^UrWM'<!~>
+endstream
+endobj
+xref
+0 18
+0000000000 65535 f 
+0000000015 00000 n 
+0000000081 00000 n 
+0000000121 00000 n 
+0000000170 00000 n 
+0000000348 00000 n 
+0000000476 00000 n 
+0000001872 00000 n 
+0000001997 00000 n 
+0000002043 00000 n 
+0000004209 00000 n 
+0000004698 00000 n 
+0000004749 00000 n 
+0000005416 00000 n 
+0000005586 00000 n 
+0000008121 00000 n 
+0000008637 00000 n 
+0000008688 00000 n 
+trailer
+<<
+/Size 18
+/Root 3 0 R
+/Info 2 0 R
+>>
+startxref
+9355
+%%EOF

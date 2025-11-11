@@ -1,0 +1,419 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Type /Pages
+/Count 2
+/Kids [ 4 0 R 14 0 R ]
+>>
+endobj
+2 0 obj
+<<
+/Producer (PyPDF2)
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F4 5 0 R
+/F6 7 0 R
+/F8 8 0 R
+>>
+/ProcSet 9 0 R
+>>
+/Contents 10 0 R
+/Rotate 90
+/Thumb 11 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F4
+/BaseFont /Helvetica-Bold
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Type /Encoding
+/Differences [ 0 /grave /acute /circumflex /tilde /macron /breve /dotaccent /dieresis /ring /cedilla /hungarumlaut /ogonek /caron /dotlessi 39 /quotesingle 96 /grave 127 /bullet /bullet /bullet /quotesinglbase /florin /quotedblbase /ellipsis /dagger /daggerdbl /circumflex /perthousand /Scaron /guilsinglleft /OE /bullet /bullet /bullet /bullet /quoteleft /quoteright /quotedblleft /quotedblright /bullet /endash /emdash /tilde /trademark /scaron /guilsinglright /oe /bullet /bullet /Ydieresis /space 164 /currency 166 /brokenbar 168 /dieresis /copyright /ordfeminine 172 /logicalnot /hyphen /registered /macron /degree /plusminus /twosuperior /threesuperior /acute /mu 183 /periodcentered /cedilla /onesuperior /ordmasculine 188 /onequarter /onehalf /threequarters 192 /Agrave /Aacute /Acircumflex /Atilde /Adieresis /Aring /AE /Ccedilla /Egrave /Eacute /Ecircumflex /Edieresis /Igrave /Iacute /Icircumflex /Idieresis /Eth /Ntilde /Ograve /Oacute /Ocircumflex /Otilde /Odieresis /multiply /Oslash /Ugrave /Uacute /Ucircumflex /Udieresis /Yacute /Thorn /germandbls /agrave /aacute /acircumflex /atilde /adieresis /aring /ae /ccedilla /egrave /eacute /ecircumflex /edieresis /igrave /iacute /icircumflex /idieresis /eth /ntilde /ograve /oacute /ocircumflex /otilde /odieresis /divide /oslash /ugrave /uacute /ucircumflex /udieresis /yacute /thorn /ydieresis ]
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F6
+/BaseFont /Times-Roman
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+8 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F8
+/BaseFont /Times-Italic
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+9 0 obj
+[ /PDF /Text /ImageB /ImageC ]
+endobj
+10 0 obj
+<<
+/Length 2380
+>>
+stream
+1 0 1 RG
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F6 1 Tf
+0 10.08 -10.08 0 66.115 99.485 Tm
+0 Tc
+0 Tw
+(Similarly, if there is a group of lines connected by OR logic, as soon as one line passes, Omnis passes over)Tj
+0 -1.1905 Td
+0.0032 Tc
+(the rest until an AND connection is found before continuing to test the record.  This intelligent)Tj
+0 -1.1905 Td
+0.0021 Tc
+(interpretation is completely automatic and does not normally concern the library designer.)Tj
+/F4 1 Tf
+0 16.08 -16.08 0 116.995 99.485 Tm
+0 Tc
+(Choosing Indexes)Tj
+/F6 1 Tf
+0 10.08 -10.08 0 136.675 99.485 Tm
+0.0028 Tc
+(When a search format is used, indexes can significantly speed up a search.  Search calculations are)Tj
+0 -1.1905 Td
+0 Tc
+(optimized automatically but comparisons can be tuned for maximum efficiency by the developer.  The first)Tj
+0 -1.1905 Td
+0.0045 Tc
+(indexed field in the last group in the format is chosen as the index.  In an earlier search example \(which)Tj
+0 -1.1905 Td
+0.0012 Tc
+(uses STATE, CITY, AREA\), AREA is the indexed field.  Omnis steps through all the AREA codes of)Tj
+0 -1.1905 Td
+0.0028 Tc
+(100000 and carries out the other comparisons on each one.  In this case, the search is optimized for cases)Tj
+0 -1.1905 Td
+-0.001 Tc
+(where there are only a few AREA codes equal to 100000.)Tj
+/F4 1 Tf
+0 16.08 -16.08 0 223.555 99.485 Tm
+0 Tc
+(Search Calculations)Tj
+/F6 1 Tf
+0 10.08 -10.08 0 243.235 99.485 Tm
+0.0009 Tc
+(Search calculations are optimized automatically by Omnis provided that you do not override the optimizer)Tj
+0 -1.1905 Td
+0.0019 Tc
+(by specifying an order that implies an index.  The optimizer works by taking a sample of records using the)Tj
+0 -1.1905 Td
+0.003 Tc
+(index fields in the search and deciding which index is the most efficient.)Tj
+0 -1.8095 Td
+0.0018 Tc
+(In the following examples, the commands )Tj
+/F8 1 Tf
+17.0952 0 Td
+0 Tc
+(Find first)Tj
+/F6 1 Tf
+3.7619 0 Td
+(, )Tj
+/F8 1 Tf
+0.5238 0 Td
+(Find)Tj
+/F6 1 Tf
+1.881 0 Td
+(, )Tj
+/F8 1 Tf
+0.5238 0 Td
+0.0055 Tc
+(Build list from file,)Tj
+/F6 1 Tf
+7.6667 0 Td
+0.014 Tc
+( and )Tj
+/F8 1 Tf
+2 0 Td
+0 Tc
+(Print report)Tj
+/F6 1 Tf
+4.8095 0 Td
+( do not have)Tj
+-38.2619 -1.1905 Td
+0.0017 Tc
+(any specified indexes.  Thus Omnis is able to use the built-in optimizer to choose an index.)Tj
+ET
+
+endstream
+endobj
+11 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 12 0 R
+/BitsPerComponent 8
+/Length 347
+>>
+stream
+J3RF<3$]7K#D>EP:q/UcqYu@>@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?:?iVtg+:$5HCjR.FZTMO`JH)+=-8#0$s<4ZX!SO\agAlUh08gR97<bjI:
+V04^sY?5TQ$AB[BA[GQTp8_^ra).3umLni6U2b@_h="F7jdQ-mW(!jj3F34&.D"*8
+=Lr<]%>U,,neK6j#;&94fWoYTQ>SjB`_Eaah"@jDEQ[/,qQ'n1=fe?4F?;Tsa%nA8
+D)#7S^@F"ii)['dgSYZgUuOl=*12d?R5!gbH9EmP;l`d]a>r&$h^?%Un*rM%h]CVl
+kOa(K:cJ:T~>
+endstream
+endobj
+12 0 obj
+[ /Indexed /DeviceRGB 255 13 0 R ]
+endobj
+13 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 577
+>>
+stream
+J,g]_#S7%CJ:^&En72V&*5HGG'T@g!Ah<t3\R82%!o*eUGE_'lq$^^2IkQl3ns0-L
+^F=ZT8*BF<IV=5"-g$?_UOHo)+3LI[q4/*^6sn=\oLJikI_V?$&+p)(6%;^Le0">a
+qgN<e5M)+ljo'J>?@UR^n+j)is(kKc(\YlIZ8"Y6b%B-aNIKV>]U/+cK)D^b/MG;j
+o,1:9;)lG8-^^;iSl:B/TB10B4Kb$/Q.,5#g7B'a=2`9tEpOLS_hFH1EAIDb_Z_d(
+iFY#29ZAeBPYC638t=2CDOTUjq4/kEEPe2?-PNMMidGa88u3P"eK1VLV;(04r062d
+<N4:p2YlHX;:hFBl>u8S^3se>c6W-&S=]#TW!QBTS>aT)`4.43&p2!sBkkZD0WHU=
+mQ7U6ir,]IgUa/Yl:T'kWN&9cUq>olWhc[GMNY-KcN9-'XK*8*[&JmcRdi![Wg^N%
+.VaR$]S_#sX"90lU=$8D)c#%pBq%Yb47>i)rj\u/9[,rI\uQYsWj>Hl91lk8XKH<L
+\sC$L9ZX<:l^@Hk'EnM.KFeCb$TfRH]^UuXa8,i~>
+endstream
+endobj
+14 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F6 7 0 R
+/F20 15 0 R
+>>
+/ProcSet 9 0 R
+>>
+/Contents 16 0 R
+/Rotate 90
+/Thumb 17 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+15 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F20
+/BaseFont /Courier
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+16 0 obj
+<<
+/Length 2099
+>>
+stream
+1 0 1 RG
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F20 1 Tf
+0 10.08 -10.08 0 64.435 99.485 Tm
+-0.0051 Tc
+0 Tw
+(Set sort field)Tj
+8.3333 0 Td
+0 Tc
+( {TOWN})Tj
+-8.3333 -1.6905 Td
+-0.0051 Tc
+(Set sort field)Tj
+8.3333 0 Td
+-0.0052 Tc
+( {AREACODE})Tj
+-8.3333 -1.6905 Td
+-0.005 Tc
+(Set search as calculation)Tj
+14.881 0 Td
+-0.0049 Tc
+( {\(NAME = 'Smith'\) & \(TOWN = 'London'\)})Tj
+-14.881 -1.6905 Td
+0 Tc
+(Find)Tj
+2.381 0 Td
+-0.0049 Tc
+( first \(Use search,Use sort\))Tj
+/F6 1 Tf
+-2.381 -1.8571 Td
+0.002 Tc
+(The two indexes NAME and TOWN are considered as suitable candidates for reading in the records)Tj
+0 -1.1905 Td
+0.0024 Tc
+(depending on the relative numbers of records with 'Smith' and 'London'.  If there were no indexes available,)Tj
+0 -1.1905 Td
+0.0014 Tc
+(the sequence number index would have to be used, i.e. records are read in the order they were entered.)Tj
+/F20 1 Tf
+0 -1.6429 Td
+-0.005 Tc
+(Set search as calculation)Tj
+14.881 0 Td
+-0.0049 Tc
+( {\(NAME = 'Smith'\) & \(TOWN = 'London'\)})Tj
+-14.881 -1.6905 Td
+-0.0051 Tc
+(Clear main file)Tj
+0 -1.6905 Td
+0 Tc
+(Find)Tj
+2.381 0 Td
+-0.0052 Tc
+( \(Use search\))Tj
+/F6 1 Tf
+-2.381 -1.8571 Td
+0.002 Tc
+(The two indexes NAME and TOWN are considered as suitable candidates for reading in the records)Tj
+0 -1.1905 Td
+0.0023 Tc
+(depending on the relative numbers of records with \223Smith\224 and \223London\224.  The order of the records is)Tj
+0 -1.1905 Td
+0.0006 Tc
+(undefined \(since no sort field has been specified\) and could be either TOWN or NAME order.)Tj
+/F20 1 Tf
+0 -1.6429 Td
+-0.0051 Tc
+(Set sort field)Tj
+8.3333 0 Td
+0 Tc
+( {TOWN})Tj
+-8.3333 -1.6905 Td
+-0.0051 Tc
+(Set sort field)Tj
+8.3333 0 Td
+-0.0052 Tc
+( {AREACODE})Tj
+-8.3333 -1.6905 Td
+-0.005 Tc
+(Set search as calculation)Tj
+14.881 0 Td
+-0.0049 Tc
+( {\(NAME = 'Smith'\) & \(TOWN = 'London'\)})Tj
+-14.881 -1.6905 Td
+-0.0051 Tc
+(Clear main file)Tj
+0 -1.6905 Td
+-0.005 Tc
+(Build list from file)Tj
+11.9048 0 Td
+-0.005 Tc
+( \(Use search,Use sort\))Tj
+ET
+
+endstream
+endobj
+17 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 18 0 R
+/BitsPerComponent 8
+/Length 352
+>>
+stream
+J3RF<3$]7K#D>EP:q/UcqYu@>@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?=!eho:R:1]QC_r:VYT26p,g)Ts3)4XRg<1'3\InutAC)&dp<iI4=;PuC>
+KbB)HY?5JgW/Yi>0samFf"4qjfgrI&/Cl:&f"jY`?1-=5,jm<N^gM+`4=1jPE4F?V
+3,E1c*FkSuEEOa@V^XFFf(1\6[Vi>g[V0O33jp74O47o`3c+H"kGm0E,Pg/3G@-Ba
+m5DPsY/<30h8T*b*[\$Q^u4+EgFc8HP7upFE*9>kVk)A#Fu(/<-XX.8lM*C=/oPgC
+k**\G?GC-]"TO"&~>
+endstream
+endobj
+18 0 obj
+[ /Indexed /DeviceRGB 255 19 0 R ]
+endobj
+19 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 577
+>>
+stream
+J,g]_#S7%CJ:^&En72V&*5HGG'T@g!Ah<t3\R82%!o*eUGE_'lq$^^2IkQl3ns0-L
+^F=ZT8*BF<IV=5"-g$?_UOHo)+3LI[q4/*^6sn=\oLJikI_V?$&+p)(6%;^Le0">a
+qgN<e5M)+ljo'J>?@UR^n+j)is(kKc(\YlIZ8"Y6b%B-aNIKV>]U/+cK)D^b/MG;j
+o,1:9;)lG8-^^;iSl:B/TB10B4Kb$/Q.,5#g7B'a=2`9tEpOLS_hFH1EAIDb_Z_d(
+iFY#29ZAeBPYC638t=2CDOTUjq4/kEEPe2?-PNMMidGa88u3P"eK1VLV;(04r062d
+<N4:p2YlHX;:hFBl>u8S^3se>c6W-&S=]#TW!QBTS>aT)`4.43&p2!sBkkZD0WHU=
+mQ7U6ir,]IgUa/Yl:T'kWN&9cUq>olWhc[GMNY-KcN9-'XK*8*[&JmcRdi![Wg^N%
+.VaR$]S_#sX"90lU=$8D)c#%pBq%Yb47>i)rj\u/9[,rI\uQYsWj>Hl91lk8XKH<L
+\sC$L9ZX<:l^@Hk'EnM.KFeCb$TfRH]^UuXa8,i~>
+endstream
+endobj
+xref
+0 20
+0000000000 65535 f 
+0000000015 00000 n 
+0000000081 00000 n 
+0000000121 00000 n 
+0000000170 00000 n 
+0000000359 00000 n 
+0000000487 00000 n 
+0000001883 00000 n 
+0000002008 00000 n 
+0000002134 00000 n 
+0000002180 00000 n 
+0000004613 00000 n 
+0000005110 00000 n 
+0000005161 00000 n 
+0000005828 00000 n 
+0000006010 00000 n 
+0000006133 00000 n 
+0000008285 00000 n 
+0000008787 00000 n 
+0000008838 00000 n 
+trailer
+<<
+/Size 20
+/Root 3 0 R
+/Info 2 0 R
+>>
+startxref
+9505
+%%EOF

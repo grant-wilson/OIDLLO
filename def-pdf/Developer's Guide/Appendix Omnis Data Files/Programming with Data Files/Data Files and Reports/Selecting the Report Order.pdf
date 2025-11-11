@@ -1,0 +1,424 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Type /Pages
+/Count 2
+/Kids [ 4 0 R 16 0 R ]
+>>
+endobj
+2 0 obj
+<<
+/Producer (PyPDF2)
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F4 5 0 R
+/F6 7 0 R
+/F8 8 0 R
+/F11 9 0 R
+/F20 10 0 R
+>>
+/ProcSet 11 0 R
+>>
+/Contents 12 0 R
+/Rotate 90
+/Thumb 13 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F4
+/BaseFont /Helvetica-Bold
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Type /Encoding
+/Differences [ 0 /grave /acute /circumflex /tilde /macron /breve /dotaccent /dieresis /ring /cedilla /hungarumlaut /ogonek /caron /dotlessi 39 /quotesingle 96 /grave 127 /bullet /bullet /bullet /quotesinglbase /florin /quotedblbase /ellipsis /dagger /daggerdbl /circumflex /perthousand /Scaron /guilsinglleft /OE /bullet /bullet /bullet /bullet /quoteleft /quoteright /quotedblleft /quotedblright /bullet /endash /emdash /tilde /trademark /scaron /guilsinglright /oe /bullet /bullet /Ydieresis /space 164 /currency 166 /brokenbar 168 /dieresis /copyright /ordfeminine 172 /logicalnot /hyphen /registered /macron /degree /plusminus /twosuperior /threesuperior /acute /mu 183 /periodcentered /cedilla /onesuperior /ordmasculine 188 /onequarter /onehalf /threequarters 192 /Agrave /Aacute /Acircumflex /Atilde /Adieresis /Aring /AE /Ccedilla /Egrave /Eacute /Ecircumflex /Edieresis /Igrave /Iacute /Icircumflex /Idieresis /Eth /Ntilde /Ograve /Oacute /Ocircumflex /Otilde /Odieresis /multiply /Oslash /Ugrave /Uacute /Ucircumflex /Udieresis /Yacute /Thorn /germandbls /agrave /aacute /acircumflex /atilde /adieresis /aring /ae /ccedilla /egrave /eacute /ecircumflex /edieresis /igrave /iacute /icircumflex /idieresis /eth /ntilde /ograve /oacute /ocircumflex /otilde /odieresis /divide /oslash /ugrave /uacute /ucircumflex /udieresis /yacute /thorn /ydieresis ]
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F6
+/BaseFont /Times-Roman
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+8 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F8
+/BaseFont /Times-Italic
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+9 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F11
+/BaseFont /Times-Bold
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+10 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F20
+/BaseFont /Courier
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+11 0 obj
+[ /PDF /Text /ImageB /ImageC ]
+endobj
+12 0 obj
+<<
+/Length 1736
+>>
+stream
+1 0 1 RG
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F20 1 Tf
+0 10.08 -10.08 0 64.435 99.485 Tm
+-0.0049 Tc
+0 Tw
+(; Procedure 1, Calls procedure 2)Tj
+0 -1.6905 Td
+0 Tc
+(Calculate)Tj
+5.3571 0 Td
+-0.0052 Tc
+( TOTAL as 0)Tj
+-5.3571 -1.6905 Td
+-0.0051 Tc
+(Call procedure)Tj
+8.3333 0 Td
+0 Tc
+( 2)Tj
+-8.3333 -1.6905 Td
+-0.0049 Tc
+(Ok message {TOTAL is [TOTAL], but #1 is [#1])Tj
+0 -3.381 Td
+-0.0049 Tc
+(; Procedure 2, Prints report)Tj
+0 -1.6905 Td
+-0.0052 Tc
+(Print report)Tj
+0 -1.6905 Td
+0 Tc
+(Calculate)Tj
+5.3571 0 Td
+-0.0052 Tc
+( #1 as TOTAL)Tj
+-5.3571 -1.6905 Td
+-0.0049 Tc
+(; TOTAL now contains the totalled value)Tj
+/F4 1 Tf
+0 12 -12 0 221.635 99.485 Tm
+0 Tc
+(Selecting the Report Order)Tj
+/F6 1 Tf
+0 10.08 -10.08 0 237.235 99.485 Tm
+0.0025 Tc
+(As described earlier, the report generator sorts the records using up to nine levels of sort order.  The sort)Tj
+0 -1.2143 Td
+0.003 Tc
+(fields are set up using the )Tj
+/F11 1 Tf
+10.5238 0 Td
+0 Tc
+(Sort Fields)Tj
+/F6 1 Tf
+4.619 0 Td
+( item of the )Tj
+/F11 1 Tf
+4.8571 0 Td
+(Modify)Tj
+/F6 1 Tf
+3.0952 0 Td
+0.0012 Tc
+( report menu.  However, sorting order can be)Tj
+-23.0952 -1.1905 Td
+0 Tc
+(specified by a procedure using the )Tj
+/F8 1 Tf
+13.9048 0 Td
+0.0048 Tc
+(Set sort field)Tj
+/F6 1 Tf
+5.119 0 Td
+0.0015 Tc
+( command.  This enables you to provide the end-user with a)Tj
+-19.0238 -1.1905 Td
+0.0015 Tc
+(choice of sort options when a report is printed, without the need to define several reports that differ only in)Tj
+0 -1.1905 Td
+0.0031 Tc
+(their sort fields.)Tj
+0 -1.8095 Td
+0.0012 Tc
+(The following extract of a procedure allows the user to change the sort order:)Tj
+ET
+
+endstream
+endobj
+13 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 14 0 R
+/BitsPerComponent 8
+/Length 320
+>>
+stream
+J3RF<3$]7K#D>EP:q/UcqYu@>@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?=!eho:R:1]QC_r:VYT26p,g!kUn7ANf?F;b$8R7NCeWY9-36A\%1<U3U&
+h)9%KWQ]/o)0Lt]/$N)j29P$P7;ejPl'2'uB$GI]?1/JCh1#5V]jKps.=J(ELW!Y?
+(`Xf.%>i/:E`kMp@i:8sjs;r9G'<&?ctDuS)Y@5eRYbbO(A[)[="r7_@l[8\eqn(m
+m'epuh+)h+hoBkC^)j&-RcENj38RsTRtBh\qD[&>=0:*@5i;&B~>
+endstream
+endobj
+14 0 obj
+[ /Indexed /DeviceRGB 255 15 0 R ]
+endobj
+15 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 577
+>>
+stream
+J,g]_#S7%CJ:^&En72V&*5HGG'T@g!Ah<t3\R82%!o*eUGE_'lq$^^2IkQl3ns0-L
+^F=ZT8*BF<IV=5"-g$?_UOHo)+3LI[q4/*^6sn=\oLJikI_V?$&+p)(6%;^Le0">a
+qgN<e5M)+ljo'J>?@UR^n+j)is(kKc(\YlIZ8"Y6b%B-aNIKV>]U/+cK)D^b/MG;j
+o,1:9;)lG8-^^;iSl:B/TB10B4Kb$/Q.,5#g7B'a=2`9tEpOLS_hFH1EAIDb_Z_d(
+iFY#29ZAeBPYC638t=2CDOTUjq4/kEEPe2?-PNMMidGa88u3P"eK1VLV;(04r062d
+<N4:p2YlHX;:hFBl>u8S^3se>c6W-&S=]#TW!QBTS>aT)`4.43&p2!sBkkZD0WHU=
+mQ7U6ir,]IgUa/Yl:T'kWN&9cUq>olWhc[GMNY-KcN9-'XK*8*[&JmcRdi![Wg^N%
+.VaR$]S_#sX"90lU=$8D)c#%pBq%Yb47>i)rj\u/9[,rI\uQYsWj>Hl91lk8XKH<L
+\sC$L9ZX<:l^@Hk'EnM.KFeCb$TfRH]^UuXa8,i~>
+endstream
+endobj
+16 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F6 7 0 R
+/F8 8 0 R
+/F20 10 0 R
+>>
+/ProcSet 11 0 R
+>>
+/Contents 17 0 R
+/Rotate 90
+/Thumb 18 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+17 0 obj
+<<
+/Length 1585
+>>
+stream
+1 0 1 RG
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F20 1 Tf
+0 10.08 -10.08 0 64.435 99.485 Tm
+0 Tc
+0 Tw
+(; ...)Tj
+0 -1.6905 Td
+(; ...)Tj
+0 -1.6905 Td
+-0.0051 Tc
+(Clear sort fields)Tj
+0 -1.6905 Td
+-0.0051 Tc
+(Set sort field)Tj
+8.3333 0 Td
+0 Tc
+( COUNTRY)Tj
+-8.3333 -1.6905 Td
+-0.0051 Tc
+(Yes/No message)Tj
+8.3333 0 Td
+-0.0051 Tc
+( {Sort by Town?})Tj
+-8.3333 -1.6905 Td
+-0.0052 Tc
+(If flag true)Tj
+1.7857 -1.6905 Td
+-0.0051 Tc
+(Set sort field)Tj
+8.3333 0 Td
+-0.005 Tc
+( TOWN \(Upper case\))Tj
+-10.119 -1.6905 Td
+0 Tc
+(Else)Tj
+1.7857 -1.6905 Td
+-0.0051 Tc
+(Set sort field)Tj
+8.3333 0 Td
+-0.005 Tc
+( NAME \(Upper case\))Tj
+-10.119 -1.6905 Td
+0 Tc
+(End If)Tj
+0 -1.6905 Td
+-0.0052 Tc
+(Print report)Tj
+/F6 1 Tf
+0 -1.8571 Td
+0.0013 Tc
+(Sort fields set up in this way are cumulative, so each time a new )Tj
+/F8 1 Tf
+26 0 Td
+0.0048 Tc
+(Set sort field)Tj
+/F6 1 Tf
+5.119 0 Td
+0.0031 Tc
+( command is encountered, it is)Tj
+-31.119 -1.1905 Td
+0.003 Tc
+(added to the list of sort fields until the limit of nine is reached.)Tj
+0 -1.8095 Td
+0 Tc
+(The )Tj
+/F8 1 Tf
+1.8333 0 Td
+(Upper case)Tj
+/F6 1 Tf
+4.5952 0 Td
+( option for the )Tj
+/F8 1 Tf
+5.9762 0 Td
+0.0048 Tc
+(Set sort field)Tj
+/F6 1 Tf
+5.119 0 Td
+0 Tc
+( command causes Omnis to convert the field to upper case for)Tj
+-17.5238 -1.1905 Td
+0.0014 Tc
+(the purposes of sorting records.  This prevents the sort order being scrambled by indiscriminate use of upper)Tj
+0 -1.1905 Td
+0.0022 Tc
+(and lower cases in names, etc.)Tj
+ET
+
+endstream
+endobj
+18 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 19 0 R
+/BitsPerComponent 8
+/Length 322
+>>
+stream
+J3RF<3$]7K#D>EP:q/UcqYu@>@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?=!eho:R:1]QC_r:VZSP,jp)C5k@5,;!=<!jmsND5m@iY1#D;L:s8<$N,-
+e@rIdYYo:<$LGXQ6*=4i<d="\fe\[kmT(8Q(>h-]?0(aZXlfFS^W^WK(sWWu(W0\E
+EI,>WWJZgK-!$OZ="Tc_AodEX:.cb%cWRV6\`R[%VpnX"Gfur0?*2apohd:FHRVsr
+DK)(MQLc96`GdO//`)LZ`5(psr2]!9p!12A/c@211Tf9qG$o7`#Q~>
+endstream
+endobj
+19 0 obj
+[ /Indexed /DeviceRGB 255 20 0 R ]
+endobj
+20 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 577
+>>
+stream
+J,g]_#S7%CJ:^&En72V&*5HGG'T@g!Ah<t3\R82%!o*eUGE_'lq$^^2IkQl3ns0-L
+^F=ZT8*BF<IV=5"-g$?_UOHo)+3LI[q4/*^6sn=\oLJikI_V?$&+p)(6%;^Le0">a
+qgN<e5M)+ljo'J>?@UR^n+j)is(kKc(\YlIZ8"Y6b%B-aNIKV>]U/+cK)D^b/MG;j
+o,1:9;)lG8-^^;iSl:B/TB10B4Kb$/Q.,5#g7B'a=2`9tEpOLS_hFH1EAIDb_Z_d(
+iFY#29ZAeBPYC638t=2CDOTUjq4/kEEPe2?-PNMMidGa88u3P"eK1VLV;(04r062d
+<N4:p2YlHX;:hFBl>u8S^3se>c6W-&S=]#TW!QBTS>aT)`4.43&p2!sBkkZD0WHU=
+mQ7U6ir,]IgUa/Yl:T'kWN&9cUq>olWhc[GMNY-KcN9-'XK*8*[&JmcRdi![Wg^N%
+.VaR$]S_#sX"90lU=$8D)c#%pBq%Yb47>i)rj\u/9[,rI\uQYsWj>Hl91lk8XKH<L
+\sC$L9ZX<:l^@Hk'EnM.KFeCb$TfRH]^UuXa8,i~>
+endstream
+endobj
+xref
+0 21
+0000000000 65535 f 
+0000000015 00000 n 
+0000000081 00000 n 
+0000000121 00000 n 
+0000000170 00000 n 
+0000000383 00000 n 
+0000000511 00000 n 
+0000001907 00000 n 
+0000002032 00000 n 
+0000002158 00000 n 
+0000002283 00000 n 
+0000002406 00000 n 
+0000002453 00000 n 
+0000004242 00000 n 
+0000004712 00000 n 
+0000004763 00000 n 
+0000005430 00000 n 
+0000005623 00000 n 
+0000007261 00000 n 
+0000007733 00000 n 
+0000007784 00000 n 
+trailer
+<<
+/Size 21
+/Root 3 0 R
+/Info 2 0 R
+>>
+startxref
+8451
+%%EOF

@@ -1,0 +1,157 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
+>>
+endobj
+2 0 obj
+<<
+/Producer (PyPDF2)
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F4 5 0 R
+/F6 7 0 R
+>>
+/ProcSet 8 0 R
+>>
+/Contents 9 0 R
+/Rotate 90
+/Thumb 10 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F4
+/BaseFont /Helvetica-Bold
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Type /Encoding
+/Differences [ 0 /grave /acute /circumflex /tilde /macron /breve /dotaccent /dieresis /ring /cedilla /hungarumlaut /ogonek /caron /dotlessi 39 /quotesingle 96 /grave 127 /bullet /bullet /bullet /quotesinglbase /florin /quotedblbase /ellipsis /dagger /daggerdbl /circumflex /perthousand /Scaron /guilsinglleft /OE /bullet /bullet /bullet /bullet /quoteleft /quoteright /quotedblleft /quotedblright /bullet /endash /emdash /tilde /trademark /scaron /guilsinglright /oe /bullet /bullet /Ydieresis /space 164 /currency 166 /brokenbar 168 /dieresis /copyright /ordfeminine 172 /logicalnot /hyphen /registered /macron /degree /plusminus /twosuperior /threesuperior /acute /mu 183 /periodcentered /cedilla /onesuperior /ordmasculine 188 /onequarter /onehalf /threequarters 192 /Agrave /Aacute /Acircumflex /Atilde /Adieresis /Aring /AE /Ccedilla /Egrave /Eacute /Ecircumflex /Edieresis /Igrave /Iacute /Icircumflex /Idieresis /Eth /Ntilde /Ograve /Oacute /Ocircumflex /Otilde /Odieresis /multiply /Oslash /Ugrave /Uacute /Ucircumflex /Udieresis /Yacute /Thorn /germandbls /agrave /aacute /acircumflex /atilde /adieresis /aring /ae /ccedilla /egrave /eacute /ecircumflex /edieresis /igrave /iacute /icircumflex /idieresis /eth /ntilde /ograve /oacute /ocircumflex /otilde /odieresis /divide /oslash /ugrave /uacute /ucircumflex /udieresis /yacute /thorn /ydieresis ]
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F6
+/BaseFont /Times-Roman
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+8 0 obj
+[ /PDF /Text /ImageB /ImageC ]
+endobj
+9 0 obj
+<<
+/Length 463
+>>
+stream
+1 0 1 RG
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F4 1 Tf
+0 18 -18 0 81.715 57.005 Tm
+0.001 Tc
+0 Tw
+(Server Status and Error Handling)Tj
+/F6 1 Tf
+0 10.08 -10.08 0 101.875 99.485 Tm
+0.0018 Tc
+(This section shows how to use the sys\(\) functions to handle database manager errors.  It also contains a)Tj
+0 -1.1905 Td
+0 Tc
+(section for each DAM giving hints on solving specific problems you may encounter.)Tj
+ET
+
+endstream
+endobj
+10 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 11 0 R
+/BitsPerComponent 8
+/Length 305
+>>
+stream
+J3RF<3$]7K#D>EP:q/UcqYu@>@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?=!eho:6^*cjijS"!dT?X0/8_iHN7XS)_<*EiSMaEq1W_k7):6SbLenZ#3
+eTSK1Y?#-j>+J:-&>r]Hp8VE(RqnhAD"_#6cKR'q?00\-e?8UqPi(sH/0.LiKofa5
+&aWONDiVEi-<T&f>:GhpAb-X1gp]/3QtS07/KU)^VNPT`\uabp0s8[c10Z;adiGm9
+mP,Z^0(T=^^i1s>/(YF&`k"Mt>eXi/#604(~>
+endstream
+endobj
+11 0 obj
+[ /Indexed /DeviceRGB 255 12 0 R ]
+endobj
+12 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 577
+>>
+stream
+J,g]_#S7%CJ:^&En72V&*5HGG'T@g!Ah=gM42;5C"9%(PNQ5Ptq'#[M5>TDQnojr%
+s!Jn\a6!,Zra_Xh0BQ")PQ#,ARA]1(,lJ%!6>t5CoHF)1B21\?PP!u83PS==dtd>d
+ST+U6:Y-EU`r0oW>T^`CG,,#85AFQZS+`g(rp4!UbpYFFmB1(X]Nul&q+6$9?^@&?
+npDFGD1n*JYnCdCT*m)4b%S;!9d^Z)VVWVA*$h\fLm?P&Q\fR/#q`FA-+8)Aia6Q>
+9C=crI$.nbR*B;E)3&sq1WJI])EhuqK/B&lV\L)Vo%Q'e8\/u#/Oj_O[a$>4)78\,
+;4U_SZ`;fMXZWi;B9lb<o$`hm:Ta:-p!29`0$OL:U883[^pb^B_Jm@J8Qs!dY_j?4
+mCSE8i;Fr1e$u-NW]J"kWG41dUV"[;VPC0WHB,,6Y54$OXD80+Z`-MgQLM$AR[1Ld
+l<<P>]P;2?W[pepT$];J)bemC8W-'/43p:Tr]#e)9$G2qWi$[_C84In91l;(X0*qP
+[["O'9ZX99X,6Op'EnM.KFeCb$TfVt]^UrWM'<!~>
+endstream
+endobj
+xref
+0 13
+0000000000 65535 f 
+0000000015 00000 n 
+0000000074 00000 n 
+0000000114 00000 n 
+0000000163 00000 n 
+0000000341 00000 n 
+0000000469 00000 n 
+0000001865 00000 n 
+0000001990 00000 n 
+0000002036 00000 n 
+0000002550 00000 n 
+0000003005 00000 n 
+0000003056 00000 n 
+trailer
+<<
+/Size 13
+/Root 3 0 R
+/Info 2 0 R
+>>
+startxref
+3723
+%%EOF

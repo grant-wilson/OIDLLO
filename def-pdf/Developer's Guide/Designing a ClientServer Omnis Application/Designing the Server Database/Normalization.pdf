@@ -1,0 +1,840 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Type /Pages
+/Count 2
+/Kids [ 4 0 R 18 0 R ]
+>>
+endobj
+2 0 obj
+<<
+/Producer (PyPDF2)
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F4 5 0 R
+/F6 7 0 R
+/T71 8 0 R
+>>
+/ProcSet 13 0 R
+>>
+/Contents 14 0 R
+/Rotate 90
+/Thumb 15 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F4
+/BaseFont /Helvetica-Bold
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Type /Encoding
+/Differences [ 0 /grave /acute /circumflex /tilde /macron /breve /dotaccent /dieresis /ring /cedilla /hungarumlaut /ogonek /caron /dotlessi 39 /quotesingle 96 /grave 127 /bullet /bullet /bullet /quotesinglbase /florin /quotedblbase /ellipsis /dagger /daggerdbl /circumflex /perthousand /Scaron /guilsinglleft /OE /bullet /bullet /bullet /bullet /quoteleft /quoteright /quotedblleft /quotedblright /bullet /endash /emdash /tilde /trademark /scaron /guilsinglright /oe /bullet /bullet /Ydieresis /space 164 /currency 166 /brokenbar 168 /dieresis /copyright /ordfeminine 172 /logicalnot /hyphen /registered /macron /degree /plusminus /twosuperior /threesuperior /acute /mu 183 /periodcentered /cedilla /onesuperior /ordmasculine 188 /onequarter /onehalf /threequarters 192 /Agrave /Aacute /Acircumflex /Atilde /Adieresis /Aring /AE /Ccedilla /Egrave /Eacute /Ecircumflex /Edieresis /Igrave /Iacute /Icircumflex /Idieresis /Eth /Ntilde /Ograve /Oacute /Ocircumflex /Otilde /Odieresis /multiply /Oslash /Ugrave /Uacute /Ucircumflex /Udieresis /Yacute /Thorn /germandbls /agrave /aacute /acircumflex /atilde /adieresis /aring /ae /ccedilla /egrave /eacute /ecircumflex /edieresis /igrave /iacute /icircumflex /idieresis /eth /ntilde /ograve /oacute /ocircumflex /otilde /odieresis /divide /oslash /ugrave /uacute /ucircumflex /udieresis /yacute /thorn /ydieresis ]
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F6
+/BaseFont /Times-Roman
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+8 0 obj
+<<
+/Type /Font
+/Subtype /Type3
+/Name /T71
+/CharProcs 9 0 R
+/FontBBox [ 0 0 34 30 ]
+/FontMatrix [ 0.0238 0 0 0.0238 0 0 ]
+/FirstChar 32
+/LastChar 113
+/Widths [ 42 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 37 ]
+/Encoding 12 0 R
+>>
+endobj
+9 0 obj
+<<
+/G71 10 0 R
+/G20 11 0 R
+>>
+endobj
+10 0 obj
+<<
+/Length 244
+>>
+stream
+37 0 4 0 34 30 d1
+q
+30 0 0 30 4 0 cm
+BI
+/W 30
+/H 30
+/BPC 1
+/IM true
+/F /A85
+ID
+!!!!=!!!!-5QC`d5QC``5QC``5QC``5QC``5QC``5QC``5QC``5QC``5QC``5QC``
+5QC``5QC``5QC``5QC``5QC``5QC``5QC``5QC``5QC``5QC``5QC``zzzJ,fQL^]4?7
+huE`W~>
+EI
+Q
+
+
+endstream
+endobj
+11 0 obj
+<<
+/Length 19
+>>
+stream
+42 0 0 0 0 0 d1
+
+
+endstream
+endobj
+12 0 obj
+<<
+/Type /Encoding
+/Differences [ 32 /G20 113 /G71 ]
+>>
+endobj
+13 0 obj
+[ /PDF /Text /ImageB /ImageC ]
+endobj
+14 0 obj
+<<
+/Length 2636
+>>
+stream
+1 0 1 RG
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F6 1 Tf
+0 10.08 -10.08 0 69.235 99.485 Tm
+0.0017 Tc
+0 Tw
+(Many-to-many relationships require a separate table comprising the primary keys of the related table.  For)Tj
+0 -1.1905 Td
+0.0009 Tc
+(example, take the relationship between customers and tours.  Several customers may book places in a tour,)Tj
+0 -1.1905 Td
+0.0011 Tc
+(and each tour consists of several customers.  The Customers table represents the customers; the Tours table)Tj
+0 -1.1905 Td
+0.002 Tc
+(represents the tours; and the Bookings table represents the many-to-many relationship between them.)Tj
+0 -1.8095 Td
+0 Tc
+(The Bookings table consists of the primary keys from the Customers and Tours tables \(To_ID and Cu_ID\))Tj
+0 -1.1905 Td
+0.0017 Tc
+(plus additional attributes describing the booking.  Each part of the primary key of the Bookings table is thus)Tj
+0 -1.1905 Td
+0.0009 Tc
+(a foreign key mapping to the key in one of the related tables.)Tj
+0 -1.8095 Td
+0.0023 Tc
+(After constructing your tables with their primary and foreign keys, add in the rest of the columns to contain)Tj
+0 -1.1905 Td
+0.0027 Tc
+(the rest of the information in the tables.  When you've added all the information you can think of, it's time)Tj
+0 -1.1905 Td
+0.0014 Tc
+(to consider whether you need to further normalize your data.)Tj
+/F4 1 Tf
+0 16.08 -16.08 0 216.595 99.485 Tm
+0 Tc
+(Normalization)Tj
+/F6 1 Tf
+0 10.08 -10.08 0 236.275 99.485 Tm
+0.0016 Tc
+(Database normalization is the process of reducing the redundancy in your design to the point where you can)Tj
+0 -1.1905 Td
+0.0033 Tc
+(be guaranteed that a value exists in only one place \(aside from representing the relationship information in)Tj
+0 -1.1905 Td
+0.0014 Tc
+(foreign keys, of course\).  You do this so that client applications don't need to worry about putting the data in)Tj
+0 -1.1905 Td
+0.0031 Tc
+(multiple places; designs that force clients to do this are particularly error prone.  You should find that, if)Tj
+0 -1.1905 Td
+0.0009 Tc
+(you have designed your database so far around things and processes and relationships, your database is)Tj
+0 -1.1905 Td
+0.0006 Tc
+(already normalized.  Redundancy of this sort comes from dependencies, relationships between data, that you)Tj
+0 -1.1905 Td
+0 Tc
+(have not represented with keys and tables.)Tj
+0 -1.8095 Td
+0.0015 Tc
+(To normalize your data, follow this rule:)Tj
+/T71 1 Tf
+0 -1.8095 Td
+0 Tc
+(q )Tj
+/F6 1 Tf
+1.7857 0 Td
+0.0009 Tc
+(No column should depend on any other column except for the entire primary key)Tj
+ET
+
+endstream
+endobj
+15 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 16 0 R
+/BitsPerComponent 8
+/Length 384
+>>
+stream
+J3RF<3$]7K#D>EP:q/UcqYu@>@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?:?iVtg+:$5HCjR.FZTMO`JH)/TB)5>(,'8g&ORnKVXC"4\e:9@Nt9qp.)
+PsW/kYZP^B4!eWE8$l/G2S._Mh%HkYCpuL&euNYsg[7"gNUE?=Vr2<W.o#m9/]1D)
+<%M?7)0j'XE]1Q&g?k'Fg+_3J/lr9Oc:'O8)$Z-n*m\E*>.ZUe4b1lF2H?<-2^,*;
+7^:^\Ie%huMsE?(8B.-=C5d--<\?liHdCSk-eo1oX'`6elYen'Y23sBhrK-Th%Y4@
+kJDNp=l1T2gF;[ijBjQQdSKT6rZhFbQh0'g5S+>-!MF*%!W~>
+endstream
+endobj
+16 0 obj
+[ /Indexed /DeviceRGB 255 17 0 R ]
+endobj
+17 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 577
+>>
+stream
+J,g]_#S7%CJ:^&En72V&*5HGG'T@g!Ah<t3\RQ5GbSAt7>C[g`npFmFIkQl3ns0-L
+^F=ZT8*BF<IV=5"-g$?_UOHo)+3LI[q4/*^6sn=\oLJikI_V?$&+p)(6%;^Le0">a
+qgN<e5M)+ljo'J>?@UR^n+j)is(kKc(\YlIZ8"Y6b%B-aNIKV>]U/+cK)D^b/MG;j
+o,1:9;)lG8-^^;iSl:B/TB10B4Kb$/Q.,5#g7B'a=2`9tEpOLS_hFH1EAIDb_Z_d(
+iFY#29ZAeBPYC638t=2CDOTUjq4/kEEPe2?-PNMMidGa88u3P"eK1VLV;(04r062d
+<N4:p2YlHX;:hFBl>u8S^3se>c6W-&S=]#TW!QBTS>aT)`4.43&p2!sBkkZD0WHU=
+mQ7U6ir,]IgUa/Yl:T'kWN&9cUq>olWhc[GMNY-KcN9-'XK*8*[&JmcRdi![Wg^N%
+.VaR$]S_#sX"90lU=$8D)c#%pBq%Yb47>i)rj\u/9[,rI\uQYsWj>Hl91lk8XKH<L
+\sC$L9ZX<:l^@Hk'EnM.KFeCb$TfRH]^V%/a8,i~>
+endstream
+endobj
+18 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F6 7 0 R
+/F11 19 0 R
+>>
+/ProcSet 13 0 R
+>>
+/Contents 20 0 R
+/Rotate 90
+/Thumb 21 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+19 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F11
+/BaseFont /Times-Bold
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+20 0 obj
+<<
+/Length 8516
+>>
+stream
+1 0 1 RG
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F6 1 Tf
+0 10.08 -10.08 0 66.115 99.485 Tm
+0.0045 Tc
+0 Tw
+(This rule has a couple of parts.  "Depend" means that changing the value in one row means changing data)Tj
+0 -1.1905 Td
+0.0012 Tc
+(in other rows as well.  First, if your primary key has more than one column, no subset of those columns)Tj
+0 -1.1905 Td
+0.0011 Tc
+(should also be a key \(no overlapping keys, in other words\).  Second, none of the columns that are not part of)Tj
+0 -1.1905 Td
+0.0016 Tc
+(the key should have any relationship to one another.  That is, you shouldn't have to describe any special)Tj
+0 -1.1905 Td
+0.0026 Tc
+(constraints between columns that aren't part of the primary key.)Tj
+0 -1.8095 Td
+0.0025 Tc
+(If you violate this rule, you will find that data crops up in more than one place in a table or that your)Tj
+0 -1.1905 Td
+0 Tc
+(application needs to worry about enforcing constraints unnecessarily.)Tj
+0 -1.8095 Td
+0.0032 Tc
+(To get rid of any constraints that violate the rule, break the table up into parts with the dependent columns)Tj
+0 -1.1905 Td
+-0.0005 Tc
+(becoming part of the primary key of the new table.  For example, say you started your tours database design)Tj
+0 -1.1905 Td
+0.0031 Tc
+(with a single tours table and no travel agent information.  You then added travel agents into the database by)Tj
+0 -1.1905 Td
+0.0028 Tc
+(adding columns to the Tours table \(agent name and address\).  After completing the initial design, you look)Tj
+0 -1.1905 Td
+0.004 Tc
+(at the relationships between the columns in the Tours table and realize that an agent can have several tours,)Tj
+0 -1.1905 Td
+0.0034 Tc
+(and hence the agent address column depends on the agent name column as well as on the primary key.  This)Tj
+0 -1.1905 Td
+0.0041 Tc
+(violates the normalization rule, resulting in duplication of the address in rows with the same agent name.)Tj
+ET
+250.195 99.725 1.2 1.2 re
+f*
+250.195 99.725 1.2 1.2 re
+f*
+250.195 101.165 1.2 28.56 re
+f*
+250.195 129.965 1.2 1.2 re
+f*
+250.195 131.405 1.2 88.56 re
+f*
+250.195 220.205 1.2 1.2 re
+f*
+250.195 221.645 1.2 57.84 re
+f*
+250.195 279.725 1.2 1.2 re
+f*
+250.195 281.165 1.2 106.8 re
+f*
+250.195 388.205 1.2 1.2 re
+f*
+250.195 389.645 m
+250.195 466.685 l
+251.395 466.685 l
+251.395 389.645 l
+f*
+250.195 466.925 1.2 1.2 re
+f*
+250.195 468.365 1.2 56.88 re
+f*
+250.195 525.485 1.2 1.2 re
+f*
+250.195 525.485 1.2 1.2 re
+f*
+251.635 99.725 11.76 1.2 re
+f*
+251.635 129.965 11.76 0.48 re
+f*
+251.635 220.205 11.76 0.48 re
+f*
+251.635 279.725 11.76 0.48 re
+f*
+251.635 388.205 11.76 0.48 re
+f*
+251.635 466.925 11.76 0.48 re
+f*
+251.635 525.485 11.76 1.2 re
+f*
+1 1 0.898 rg
+251.635 101.165 11.76 28.56 re
+f*
+BT
+0 g
+/F11 1 Tf
+0 10.08 -10.08 0 261.475 105.965 Tm
+0 Tc
+(ID)Tj
+ET
+1 1 0.898 rg
+251.635 130.685 11.76 89.28 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 261.475 135.725 Tm
+(Name)Tj
+ET
+1 1 0.898 rg
+251.635 220.925 11.76 58.56 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 261.475 225.965 Tm
+-0.0106 Tc
+(Country)Tj
+ET
+1 1 0.898 rg
+251.635 280.445 11.76 107.52 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 261.475 285.725 Tm
+0 Tc
+(Ag_Name)Tj
+ET
+1 1 0.898 rg
+251.635 388.925 m
+251.635 466.685 l
+263.395 466.685 l
+263.395 388.925 l
+f*
+BT
+0 g
+0 10.08 -10.08 0 261.475 394.205 Tm
+(Ag_Addr1)Tj
+ET
+1 1 0.898 rg
+251.635 467.645 11.76 57.6 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 261.475 472.925 Tm
+(Ag_City)Tj
+ET
+263.635 99.725 0.48 1.2 re
+f*
+263.635 101.165 0.48 28.56 re
+f*
+263.635 129.965 0.48 0.48 re
+f*
+263.635 130.685 0.48 89.28 re
+f*
+263.635 220.205 0.48 0.48 re
+f*
+263.635 220.925 0.48 58.56 re
+f*
+263.635 279.725 0.48 0.48 re
+f*
+263.635 280.445 0.48 107.52 re
+f*
+263.635 388.205 0.48 0.48 re
+f*
+263.635 388.925 m
+263.635 466.685 l
+264.115 466.685 l
+264.115 388.925 l
+f*
+263.635 466.925 0.48 0.48 re
+f*
+263.635 467.645 0.48 57.6 re
+f*
+263.635 525.485 0.48 1.2 re
+f*
+264.355 99.725 11.76 1.2 re
+f*
+264.355 129.965 11.76 0.48 re
+f*
+264.355 220.205 11.76 0.48 re
+f*
+264.355 279.725 11.76 0.48 re
+f*
+264.355 388.205 11.76 0.48 re
+f*
+264.355 466.925 11.76 0.48 re
+f*
+264.355 525.485 11.76 1.2 re
+f*
+1 1 0.898 rg
+264.355 101.165 11.76 28.56 re
+f*
+BT
+0 g
+/F6 1 Tf
+0 10.08 -10.08 0 273.955 105.965 Tm
+(1)Tj
+ET
+1 1 0.898 rg
+264.355 130.685 11.76 89.28 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 273.955 135.725 Tm
+(Samaki Beach)Tj
+ET
+1 1 0.898 rg
+264.355 220.925 11.76 58.56 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 273.955 225.965 Tm
+(Kenya)Tj
+ET
+1 1 0.898 rg
+264.355 280.445 11.76 107.52 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 273.955 285.725 Tm
+(World-Wide Tours)Tj
+ET
+1 1 0.898 rg
+264.355 388.925 m
+264.355 466.685 l
+276.115 466.685 l
+276.115 388.925 l
+f*
+BT
+0 g
+0 10.08 -10.08 0 273.955 394.205 Tm
+-0.0046 Tc
+(Safari House)Tj
+ET
+1 1 0.898 rg
+264.355 467.645 11.76 57.6 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 273.955 472.925 Tm
+0 Tc
+(London)Tj
+ET
+276.355 99.725 0.48 1.2 re
+f*
+276.355 101.165 0.48 28.56 re
+f*
+276.355 129.965 0.48 0.48 re
+f*
+276.355 130.685 0.48 89.28 re
+f*
+276.355 220.205 0.48 0.48 re
+f*
+276.355 220.925 0.48 58.56 re
+f*
+276.355 279.725 0.48 0.48 re
+f*
+276.355 280.445 0.48 107.52 re
+f*
+276.355 388.205 0.48 0.48 re
+f*
+276.355 388.925 m
+276.355 466.685 l
+276.835 466.685 l
+276.835 388.925 l
+f*
+276.355 466.925 0.48 0.48 re
+f*
+276.355 467.645 0.48 57.6 re
+f*
+276.355 525.485 0.48 1.2 re
+f*
+277.075 99.725 11.76 1.2 re
+f*
+277.075 129.965 11.76 0.48 re
+f*
+277.075 220.205 11.76 0.48 re
+f*
+277.075 279.725 11.76 0.48 re
+f*
+277.075 388.205 11.76 0.48 re
+f*
+277.075 466.925 11.76 0.48 re
+f*
+277.075 525.485 11.76 1.2 re
+f*
+1 1 0.898 rg
+277.075 101.165 11.76 28.56 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 286.675 105.965 Tm
+(4)Tj
+ET
+1 1 0.898 rg
+277.075 130.685 11.76 89.28 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 286.675 135.725 Tm
+(Smugglers Bay)Tj
+ET
+1 1 0.898 rg
+277.075 220.925 11.76 58.56 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 286.675 225.965 Tm
+(Jamaica)Tj
+ET
+1 1 0.898 rg
+277.075 280.445 11.76 107.52 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 286.675 285.725 Tm
+(World-Wide Tours)Tj
+ET
+1 1 0.898 rg
+277.075 388.925 m
+277.075 466.685 l
+288.835 466.685 l
+288.835 388.925 l
+f*
+BT
+0 g
+0 10.08 -10.08 0 286.675 394.205 Tm
+-0.0046 Tc
+(Safari House)Tj
+ET
+1 1 0.898 rg
+277.075 467.645 11.76 57.6 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 286.675 472.925 Tm
+0 Tc
+(London)Tj
+ET
+289.075 99.725 0.48 1.2 re
+f*
+289.075 101.165 0.48 28.56 re
+f*
+289.075 129.965 0.48 0.48 re
+f*
+289.075 130.685 0.48 89.28 re
+f*
+289.075 220.205 0.48 0.48 re
+f*
+289.075 220.925 0.48 58.56 re
+f*
+289.075 279.725 0.48 0.48 re
+f*
+289.075 280.445 0.48 107.52 re
+f*
+289.075 388.205 0.48 0.48 re
+f*
+289.075 388.925 m
+289.075 466.685 l
+289.555 466.685 l
+289.555 388.925 l
+f*
+289.075 466.925 0.48 0.48 re
+f*
+289.075 467.645 0.48 57.6 re
+f*
+289.075 525.485 0.48 1.2 re
+f*
+289.795 99.725 11.76 1.2 re
+f*
+301.795 99.725 1.2 1.2 re
+f*
+301.795 99.725 1.2 1.2 re
+f*
+301.795 101.165 1.2 28.56 re
+f*
+289.795 129.965 11.76 0.48 re
+f*
+301.795 129.965 1.2 1.2 re
+f*
+301.795 131.405 1.2 88.56 re
+f*
+289.795 220.205 11.76 0.48 re
+f*
+301.795 220.205 1.2 1.2 re
+f*
+301.795 221.645 1.2 57.84 re
+f*
+289.795 279.725 11.76 0.48 re
+f*
+301.795 279.725 1.2 1.2 re
+f*
+301.795 281.165 1.2 106.8 re
+f*
+289.795 388.205 11.76 0.48 re
+f*
+301.795 388.205 1.2 1.2 re
+f*
+301.795 389.645 m
+301.795 466.685 l
+302.995 466.685 l
+302.995 389.645 l
+f*
+289.795 466.925 11.76 0.48 re
+f*
+301.795 466.925 1.2 1.2 re
+f*
+301.795 468.365 1.2 56.88 re
+f*
+289.795 525.485 11.76 1.2 re
+f*
+301.795 525.485 1.2 1.2 re
+f*
+301.795 525.485 1.2 1.2 re
+f*
+1 1 0.898 rg
+289.795 101.165 11.76 28.56 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 299.395 105.965 Tm
+(8)Tj
+ET
+1 1 0.898 rg
+289.795 130.685 11.76 89.28 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 299.395 135.725 Tm
+(Siafu Safaris)Tj
+ET
+1 1 0.898 rg
+289.795 220.925 11.76 58.56 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 299.395 225.965 Tm
+0.0138 Tc
+(Tanzania)Tj
+ET
+1 1 0.898 rg
+289.795 280.445 11.76 107.52 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 299.395 285.725 Tm
+0 Tc
+(World-Wide Tours)Tj
+ET
+1 1 0.898 rg
+289.795 388.925 m
+289.795 466.685 l
+301.555 466.685 l
+301.555 388.925 l
+f*
+BT
+0 g
+0 10.08 -10.08 0 299.395 394.205 Tm
+-0.0046 Tc
+(Safari House)Tj
+ET
+1 1 0.898 rg
+289.795 467.645 11.76 57.6 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 299.395 472.925 Tm
+0 Tc
+(London)Tj
+ET
+
+endstream
+endobj
+21 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 22 0 R
+/BitsPerComponent 8
+/Length 459
+>>
+stream
+J3RF<3$]7K#D>EP:q/UcqYu@>@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?:?iVtg+:$5HCjR.FZTMO`JH)+=-8#0$s<4ZX!SP+phAlUh08gR97<bk[e
+[9Bb#T\+&r3u&C-B8oue'R@BtO_pUmY#cLc:=X$ah<^K?(&#[F]O538X;&DUKpLT!
+fXp9(D.\`-nl\"rG7fP@jYL&PZtC8Ka'\GKHcB[^E7A+b=$9<b=/V?pF*ft)O%FWO
+l$#%D\-%/oi,EpG4sq/)[Yf[o!3f_oREt'B3]"L*6@[RVF2/cOVcURhn9B=e%c52Y
+j7IYG?*<6aThXb!4oZ%P/*kC@H#Rbq?haK`^IXg]s1j]^!f90]//7Wik_fr,V!ru8
+#Js%(.1312_IEtk9S>Hl_iXci&LC9_8I%ZJ9MH5?EB4sR`Y"/?JY2-3~>
+endstream
+endobj
+22 0 obj
+[ /Indexed /DeviceRGB 255 23 0 R ]
+endobj
+23 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 577
+>>
+stream
+J,g]_#S7%CJ:^&En72V&*5HGG'T@g!Ah<t3\RQ5GbSAt7>C[g`npFmFIkQl3ns0-L
+^F=ZT8*BF<IV=5"-g$?_UOHo)+3LI[q4/*^6sn=\oLJikI_V?$&+p)(6%;^Le0">a
+qgN<e5M)+ljo'J>?@UR^n+j)is(kKc(\YlIZ8"Y6b%B-aNIKV>]U/+cK)D^b/MG;j
+o,1:9;)lG8-^^;iSl:B/TB10B4Kb$/Q.,5#g7B'a=2`9tEpOLS_hFH1EAIDb_Z_d(
+iFY#29ZAeBPYC638t=2CDOTUjq4/kEEPe2?-PNMMidGa88u3P"eK1VLV;(04r062d
+<N4:p2YlHX;:hFBl>u8S^3se>c6W-&S=]#TW!QBTS>aT)`4.43&p2!sBkkZD0WHU=
+mQ7U6ir,]IgUa/Yl:T'kWN&9cUq>olWhc[GMNY-KcN9-'XK*8*[&JmcRdi![Wg^N%
+.VaR$]S_#sX"90lU=$8D)c#%pBq%Yb47>i)rj\u/9[,rI\uQYsWj>Hl91lk8XKH<L
+\sC$L9ZX<:l^@Hk'EnM.KFeCb$TfRH]^V%/a8,i~>
+endstream
+endobj
+xref
+0 24
+0000000000 65535 f 
+0000000015 00000 n 
+0000000081 00000 n 
+0000000121 00000 n 
+0000000170 00000 n 
+0000000361 00000 n 
+0000000489 00000 n 
+0000001885 00000 n 
+0000002010 00000 n 
+0000002372 00000 n 
+0000002417 00000 n 
+0000002713 00000 n 
+0000002783 00000 n 
+0000002855 00000 n 
+0000002902 00000 n 
+0000005591 00000 n 
+0000006125 00000 n 
+0000006176 00000 n 
+0000006843 00000 n 
+0000007026 00000 n 
+0000007152 00000 n 
+0000015721 00000 n 
+0000016330 00000 n 
+0000016381 00000 n 
+trailer
+<<
+/Size 24
+/Root 3 0 R
+/Info 2 0 R
+>>
+startxref
+17048
+%%EOF

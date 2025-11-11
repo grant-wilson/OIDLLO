@@ -1,0 +1,342 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Type /Pages
+/Count 2
+/Kids [ 4 0 R 14 0 R ]
+>>
+endobj
+2 0 obj
+<<
+/Producer (PyPDF2)
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F4 5 0 R
+/F6 7 0 R
+/F8 8 0 R
+>>
+/ProcSet 9 0 R
+>>
+/Contents 10 0 R
+/Rotate 90
+/Thumb 11 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F4
+/BaseFont /Helvetica-Bold
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Type /Encoding
+/Differences [ 0 /grave /acute /circumflex /tilde /macron /breve /dotaccent /dieresis /ring /cedilla /hungarumlaut /ogonek /caron /dotlessi 39 /quotesingle 96 /grave 127 /bullet /bullet /bullet /quotesinglbase /florin /quotedblbase /ellipsis /dagger /daggerdbl /circumflex /perthousand /Scaron /guilsinglleft /OE /bullet /bullet /bullet /bullet /quoteleft /quoteright /quotedblleft /quotedblright /bullet /endash /emdash /tilde /trademark /scaron /guilsinglright /oe /bullet /bullet /Ydieresis /space 164 /currency 166 /brokenbar 168 /dieresis /copyright /ordfeminine 172 /logicalnot /hyphen /registered /macron /degree /plusminus /twosuperior /threesuperior /acute /mu 183 /periodcentered /cedilla /onesuperior /ordmasculine 188 /onequarter /onehalf /threequarters 192 /Agrave /Aacute /Acircumflex /Atilde /Adieresis /Aring /AE /Ccedilla /Egrave /Eacute /Ecircumflex /Edieresis /Igrave /Iacute /Icircumflex /Idieresis /Eth /Ntilde /Ograve /Oacute /Ocircumflex /Otilde /Odieresis /multiply /Oslash /Ugrave /Uacute /Ucircumflex /Udieresis /Yacute /Thorn /germandbls /agrave /aacute /acircumflex /atilde /adieresis /aring /ae /ccedilla /egrave /eacute /ecircumflex /edieresis /igrave /iacute /icircumflex /idieresis /eth /ntilde /ograve /oacute /ocircumflex /otilde /odieresis /divide /oslash /ugrave /uacute /ucircumflex /udieresis /yacute /thorn /ydieresis ]
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F6
+/BaseFont /Times-Roman
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+8 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F8
+/BaseFont /Times-Italic
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+9 0 obj
+[ /PDF /Text /ImageB /ImageC ]
+endobj
+10 0 obj
+<<
+/Length 2319
+>>
+stream
+1 0 1 RG
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F4 1 Tf
+0 18 -18 0 81.715 57.005 Tm
+0.0024 Tc
+0 Tw
+(Describing the Database Schema)Tj
+/F6 1 Tf
+0 10.08 -10.08 0 101.875 99.485 Tm
+0 Tc
+(This section shows you how to use Omnis commands in procedures to describe the database schema.  It)Tj
+0 -1.1905 Td
+0.0028 Tc
+(discusses schemas and data dictionaries and details how the different database managers implement them,)Tj
+0 -1.1905 Td
+0.0025 Tc
+(but focuses on the standard access to this information that Omnis provides.  There is a reference to the data)Tj
+0 -1.1905 Td
+0.0073 Tc
+(mapping charts in the appendix.)Tj
+0 -1.8095 Td
+0.003 Tc
+(Most relational databases have integrated data dictionaries.  A data dictionary is a repository that details the)Tj
+0 -1.1905 Td
+0.0012 Tc
+(database schema as defined above.  All SQL data dictionaries contain information about tables, columns,)Tj
+0 -1.1905 Td
+0.0027 Tc
+(indexes, and views, though each has different information.  Each DBMS structures the data dictionary)Tj
+0 -1.1905 Td
+0 Tc
+(differently; usually, it is a set of tables belonging to some administrative user that you can query, possibly)Tj
+0 -1.1905 Td
+0.0009 Tc
+(with access restrictions.  See your DBMS documentation for details about an individual data dictionary.)Tj
+0 -1.8095 Td
+0 Tc
+(Omnis provides a set of commands that give you access to basic data dictionary information about any)Tj
+0 -1.1905 Td
+(database to which you can connect through a DAM.  Using these commands, you can code database-)Tj
+0 -1.1905 Td
+(independent procedures to describe your server database, no matter what its type.  These commands work by)Tj
+0 -1.1905 Td
+0.0026 Tc
+(creating select tables as though you had queried the information from the database.  You then use standard)Tj
+0 -1.1905 Td
+0.0017 Tc
+(commands to fetch the data into Omnis, as above.)Tj
+/F4 1 Tf
+0 16.08 -16.08 0 297.235 99.485 Tm
+-0.0021 Tc
+(Describe database \(Tables\))Tj
+/F8 1 Tf
+0 10.08 -10.08 0 316.915 99.485 Tm
+0 Tc
+(Describe database \(Tables\))Tj
+/F6 1 Tf
+11.0476 0 Td
+( creates a select table with one row for each server table accessible to the current)Tj
+-11.0476 -1.1905 Td
+0.0033 Tc
+(session.  The single column contains the table name.)Tj
+ET
+
+endstream
+endobj
+11 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 12 0 R
+/BitsPerComponent 8
+/Length 364
+>>
+stream
+J3RF<3$]7K#D>EP:q/UcqYu@>@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?=!eho:6^*cjijS"!dT?X0/8_iHN7XS)_<*EiSMaEq1W_k7):6SbLenZ#3
+eTSK1Y?#-j>+J:-&>r]Hp8VE(RqoN<@eP+:!pt3E?>apjj\dm[SmPtD9GG)&JAbo8
+;Tp_Z$&t3YmPar[:>M8Hf^]b>IVqfA`Fs?Q4S;&@U=<R,>$8"P=WbasG$.P:@qCVN
+bOsVX^7S>"^2E\6:)p_L@,tF/>V7YhRkrr?qG[a0*lH+(E-_7#go$RrU%fn(rs+b"
+k3`"*riU1GMsfQA5$pOPecu/)J,~>
+endstream
+endobj
+12 0 obj
+[ /Indexed /DeviceRGB 255 13 0 R ]
+endobj
+13 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 577
+>>
+stream
+J,g]_#S7%CJ:^&En72V&*5HGG'T@g!Ah<t3\R82%!o*eUGE_'lq$^^2IkQl3ns0-L
+^F=ZT8*BF<IV=5"-g$?_UOHo)+3LI[q4/*^6sn=\oLJikI_V?$&+p)(6%;^Le0">a
+qgN<e5M)+ljo'J>?@UR^n+j)is(kKc(\YlIZ8"Y6b%B-aNIKV>]U/+cK)D^b/MG;j
+o,1:9;)lG8-^^;iSl:B/TB10B4Kb$/Q.,5#g7B'a=2`9tEpOLS_hFH1EAIDb_Z_d(
+iFY#29ZAeBPYC638t=2CDOTUjq4/kEEPe2?-PNMMidGa88u3P"eK1VLV;(04r062d
+<N4:p2YlHX;:hFBl>u8S^3se>c6W-&S=]#TW!QBTS>aT)`4.43&p2!sBkkZD0WHU=
+mQ7U6ir,]IgUa/Yl:T'kWN&9cUq>olWhc[GMNY-KcN9-'XK*8*[&JmcRdi![Wg^N%
+.VaR$]S_#sX"90lU=$8D)c#%pBq%Yb47>i)rj\u/9[,rI\uQYsWj>Hl91lk8XKH<L
+\sC$L9ZX<:l^@Hk'EnM.KFeCb$TfRH]^UuXa8,i~>
+endstream
+endobj
+14 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F6 7 0 R
+/F20 15 0 R
+>>
+/ProcSet 9 0 R
+>>
+/Contents 16 0 R
+/Rotate 90
+/Thumb 17 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+15 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F20
+/BaseFont /Courier
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+16 0 obj
+<<
+/Length 757
+>>
+stream
+1 0 1 RG
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F6 1 Tf
+0 10.08 -10.08 0 66.115 99.485 Tm
+-0.001 Tc
+0 Tw
+(The following procedure builds a list of tables available for the specified session.)Tj
+/F20 1 Tf
+0 -1.6429 Td
+0 Tc
+(Parameter)Tj
+5.3571 0 Td
+-0.0052 Tc
+( PList \(List\))Tj
+-5.3571 -1.6905 Td
+-0.0051 Tc
+(Local variable)Tj
+8.3333 0 Td
+-0.0049 Tc
+( LV_Table_Name \(Character 31\))Tj
+-8.3333 -1.6905 Td
+-0.0051 Tc
+(Set current list)Tj
+9.5238 0 Td
+0 Tc
+( [PList])Tj
+-9.5238 -1.6905 Td
+-0.0049 Tc
+(Define list { LV_Table_Name })Tj
+0 -1.6905 Td
+-0.0051 Tc
+(Describe database)Tj
+10.119 0 Td
+0 Tc
+( \(Tables\))Tj
+-10.119 -1.6905 Td
+-0.0049 Tc
+(Build list from select table)Tj
+ET
+
+endstream
+endobj
+17 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 18 0 R
+/BitsPerComponent 8
+/Length 299
+>>
+stream
+J3RF<3$]7K#D>EP:q/UcqYu@>@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?:?iVtg+:$5HCjR.FZSB>H-.O8V]'7<P(1O<=RK11hul4l:<8gQ`penYuq
+NEW;XY>Zm7X!Ne@(pM]ZZ)ZVpF_ZceDA(\52XP(R>iM)#eI)1Q^0frg*#+#3KrEuZ
+R!_mQ)f*L;Z'cJA;HK(*7'dc!(39AFP32A)/C'G2VTNX/3ime:)m7.r0cMYrdfm1p
+mOu2Qf(/"<\8X$).m,VIa5h8KDtjS~>
+endstream
+endobj
+18 0 obj
+[ /Indexed /DeviceRGB 255 19 0 R ]
+endobj
+19 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 577
+>>
+stream
+J,g]_#S7%CJ:^&En72V&*5HGG'T@g!Ah<t3\R82%!o*eUGE_'lq$^^2IkQl3ns0-L
+^F=ZT8*BF<IV=5"-g$?_UOHo)+3LI[q4/*^6sn=\oLJikI_V?$&+p)(6%;^Le0">a
+qgN<e5M)+ljo'J>?@UR^n+j)is(kKc(\YlIZ8"Y6b%B-aNIKV>]U/+cK)D^b/MG;j
+o,1:9;)lG8-^^;iSl:B/TB10B4Kb$/Q.,5#g7B'a=2`9tEpOLS_hFH1EAIDb_Z_d(
+iFY#29ZAeBPYC638t=2CDOTUjq4/kEEPe2?-PNMMidGa88u3P"eK1VLV;(04r062d
+<N4:p2YlHX;:hFBl>u8S^3se>c6W-&S=]#TW!QBTS>aT)`4.43&p2!sBkkZD0WHU=
+mQ7U6ir,]IgUa/Yl:T'kWN&9cUq>olWhc[GMNY-KcN9-'XK*8*[&JmcRdi![Wg^N%
+.VaR$]S_#sX"90lU=$8D)c#%pBq%Yb47>i)rj\u/9[,rI\uQYsWj>Hl91lk8XKH<L
+\sC$L9ZX<:l^@Hk'EnM.KFeCb$TfRH]^UuXa8,i~>
+endstream
+endobj
+xref
+0 20
+0000000000 65535 f 
+0000000015 00000 n 
+0000000081 00000 n 
+0000000121 00000 n 
+0000000170 00000 n 
+0000000359 00000 n 
+0000000487 00000 n 
+0000001883 00000 n 
+0000002008 00000 n 
+0000002134 00000 n 
+0000002180 00000 n 
+0000004552 00000 n 
+0000005066 00000 n 
+0000005117 00000 n 
+0000005784 00000 n 
+0000005966 00000 n 
+0000006089 00000 n 
+0000006898 00000 n 
+0000007347 00000 n 
+0000007398 00000 n 
+trailer
+<<
+/Size 20
+/Root 3 0 R
+/Info 2 0 R
+>>
+startxref
+8065
+%%EOF

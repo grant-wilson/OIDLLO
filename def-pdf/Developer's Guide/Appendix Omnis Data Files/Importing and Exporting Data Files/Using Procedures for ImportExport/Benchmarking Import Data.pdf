@@ -1,0 +1,413 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Type /Pages
+/Count 2
+/Kids [ 4 0 R 16 0 R ]
+>>
+endobj
+2 0 obj
+<<
+/Producer (PyPDF2)
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F4 5 0 R
+/F6 7 0 R
+/F8 8 0 R
+/F11 9 0 R
+/F20 10 0 R
+>>
+/ProcSet 11 0 R
+>>
+/Contents 12 0 R
+/Rotate 90
+/Thumb 13 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F4
+/BaseFont /Helvetica-Bold
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Type /Encoding
+/Differences [ 0 /grave /acute /circumflex /tilde /macron /breve /dotaccent /dieresis /ring /cedilla /hungarumlaut /ogonek /caron /dotlessi 39 /quotesingle 96 /grave 127 /bullet /bullet /bullet /quotesinglbase /florin /quotedblbase /ellipsis /dagger /daggerdbl /circumflex /perthousand /Scaron /guilsinglleft /OE /bullet /bullet /bullet /bullet /quoteleft /quoteright /quotedblleft /quotedblright /bullet /endash /emdash /tilde /trademark /scaron /guilsinglright /oe /bullet /bullet /Ydieresis /space 164 /currency 166 /brokenbar 168 /dieresis /copyright /ordfeminine 172 /logicalnot /hyphen /registered /macron /degree /plusminus /twosuperior /threesuperior /acute /mu 183 /periodcentered /cedilla /onesuperior /ordmasculine 188 /onequarter /onehalf /threequarters 192 /Agrave /Aacute /Acircumflex /Atilde /Adieresis /Aring /AE /Ccedilla /Egrave /Eacute /Ecircumflex /Edieresis /Igrave /Iacute /Icircumflex /Idieresis /Eth /Ntilde /Ograve /Oacute /Ocircumflex /Otilde /Odieresis /multiply /Oslash /Ugrave /Uacute /Ucircumflex /Udieresis /Yacute /Thorn /germandbls /agrave /aacute /acircumflex /atilde /adieresis /aring /ae /ccedilla /egrave /eacute /ecircumflex /edieresis /igrave /iacute /icircumflex /idieresis /eth /ntilde /ograve /oacute /ocircumflex /otilde /odieresis /divide /oslash /ugrave /uacute /ucircumflex /udieresis /yacute /thorn /ydieresis ]
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F6
+/BaseFont /Times-Roman
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+8 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F8
+/BaseFont /Times-Italic
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+9 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F11
+/BaseFont /Times-Bold
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+10 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F20
+/BaseFont /Courier
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+11 0 obj
+[ /PDF /Text /ImageB /ImageC ]
+endobj
+12 0 obj
+<<
+/Length 1764
+>>
+stream
+1 0 1 RG
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F20 1 Tf
+0 10.08 -10.08 0 64.435 99.485 Tm
+-0.0052 Tc
+0 Tw
+(Set main file)Tj
+7.7381 0 Td
+-0.0052 Tc
+( {FPorders})Tj
+-7.7381 -1.6905 Td
+-0.005 Tc
+(Set import file name)Tj
+11.9048 0 Td
+-0.0051 Tc
+( {exp_com.txt})Tj
+-11.9048 -1.6905 Td
+-0.0049 Tc
+(Prepare for import from file)Tj
+16.6667 0 Td
+0 Tc
+( {Dif})Tj
+-16.6667 -1.6905 Td
+-0.0052 Tc
+(Open window)Tj
+6.5476 0 Td
+-0.0053 Tc
+( WPURCHASE)Tj
+-6.5476 -1.6905 Td
+-0.0051 Tc
+(While flag true)Tj
+1.7857 -1.6905 Td
+-0.005 Tc
+(Prepare for insert)Tj
+0 -1.6905 Td
+-0.0052 Tc
+(Import data)Tj
+0 -1.6905 Td
+-0.005 Tc
+(Update files if flag set)Tj
+-1.7857 -1.6905 Td
+0 Tc
+(End While)Tj
+0 -1.6905 Td
+-0.0051 Tc
+(Close import file)Tj
+/F4 1 Tf
+0 12 -12 0 238.675 99.485 Tm
+0 Tc
+(Benchmarking Import Data)Tj
+/F6 1 Tf
+0 10.08 -10.08 0 254.275 99.485 Tm
+0.0025 Tc
+(The advantage of using a window and a procedure to import data is that you can use the internal clock to)Tj
+0 -1.1905 Td
+0.0021 Tc
+(measure the time required to do the import.  However, as each imported record is written to the disk with)Tj
+0 -1.2143 Td
+0 Tc
+(each )Tj
+/F8 1 Tf
+2.0952 0 Td
+(Update files)Tj
+/F6 1 Tf
+4.9048 0 Td
+0.0035 Tc
+( command, it tends to be rather slow compared with importing using the )Tj
+/F11 1 Tf
+29.3571 0 Td
+0 Tc
+(Utilities)Tj
+/F6 1 Tf
+3.3571 0 Td
+( menu.)Tj
+-39.7143 -1.1905 Td
+0.0017 Tc
+(You can significantly speed up the import by preventing Omnis from flushing data to disk and, if necessary,)Tj
+0 -1.1905 Td
+0.0036 Tc
+(dropping the indexes while the import is carried out.  This procedure illustrates a typical benchmarking)Tj
+0 -1.1905 Td
+0 Tc
+(routine:)Tj
+ET
+
+endstream
+endobj
+13 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 14 0 R
+/BitsPerComponent 8
+/Length 325
+>>
+stream
+J3RF<3$]7K#D>EP:q/UcqYu@>@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?=!eho:R:1]QC_r:VYT26p,g)UBS7%H`D'UiSc-UFBSC)&dp7[Xjd<T_i!
+Kc[osT2q^Eb7q\4<N923[X1uRfgWDIXg>X1DEUt'h."t4e:RLEO'hAiHlU01Ko=p[
+(JJ)3'of%ZBGiq0<qC1Kj<RkZ[Wam,ct-])SCWlIA?X]E1bE=C?!sAcF'.h"cT.]S
+DKHd[XHuY@hr=DjNZK!pKB(lM2r7j+Rs!oLqDjQ%PG`/MG'dN/j:2+i~>
+endstream
+endobj
+14 0 obj
+[ /Indexed /DeviceRGB 255 15 0 R ]
+endobj
+15 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 577
+>>
+stream
+J,g]_#S7%CJ:^&En72V&*5HGG'T@g!Ah<t3\R82%!o*eUGE_'lq$^^2IkQl3ns0-L
+^F=ZT8*BF<IV=5"-g$?_UOHo)+3LI[q4/*^6sn=\oLJikI_V?$&+p)(6%;^Le0">a
+qgN<e5M)+ljo'J>?@UR^n+j)is(kKc(\YlIZ8"Y6b%B-aNIKV>]U/+cK)D^b/MG;j
+o,1:9;)lG8-^^;iSl:B/TB10B4Kb$/Q.,5#g7B'a=2`9tEpOLS_hFH1EAIDb_Z_d(
+iFY#29ZAeBPYC638t=2CDOTUjq4/kEEPe2?-PNMMidGa88u3P"eK1VLV;(04r062d
+<N4:p2YlHX;:hFBl>u8S^3se>c6W-&S=]#TW!QBTS>aT)`4.43&p2!sBkkZD0WHU=
+mQ7U6ir,]IgUa/Yl:T'kWN&9cUq>olWhc[GMNY-KcN9-'XK*8*[&JmcRdi![Wg^N%
+.VaR$]S_#sX"90lU=$8D)c#%pBq%Yb47>i)rj\u/9[,rI\uQYsWj>Hl91lk8XKH<L
+\sC$L9ZX<:l^@Hk'EnM.KFeCb$TfRH]^UuXa8,i~>
+endstream
+endobj
+16 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F20 10 0 R
+>>
+/ProcSet 11 0 R
+>>
+/Contents 17 0 R
+/Rotate 90
+/Thumb 18 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+17 0 obj
+<<
+/Length 1280
+>>
+stream
+1 0 1 RG
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F20 1 Tf
+0 10.08 -10.08 0 64.435 99.485 Tm
+-0.0052 Tc
+0 Tw
+(Set main file)Tj
+7.7381 0 Td
+-0.0052 Tc
+( {FPorders})Tj
+-7.7381 -1.6905 Td
+-0.005 Tc
+(Set import file name)Tj
+11.9048 0 Td
+-0.0051 Tc
+( {exp_com.txt})Tj
+-11.9048 -1.6905 Td
+-0.0049 Tc
+(Prepare for import from file)Tj
+16.6667 0 Td
+0 Tc
+( {Dif})Tj
+-16.6667 -1.6905 Td
+-0.0051 Tc
+(Do not flush data)Tj
+0 -1.6905 Td
+-0.0052 Tc
+(Drop indexes)Tj
+0 -1.6905 Td
+-0.0052 Tc
+(Open window)Tj
+6.5476 0 Td
+-0.0053 Tc
+( WPURCHASE)Tj
+-6.5476 -1.6905 Td
+0 Tc
+(Calculate)Tj
+5.3571 0 Td
+-0.0051 Tc
+( %START as #CT)Tj
+-5.3571 -1.6905 Td
+-0.0051 Tc
+(While flag true)Tj
+1.7857 -1.6905 Td
+-0.005 Tc
+(Prepare for insert)Tj
+0 -1.6905 Td
+-0.0052 Tc
+(Import data)Tj
+0 -1.6905 Td
+-0.005 Tc
+(Update files if flag set)Tj
+-1.7857 -1.6905 Td
+0 Tc
+(End While)Tj
+0 -1.6905 Td
+-0.0051 Tc
+(Flush data now)Tj
+0 -1.6905 Td
+-0.0053 Tc
+(Flush data)Tj
+0 -1.6905 Td
+0 Tc
+(Calculate)Tj
+5.3571 0 Td
+-0.0052 Tc
+( %FIN as #CT)Tj
+-5.3571 -1.6905 Td
+-0.0048 Tc
+(Ok message {Time for import is [\(%FIN-%START\)/60] minutes)Tj
+0 -1.6905 Td
+0 Tc
+(Calculate)Tj
+5.3571 0 Td
+-0.0051 Tc
+( %START as #CT)Tj
+ET
+
+endstream
+endobj
+18 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 19 0 R
+/BitsPerComponent 8
+/Length 317
+>>
+stream
+J3RF<3$]7K#D>EP:q/UcqYu@>@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?=!eho:R:1]QC_r:VYT26p,g)UBS7%H`D'UiSc-UFBSC)&dp7[Xjd<T_i!
+Kc[p(X[d/m)1@OG@'W;(esTNu^I>Y:-[.&qC8lEX>pNLPXn$%=^IRc1)\s(0L6l<<
+&U[V3k<,DJE`joi2]WR@AFfDPgs.^>aQ<!GfnMjCS^H^Yq@*WB;k)"s2Hr>@,"\uc
+CA,"bk2RJr`UGT%/2n5JUtbGcr2Bo?"4"YK3aFqI<X/SSJ,~>
+endstream
+endobj
+19 0 obj
+[ /Indexed /DeviceRGB 255 20 0 R ]
+endobj
+20 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 577
+>>
+stream
+J,g]_#S7%CJ:^&En72V&*5HGG'T@g!Ah<t3\R82%!o*eUGE_'lq$^^2IkQl3ns0-L
+^F=ZT8*BF<IV=5"-g$?_UOHo)+3LI[q4/*^6sn=\oLJikI_V?$&+p)(6%;^Le0">a
+qgN<e5M)+ljo'J>?@UR^n+j)is(kKc(\YlIZ8"Y6b%B-aNIKV>]U/+cK)D^b/MG;j
+o,1:9;)lG8-^^;iSl:B/TB10B4Kb$/Q.,5#g7B'a=2`9tEpOLS_hFH1EAIDb_Z_d(
+iFY#29ZAeBPYC638t=2CDOTUjq4/kEEPe2?-PNMMidGa88u3P"eK1VLV;(04r062d
+<N4:p2YlHX;:hFBl>u8S^3se>c6W-&S=]#TW!QBTS>aT)`4.43&p2!sBkkZD0WHU=
+mQ7U6ir,]IgUa/Yl:T'kWN&9cUq>olWhc[GMNY-KcN9-'XK*8*[&JmcRdi![Wg^N%
+.VaR$]S_#sX"90lU=$8D)c#%pBq%Yb47>i)rj\u/9[,rI\uQYsWj>Hl91lk8XKH<L
+\sC$L9ZX<:l^@Hk'EnM.KFeCb$TfRH]^UuXa8,i~>
+endstream
+endobj
+xref
+0 21
+0000000000 65535 f 
+0000000015 00000 n 
+0000000081 00000 n 
+0000000121 00000 n 
+0000000170 00000 n 
+0000000383 00000 n 
+0000000511 00000 n 
+0000001907 00000 n 
+0000002032 00000 n 
+0000002158 00000 n 
+0000002283 00000 n 
+0000002406 00000 n 
+0000002453 00000 n 
+0000004270 00000 n 
+0000004745 00000 n 
+0000004796 00000 n 
+0000005463 00000 n 
+0000005636 00000 n 
+0000006969 00000 n 
+0000007436 00000 n 
+0000007487 00000 n 
+trailer
+<<
+/Size 21
+/Root 3 0 R
+/Info 2 0 R
+>>
+startxref
+8154
+%%EOF

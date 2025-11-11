@@ -120,27 +120,18 @@ def build_outline_tree(pdf_reader):
 def create_folder_structure(outline_tree, base_output_dir, pdf_reader):
     """
     Create folder structure and split PDF based on outline
-    Only outputs leaf nodes with depth <= 3, or parent nodes at depth 3 if their children exceed depth 3
+    Outputs all nodes, but non-leaf nodes only contain pages not covered by children
+    Creates pseudo-sections for any gaps in page coverage
     """
     total_pages = len(pdf_reader.pages)
-    MAX_DEPTH = 3  # Maximum depth (0-indexed, so 0, 1, 2 = depths 1, 2, 3)
     
-    # First pass: determine which nodes are leaf nodes and which have deep children
+    # First pass: determine which nodes are leaf nodes
     has_children = set()
-    has_deep_children = set()  # Nodes that have children deeper than MAX_DEPTH
-    
     for i, item in enumerate(outline_tree):
         level = item['level']
-        # Check if this item has children
+        # Check if this item has children (next item has higher level)
         if i + 1 < len(outline_tree) and outline_tree[i + 1]['level'] > level:
             has_children.add(i)
-            # Check if any children exceed MAX_DEPTH
-            for j in range(i + 1, len(outline_tree)):
-                if outline_tree[j]['level'] <= level:
-                    break
-                if outline_tree[j]['level'] > MAX_DEPTH:
-                    has_deep_children.add(i)
-                    break
     
     # Build a list of sections with their page ranges
     sections = []
@@ -154,17 +145,7 @@ def create_folder_structure(outline_tree, base_output_dir, pdf_reader):
         if start_page is None:
             continue
         
-        # Determine if we should output this section
         is_leaf = i not in has_children
-        
-        # Should output if:
-        # 1. It's a leaf node at depth <= MAX_DEPTH
-        # 2. It's at depth MAX_DEPTH and has children deeper than MAX_DEPTH (to avoid going deeper)
-        should_output = False
-        if is_leaf and level <= MAX_DEPTH:
-            should_output = True
-        elif level == MAX_DEPTH and i in has_deep_children:
-            should_output = True
         
         # Find end page (start of next section at same or higher level)
         end_page = total_pages
@@ -180,19 +161,70 @@ def create_folder_structure(outline_tree, base_output_dir, pdf_reader):
         # Current folder
         current_path = os.path.join(*path_stack) if len(path_stack) > 1 else path_stack[0]
         
-        # Only add to sections if we should output it
-        if should_output:
+        if is_leaf:
+            # Leaf nodes get all their pages
             sections.append({
                 'title': title,
                 'path': current_path,
                 'start': start_page,
                 'end': end_page,
                 'level': level,
-                'is_leaf': is_leaf
+                'is_leaf': True,
+                'is_pseudo': False
             })
-        
-        # If there might be subsections and we're not at max depth, add this as a folder for children
-        if i in has_children and level < MAX_DEPTH:
+        else:
+            # Non-leaf nodes: collect page ranges NOT covered by direct children
+            # Find all direct children (next level down)
+            child_ranges = []
+            for j in range(i + 1, len(outline_tree)):
+                if outline_tree[j]['level'] <= level:
+                    break
+                if outline_tree[j]['level'] == level + 1 and outline_tree[j]['page'] is not None:
+                    child_start = outline_tree[j]['page']
+                    # Find child's end
+                    child_end = end_page
+                    for k in range(j + 1, len(outline_tree)):
+                        if outline_tree[k]['level'] <= level + 1 and outline_tree[k]['page'] is not None:
+                            child_end = outline_tree[k]['page']
+                            break
+                    child_ranges.append((child_start, child_end))
+            
+            # Sort child ranges
+            child_ranges.sort()
+            
+            # Find gaps and create sections
+            current_pos = start_page
+            section_counter = 0
+            
+            for child_start, child_end in child_ranges:
+                if current_pos < child_start:
+                    # There's a gap - create a pseudo-section for intro/overview content
+                    section_counter += 1
+                    sections.append({
+                        'title': f"_Introduction",
+                        'path': os.path.join(current_path, title),
+                        'start': current_pos,
+                        'end': child_start,
+                        'level': level + 1,
+                        'is_leaf': False,
+                        'is_pseudo': True
+                    })
+                current_pos = child_end
+            
+            # Check for trailing content after last child
+            if current_pos < end_page:
+                section_counter += 1
+                sections.append({
+                    'title': f"_Additional",
+                    'path': os.path.join(current_path, title),
+                    'start': current_pos,
+                    'end': end_page,
+                    'level': level + 1,
+                    'is_leaf': False,
+                    'is_pseudo': True
+                })
+            
+            # Add this folder to the path stack for children
             path_stack.append(title)
     
     return sections
@@ -240,10 +272,16 @@ def split_pdf(input_path, output_dir):
             
             # Add pages
             page_count = 0
+            skipped_pages = 0
             for page_num in range(section['start'], section['end']):
                 if page_num < total_pages:
-                    pdf_writer.add_page(pdf_reader.pages[page_num])
-                    page_count += 1
+                    try:
+                        pdf_writer.add_page(pdf_reader.pages[page_num])
+                        page_count += 1
+                    except Exception as e:
+                        # Skip pages that cause errors (corrupted or undefined objects)
+                        skipped_pages += 1
+                        print(f"    Warning: Skipped page {page_num + 1} due to error: {e}")
             
             # Write file
             if page_count > 0:
@@ -253,14 +291,16 @@ def split_pdf(input_path, output_dir):
                 indent = "  " * section['level']
                 rel_path = os.path.relpath(output_filename, output_dir)
                 leaf_marker = " [LEAF]" if section['is_leaf'] else ""
-                print(f"{indent}Created: {rel_path} ({page_count} pages){leaf_marker}")
+                pseudo_marker = " [PSEUDO]" if section['is_pseudo'] else ""
+                skip_note = f" ({skipped_pages} skipped)" if skipped_pages > 0 else ""
+                print(f"{indent}Created: {rel_path} ({page_count} pages{skip_note}){leaf_marker}{pseudo_marker}")
         
         print(f"\nComplete! Output files saved to: {output_dir}")
 
 def main():
     # Set up paths
-    input_pdf = r"c:\Users\grant\OneDrive\Desktop\docs\REF.PDF"
-    output_directory = r"c:\Users\grant\OneDrive\Desktop\docs\outline_sections"
+    input_pdf = r"C:\Users\grant\Desktop\DEV.PDF"
+    output_directory = r"c:\Users\grant\Desktop\OIDLLO\def-pdf"
     
     # Check if input file exists
     if not os.path.exists(input_pdf):

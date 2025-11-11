@@ -1,0 +1,338 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Type /Pages
+/Count 2
+/Kids [ 4 0 R 14 0 R ]
+>>
+endobj
+2 0 obj
+<<
+/Producer (PyPDF2)
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F4 5 0 R
+/F6 7 0 R
+/F20 8 0 R
+>>
+/ProcSet 9 0 R
+>>
+/Contents 10 0 R
+/Rotate 90
+/Thumb 11 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F4
+/BaseFont /Helvetica-Bold
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Type /Encoding
+/Differences [ 0 /grave /acute /circumflex /tilde /macron /breve /dotaccent /dieresis /ring /cedilla /hungarumlaut /ogonek /caron /dotlessi 39 /quotesingle 96 /grave 127 /bullet /bullet /bullet /quotesinglbase /florin /quotedblbase /ellipsis /dagger /daggerdbl /circumflex /perthousand /Scaron /guilsinglleft /OE /bullet /bullet /bullet /bullet /quoteleft /quoteright /quotedblleft /quotedblright /bullet /endash /emdash /tilde /trademark /scaron /guilsinglright /oe /bullet /bullet /Ydieresis /space 164 /currency 166 /brokenbar 168 /dieresis /copyright /ordfeminine 172 /logicalnot /hyphen /registered /macron /degree /plusminus /twosuperior /threesuperior /acute /mu 183 /periodcentered /cedilla /onesuperior /ordmasculine 188 /onequarter /onehalf /threequarters 192 /Agrave /Aacute /Acircumflex /Atilde /Adieresis /Aring /AE /Ccedilla /Egrave /Eacute /Ecircumflex /Edieresis /Igrave /Iacute /Icircumflex /Idieresis /Eth /Ntilde /Ograve /Oacute /Ocircumflex /Otilde /Odieresis /multiply /Oslash /Ugrave /Uacute /Ucircumflex /Udieresis /Yacute /Thorn /germandbls /agrave /aacute /acircumflex /atilde /adieresis /aring /ae /ccedilla /egrave /eacute /ecircumflex /edieresis /igrave /iacute /icircumflex /idieresis /eth /ntilde /ograve /oacute /ocircumflex /otilde /odieresis /divide /oslash /ugrave /uacute /ucircumflex /udieresis /yacute /thorn /ydieresis ]
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F6
+/BaseFont /Times-Roman
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+8 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F20
+/BaseFont /Courier
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+9 0 obj
+[ /PDF /Text /ImageB /ImageC ]
+endobj
+10 0 obj
+<<
+/Length 1860
+>>
+stream
+1 0 1 RG
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F6 1 Tf
+0 10.08 -10.08 0 66.115 99.485 Tm
+0.0021 Tc
+0 Tw
+(The two indexes NAME and TOWN are considered as suitable candidates for reading in the records.)Tj
+/F20 1 Tf
+0 -1.6429 Td
+-0.0051 Tc
+(Clear sort fields)Tj
+0 -1.6905 Td
+-0.005 Tc
+(Set search as calculation)Tj
+14.881 0 Td
+-0.0049 Tc
+( {\(NAME = 'Smith'\) & \(TOWN = 'London'\)})Tj
+-14.881 -1.6905 Td
+-0.0051 Tc
+(Clear main file)Tj
+0 -1.6905 Td
+-0.0052 Tc
+(Print report)Tj
+7.1429 0 Td
+-0.0052 Tc
+( \(Use search\))Tj
+/F6 1 Tf
+-7.1429 -1.8571 Td
+0.0021 Tc
+( The two indexes NAME and TOWN are considered as suitable candidates for reading in the records)Tj
+0 -1.1905 Td
+0.0027 Tc
+(depending on the relative numbers of records with \223Smith\224 and \223London\224.  The order of the records printed)Tj
+0 -1.1905 Td
+0.0017 Tc
+(is undefined and could be either TOWN or NAME order.)Tj
+0 -1.8095 Td
+0.0023 Tc
+(In the following examples, the optimizer is overridden by specifying an index in the Build list and Find)Tj
+0 -1.1905 Td
+0 Tc
+(commands:)Tj
+/F20 1 Tf
+0 -1.6429 Td
+-0.005 Tc
+(Build list from file)Tj
+11.9048 0 Td
+-0.005 Tc
+( on NAME {Use search})Tj
+-11.9048 -1.6905 Td
+-0.0049 Tc
+(; NAME is used whatever the search)Tj
+0 -1.6905 Td
+0 Tc
+(Find)Tj
+2.381 0 Td
+-0.0049 Tc
+( first on NAME {Use search,Use sort})Tj
+/F4 1 Tf
+0 16.08 -16.08 0 284.755 99.485 Tm
+0 Tc
+(Compound and Case-Insensitive Indexes)Tj
+/F6 1 Tf
+0 10.08 -10.08 0 304.435 99.485 Tm
+0.0006 Tc
+(Compound indexes are used by the optimizer whenever it seems most efficient.  For example, if there is a)Tj
+0 -1.1905 Td
+0.0006 Tc
+(compound index based on the concatenation of FIELD_A and FIELD_B, it is used in the following example)Tj
+0 -1.1905 Td
+0 Tc
+(to build the find table:)Tj
+ET
+
+endstream
+endobj
+11 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 12 0 R
+/BitsPerComponent 8
+/Length 350
+>>
+stream
+J3RF<3$]7K#D>EP:q/UcqYu@>@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?:?iVtg+:$5HCjR.FZTMOTH8X1&I7#AW*'WJc$D+9]:.MXq&8gQd):ocIa
+"^7m%Y>]/B\p]%>B!b+(<QXX*.:K\YDAO0jcKR-meur,th=f#*]3XKb*#5(R7CZ\Z
+=6o3Z_b/!WnF:<A:59_.k&X\<j\ICmN+_c#9cUc6V8-glH@8en0i$A(/:0L6dpmFB
+B/a&.k-%u<a6tum4sip$^SpRF]Y7uJ8XR2+[@5sE99I?^ann6(gjcB'n*,3\59>I#
+QA0^6?GC"[rrE~>
+endstream
+endobj
+12 0 obj
+[ /Indexed /DeviceRGB 255 13 0 R ]
+endobj
+13 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 577
+>>
+stream
+J,g]_#S7%CJ:^&En72V&*5HGG'T@g!Ah<t3\R82%!o*eUGE_'lq$^^2IkQl3ns0-L
+^F=ZT8*BF<IV=5"-g$?_UOHo)+3LI[q4/*^6sn=\oLJikI_V?$&+p)(6%;^Le0">a
+qgN<e5M)+ljo'J>?@UR^n+j)is(kKc(\YlIZ8"Y6b%B-aNIKV>]U/+cK)D^b/MG;j
+o,1:9;)lG8-^^;iSl:B/TB10B4Kb$/Q.,5#g7B'a=2`9tEpOLS_hFH1EAIDb_Z_d(
+iFY#29ZAeBPYC638t=2CDOTUjq4/kEEPe2?-PNMMidGa88u3P"eK1VLV;(04r062d
+<N4:p2YlHX;:hFBl>u8S^3se>c6W-&S=]#TW!QBTS>aT)`4.43&p2!sBkkZD0WHU=
+mQ7U6ir,]IgUa/Yl:T'kWN&9cUq>olWhc[GMNY-KcN9-'XK*8*[&JmcRdi![Wg^N%
+.VaR$]S_#sX"90lU=$8D)c#%pBq%Yb47>i)rj\u/9[,rI\uQYsWj>Hl91lk8XKH<L
+\sC$L9ZX<:l^@Hk'EnM.KFeCb$TfRH]^UuXa8,i~>
+endstream
+endobj
+14 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F6 7 0 R
+/F20 8 0 R
+>>
+/ProcSet 9 0 R
+>>
+/Contents 15 0 R
+/Rotate 90
+/Thumb 16 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+15 0 obj
+<<
+/Length 967
+>>
+stream
+1 0 1 RG
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F20 1 Tf
+0 10.08 -10.08 0 64.435 99.485 Tm
+-0.0051 Tc
+0 Tw
+(Set sort field)Tj
+8.3333 0 Td
+-0.005 Tc
+( FIELD_A \(Descending\))Tj
+-8.3333 -1.6905 Td
+-0.0051 Tc
+(Set sort field)Tj
+8.3333 0 Td
+-0.005 Tc
+( FIELD_B \(Descending\))Tj
+-8.3333 -1.6905 Td
+-0.005 Tc
+(Build list from file)Tj
+11.9048 0 Td
+-0.0052 Tc
+( \(Use sort\))Tj
+/F6 1 Tf
+-11.9048 -1.8571 Td
+0 Tc
+(If the sorts were not both descending, clearly the index would be of no use and a sorted find table would be)Tj
+0 -1.1905 Td
+(built in memory.)Tj
+0 -1.8095 Td
+(If there is a choice to be made between a case-sensitive and case-insensitive index, the case-sensitive one is)Tj
+0 -1.1905 Td
+0.0016 Tc
+(used.  If the only index for a field is case-insensitive and that field is chosen as the best index, any find table)Tj
+0 -1.1905 Td
+0 Tc
+(built will be in case-insensitive order.)Tj
+ET
+
+endstream
+endobj
+16 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 17 0 R
+/BitsPerComponent 8
+/Length 307
+>>
+stream
+J3RF<3$]7K#D>EP:q/UcqYu@>@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?=!eho:R:1]QC_r:VYT26p,g)UBS6CgMW'UiSc-UFBSC)&dp1+>u!9rej5
+4a)flU=a-[3q\BB(Tl8#2Od[Wfkm#.Cplt?d`lpFg#CT[KVnQnP2)uQ4=1jF,/_]E
+pmD%6)'-b-j#J*EUFS"?Aa9)jDJ(t%ccWTJ*?K]'SC?W.3IP48>E[Uup,L<g-YnLl
+i&<UNh8=SVhqGRtSfM$n:!hdkSA&VpSH=;V5Q~>
+endstream
+endobj
+17 0 obj
+[ /Indexed /DeviceRGB 255 18 0 R ]
+endobj
+18 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 577
+>>
+stream
+J,g]_#S7%CJ:^&En72V&*5HGG'T@g!Ah<t3\R82%!o*eUGE_'lq$^^2IkQl3ns0-L
+^F=ZT8*BF<IV=5"-g$?_UOHo)+3LI[q4/*^6sn=\oLJikI_V?$&+p)(6%;^Le0">a
+qgN<e5M)+ljo'J>?@UR^n+j)is(kKc(\YlIZ8"Y6b%B-aNIKV>]U/+cK)D^b/MG;j
+o,1:9;)lG8-^^;iSl:B/TB10B4Kb$/Q.,5#g7B'a=2`9tEpOLS_hFH1EAIDb_Z_d(
+iFY#29ZAeBPYC638t=2CDOTUjq4/kEEPe2?-PNMMidGa88u3P"eK1VLV;(04r062d
+<N4:p2YlHX;:hFBl>u8S^3se>c6W-&S=]#TW!QBTS>aT)`4.43&p2!sBkkZD0WHU=
+mQ7U6ir,]IgUa/Yl:T'kWN&9cUq>olWhc[GMNY-KcN9-'XK*8*[&JmcRdi![Wg^N%
+.VaR$]S_#sX"90lU=$8D)c#%pBq%Yb47>i)rj\u/9[,rI\uQYsWj>Hl91lk8XKH<L
+\sC$L9ZX<:l^@Hk'EnM.KFeCb$TfRH]^UuXa8,i~>
+endstream
+endobj
+xref
+0 19
+0000000000 65535 f 
+0000000015 00000 n 
+0000000081 00000 n 
+0000000121 00000 n 
+0000000170 00000 n 
+0000000360 00000 n 
+0000000488 00000 n 
+0000001884 00000 n 
+0000002009 00000 n 
+0000002131 00000 n 
+0000002177 00000 n 
+0000004090 00000 n 
+0000004590 00000 n 
+0000004641 00000 n 
+0000005308 00000 n 
+0000005489 00000 n 
+0000006508 00000 n 
+0000006965 00000 n 
+0000007016 00000 n 
+trailer
+<<
+/Size 19
+/Root 3 0 R
+/Info 2 0 R
+>>
+startxref
+7683
+%%EOF

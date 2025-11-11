@@ -1,0 +1,253 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
+>>
+endobj
+2 0 obj
+<<
+/Producer (PyPDF2)
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F4 5 0 R
+/F6 7 0 R
+/F8 8 0 R
+/F20 9 0 R
+>>
+/ProcSet 10 0 R
+>>
+/Contents 11 0 R
+/Rotate 90
+/Thumb 12 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F4
+/BaseFont /Helvetica-Bold
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Type /Encoding
+/Differences [ 0 /grave /acute /circumflex /tilde /macron /breve /dotaccent /dieresis /ring /cedilla /hungarumlaut /ogonek /caron /dotlessi 39 /quotesingle 96 /grave 127 /bullet /bullet /bullet /quotesinglbase /florin /quotedblbase /ellipsis /dagger /daggerdbl /circumflex /perthousand /Scaron /guilsinglleft /OE /bullet /bullet /bullet /bullet /quoteleft /quoteright /quotedblleft /quotedblright /bullet /endash /emdash /tilde /trademark /scaron /guilsinglright /oe /bullet /bullet /Ydieresis /space 164 /currency 166 /brokenbar 168 /dieresis /copyright /ordfeminine 172 /logicalnot /hyphen /registered /macron /degree /plusminus /twosuperior /threesuperior /acute /mu 183 /periodcentered /cedilla /onesuperior /ordmasculine 188 /onequarter /onehalf /threequarters 192 /Agrave /Aacute /Acircumflex /Atilde /Adieresis /Aring /AE /Ccedilla /Egrave /Eacute /Ecircumflex /Edieresis /Igrave /Iacute /Icircumflex /Idieresis /Eth /Ntilde /Ograve /Oacute /Ocircumflex /Otilde /Odieresis /multiply /Oslash /Ugrave /Uacute /Ucircumflex /Udieresis /Yacute /Thorn /germandbls /agrave /aacute /acircumflex /atilde /adieresis /aring /ae /ccedilla /egrave /eacute /ecircumflex /edieresis /igrave /iacute /icircumflex /idieresis /eth /ntilde /ograve /oacute /ocircumflex /otilde /odieresis /divide /oslash /ugrave /uacute /ucircumflex /udieresis /yacute /thorn /ydieresis ]
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F6
+/BaseFont /Times-Roman
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+8 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F8
+/BaseFont /Times-Italic
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+9 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F20
+/BaseFont /Courier
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+10 0 obj
+[ /PDF /Text /ImageB /ImageC ]
+endobj
+11 0 obj
+<<
+/Length 1629
+>>
+stream
+1 0 1 RG
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F4 1 Tf
+0 16.08 -16.08 0 71.875 99.485 Tm
+0 Tc
+0 Tw
+(Non-Standard Delimiters)Tj
+/F6 1 Tf
+0 10.08 -10.08 0 91.555 99.485 Tm
+0.0036 Tc
+(Importing fields that use delimiters other than tabs or new lines requires some rather inelegant procedure)Tj
+0 -1.1905 Td
+0.0016 Tc
+(design.  The key to the import side of the problem is to do an )Tj
+/F8 1 Tf
+24.7619 0 Td
+0.0018 Tc
+(Import field \(Single character\))Tj
+/F6 1 Tf
+12.3571 0 Td
+0 Tc
+( within a loop)Tj
+-37.119 -1.1905 Td
+0.0047 Tc
+(and add each character to a string until the delimiter is found.  This excerpt illustrates the problem:)Tj
+/F20 1 Tf
+0 -1.6429 Td
+0 Tc
+(Calculate)Tj
+5.3571 0 Td
+-0.0053 Tc
+( #S2 as '')Tj
+-5.3571 -1.6905 Td
+0 Tc
+(Calculate)Tj
+5.3571 0 Td
+( #12 as 9)Tj
+-5.3571 -1.6905 Td
+-0.0049 Tc
+(; This is the field delimiter)Tj
+0 -1.6905 Td
+0 Tc
+(Calculate)Tj
+5.3571 0 Td
+( #13 as 3)Tj
+-5.3571 -1.6905 Td
+-0.0049 Tc
+(; This is the record delimiter)Tj
+0 -1.6905 Td
+0 Tc
+(Repeat)Tj
+1.7857 -1.6905 Td
+-0.005 Tc
+(Import field from file)Tj
+13.0952 0 Td
+0 Tc
+( into #S1)Tj
+-11.3095 -1.0714 Td
+-0.005 Tc
+(\(Single character\))Tj
+-1.7857 -1.6905 Td
+-0.0052 Tc
+(If flag true)Tj
+1.7857 -1.6905 Td
+-0.0051 Tc
+(If #S1=chr\(#12\))Tj
+1.7857 -1.6905 Td
+-0.0051 Tc
+(Call procedure)Tj
+8.3333 0 Td
+-0.0051 Tc
+( 26 {Got a field})Tj
+-10.119 -1.6905 Td
+0 Tc
+(Else)Tj
+2.381 0 Td
+-0.0051 Tc
+( if #S1=chr\(#13\))Tj
+-0.5952 -1.6905 Td
+-0.0051 Tc
+(Call procedure)Tj
+8.3333 0 Td
+-0.0051 Tc
+( 27 {Got record})Tj
+ET
+
+endstream
+endobj
+12 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 13 0 R
+/BitsPerComponent 8
+/Length 322
+>>
+stream
+J3RF<3$]7K#D>EP:q/UcqYu@>@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?:?iVtg+:$5HCjN9>:T29"h$5F=&7#=)V<4ZX!SPQ1`C%7'L)N.Ur:hp_i
+`@AE(YZL0j],c4>B<Od?Fd\5lHZ->gmP`5DRdFCkg93ALFRK*HRpP4o.M^OPBYmCs
+1[A@":QCiQEY7Z(:?@e-j`;+qrSG_K_Ig-!W7AdUU=$pM\a(S<;5oB:0Gj\a)dfhc
+mP4U@hXWn?fPi]1/O'"s`6Ij/*3?V*?,kdo17]i[1Tf9qG$o7`#Q~>
+endstream
+endobj
+13 0 obj
+[ /Indexed /DeviceRGB 255 14 0 R ]
+endobj
+14 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 577
+>>
+stream
+J,g]_#S7%CJ:^&En72V&*5HGG'T@g!Ah<t3\R82%!o*eUGE_'lq$^^2IkQl3ns0-L
+^F=ZT8*BF<IV=5"-g$?_UOHo)+3LI[q4/*^6sn=\oLJikI_V?$&+p)(6%;^Le0">a
+qgN<e5M)+ljo'J>?@UR^n+j)is(kKc(\YlIZ8"Y6b%B-aNIKV>]U/+cK)D^b/MG;j
+o,1:9;)lG8-^^;iSl:B/TB10B4Kb$/Q.,5#g7B'a=2`9tEpOLS_hFH1EAIDb_Z_d(
+iFY#29ZAeBPYC638t=2CDOTUjq4/kEEPe2?-PNMMidGa88u3P"eK1VLV;(04r062d
+<N4:p2YlHX;:hFBl>u8S^3se>c6W-&S=]#TW!QBTS>aT)`4.43&p2!sBkkZD0WHU=
+mQ7U6ir,]IgUa/Yl:T'kWN&9cUq>olWhc[GMNY-KcN9-'XK*8*[&JmcRdi![Wg^N%
+.VaR$]S_#sX"90lU=$8D)c#%pBq%Yb47>i)rj\u/9[,rI\uQYsWj>Hl91lk8XKH<L
+\sC$L9ZX<:l^@Hk'EnM.KFeCb$TfRH]^UuXa8,i~>
+endstream
+endobj
+xref
+0 15
+0000000000 65535 f 
+0000000015 00000 n 
+0000000074 00000 n 
+0000000114 00000 n 
+0000000163 00000 n 
+0000000364 00000 n 
+0000000492 00000 n 
+0000001888 00000 n 
+0000002013 00000 n 
+0000002139 00000 n 
+0000002261 00000 n 
+0000002308 00000 n 
+0000003990 00000 n 
+0000004462 00000 n 
+0000004513 00000 n 
+trailer
+<<
+/Size 15
+/Root 3 0 R
+/Info 2 0 R
+>>
+startxref
+5180
+%%EOF

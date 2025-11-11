@@ -1,0 +1,416 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Type /Pages
+/Count 2
+/Kids [ 4 0 R 15 0 R ]
+>>
+endobj
+2 0 obj
+<<
+/Producer (PyPDF2)
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F4 5 0 R
+/F6 7 0 R
+/F8 8 0 R
+/F11 9 0 R
+>>
+/ProcSet 10 0 R
+>>
+/Contents 11 0 R
+/Rotate 90
+/Thumb 12 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F4
+/BaseFont /Helvetica-Bold
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Type /Encoding
+/Differences [ 0 /grave /acute /circumflex /tilde /macron /breve /dotaccent /dieresis /ring /cedilla /hungarumlaut /ogonek /caron /dotlessi 39 /quotesingle 96 /grave 127 /bullet /bullet /bullet /quotesinglbase /florin /quotedblbase /ellipsis /dagger /daggerdbl /circumflex /perthousand /Scaron /guilsinglleft /OE /bullet /bullet /bullet /bullet /quoteleft /quoteright /quotedblleft /quotedblright /bullet /endash /emdash /tilde /trademark /scaron /guilsinglright /oe /bullet /bullet /Ydieresis /space 164 /currency 166 /brokenbar 168 /dieresis /copyright /ordfeminine 172 /logicalnot /hyphen /registered /macron /degree /plusminus /twosuperior /threesuperior /acute /mu 183 /periodcentered /cedilla /onesuperior /ordmasculine 188 /onequarter /onehalf /threequarters 192 /Agrave /Aacute /Acircumflex /Atilde /Adieresis /Aring /AE /Ccedilla /Egrave /Eacute /Ecircumflex /Edieresis /Igrave /Iacute /Icircumflex /Idieresis /Eth /Ntilde /Ograve /Oacute /Ocircumflex /Otilde /Odieresis /multiply /Oslash /Ugrave /Uacute /Ucircumflex /Udieresis /Yacute /Thorn /germandbls /agrave /aacute /acircumflex /atilde /adieresis /aring /ae /ccedilla /egrave /eacute /ecircumflex /edieresis /igrave /iacute /icircumflex /idieresis /eth /ntilde /ograve /oacute /ocircumflex /otilde /odieresis /divide /oslash /ugrave /uacute /ucircumflex /udieresis /yacute /thorn /ydieresis ]
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F6
+/BaseFont /Times-Roman
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+8 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F8
+/BaseFont /Times-Italic
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+9 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F11
+/BaseFont /Times-Bold
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+10 0 obj
+[ /PDF /Text /ImageB /ImageC ]
+endobj
+11 0 obj
+<<
+/Length 3241
+>>
+stream
+1 0 1 RG
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F6 1 Tf
+0 10.08 -10.08 0 66.115 99.485 Tm
+0 Tc
+0 Tw
+(When you make a change to a file format and close the design window, Omnis automatically checks to see)Tj
+0 -1.2143 Td
+0.0039 Tc
+(if reorganization is necessary.  There is also an option in the )Tj
+/F11 1 Tf
+24.5476 0 Td
+0 Tc
+(Modify File format)Tj
+/F6 1 Tf
+8.1429 0 Td
+0.006 Tc
+( menu to initiate the)Tj
+-32.6905 -1.1905 Td
+0.0035 Tc
+(check.   Reorganization is not required if you change the length of a character or national field, or the)Tj
+0 -1.1905 Td
+0.001 Tc
+(number of decimal places in a number field, or if you add a field.)Tj
+0 -1.8333 Td
+0 Tc
+(The )Tj
+/F11 1 Tf
+1.8333 0 Td
+(Check Data File)Tj
+/F6 1 Tf
+6.9286 0 Td
+0.0018 Tc
+( option, available from the )Tj
+/F11 1 Tf
+10.881 0 Td
+0 Tc
+(Data File Tools)Tj
+/F6 1 Tf
+6.4762 0 Td
+0.0053 Tc
+( submenu in the )Tj
+/F11 1 Tf
+6.6905 0 Td
+0 Tc
+(Utilities)Tj
+/F6 1 Tf
+3.3571 0 Td
+-0.003 Tc
+( menu, allows you)Tj
+-36.1667 -1.1905 Td
+0.0008 Tc
+(to check all the file formats at once.  Selecting this option opens the Check data file dialog \(see below\).)Tj
+0 -1.8333 Td
+0 Tc
+(You can turn off the )Tj
+/F11 1 Tf
+8.4048 0 Td
+-0.0034 Tc
+(Prompt For Reorganize)Tj
+/F6 1 Tf
+10.0952 0 Td
+0 Tc
+( option by using the )Tj
+/F11 1 Tf
+8.2143 0 Td
+(File>>Omnis Preferences>>Options)Tj
+/F6 1 Tf
+-26.7143 -1.1905 Td
+0.0053 Tc
+(menu item.)Tj
+/F4 1 Tf
+0 18 -18 0 194.035 57.005 Tm
+0.0024 Tc
+(Using Multiple Data Files)Tj
+/F6 1 Tf
+0 10.08 -10.08 0 214.195 99.485 Tm
+0.0033 Tc
+(It is possible to open more than one data file at the same time.  A file format in a library can have more than)Tj
+0 -1.1905 Td
+0 Tc
+(one current record buffer \(CRB\) associated with it.)Tj
+0 -1.8095 Td
+0.0066 Tc
+(At any instant, there is a )Tj
+/F8 1 Tf
+10.1429 0 Td
+0.0049 Tc
+(current data file,)Tj
+/F6 1 Tf
+6.8333 0 Td
+0.0045 Tc
+( and all operations that involve data use that data file.  When)Tj
+-16.9762 -1.1905 Td
+0.0017 Tc
+(another data file opens, that file becomes the current file.  To deal with the situation where you have more)Tj
+0 -1.1905 Td
+0.0009 Tc
+(than one CRB associated with a file format, the notation \223DATAFILE.FILENAME\224 refers to fields in one)Tj
+0 -1.1905 Td
+0.0014 Tc
+(or other of the CRBs.  You can specify the internal name for a data file as you open it using the procedure)Tj
+0 -1.1905 Td
+0 Tc
+(command )Tj
+/F8 1 Tf
+4.2143 0 Td
+0.0049 Tc
+(Open data file)Tj
+/F6 1 Tf
+5.7857 0 Td
+0.0019 Tc
+(.  The default is to remove the path and DOS extension from the physical file)Tj
+-10 -1.1905 Td
+0.006 Tc
+(name.  The command )Tj
+/F8 1 Tf
+9.0238 0 Td
+0.005 Tc
+(Set current data file)Tj
+/F6 1 Tf
+8.0714 0 Td
+0.0036 Tc
+( specifies a particular data file as the current data file.)Tj
+-17.0952 -1.8095 Td
+0 Tc
+(The )Tj
+/F8 1 Tf
+1.8333 0 Td
+(main file)Tj
+/F6 1 Tf
+3.5714 0 Td
+0.0013 Tc
+( is the only file into which you can insert or delete records.  You can have several open data)Tj
+-5.4048 -1.1905 Td
+0.0028 Tc
+(files but they share one main file.  The main file doesn\222t change when you change the current data file.  A)Tj
+ET
+
+endstream
+endobj
+12 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 13 0 R
+/BitsPerComponent 8
+/Length 376
+>>
+stream
+J3RF<3$]7K#D>EP:q/UcqYu@>@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?:?iVtg+:$5HCjR.FZTMO`JH)+=-8#0$s<4ZX!SP+phAlUh08gR97<bk[7
+N,!uPThoKHC8I4BA@#F@(7M)&_f)baDA5.6ZL):`dH:2'7IG/C^gHS4lm;B8Fh?Js
+e!s+X)g8]#j]#F>B-f7TflB*@-*IE)cf)5l4<BAs/C%Aj3iuZ-4f-S?2B+fDCL<@^
+DJudrhR5MTh/I./9?u!\[H$h"Hqj7F(N[-/H5g`T$a![ko6K/kDYL]SlLk'\NCSI=
+k4AF*^8Wc4fcp14r\>".^[(7`qOsOrkP+n*TBHO~>
+endstream
+endobj
+13 0 obj
+[ /Indexed /DeviceRGB 255 14 0 R ]
+endobj
+14 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 571
+>>
+stream
+J,g]_#S7%CJ:^&En72V&*5HGG'T@g!Ah<t3\Ng]#gi<Q8NQ5N>oD*c_T9Cqhc1s0p
+9Ktb&bOZDF`BQ(abZjZV+T>.l:Wt49q?m4Rhk7aJ,PCuWRX_34l)XYrI[^;6O5'7U
+g&AFPXfq&-qV2"X5C^nZ-i6Mbd_E/um4jIib"X[b;lc4`Q.Wj$P*b86q,)TC?^F?g
+10Lae90'm]A<LaKT`6F7@3lVH7&$*!PuKG8Whp\7=I%e*Q0]3j`J0[]V768CZNVtk
+@AVA.I$S1tT[Y;'gK_o<N6>mWHX6QpCGhU2-F:<pek[UUc01E!]cu,gVISbpR[$3\
+<jkb=;I60e_,-]U/X*e98o#]]<$[e\AG/d@-H[7$YH=f+rgU,c_Gm`tlk4u>].VRR
+pHJsG0^U9G,)i`SMGf=r.*ghJW@5opgnQAngUa+.$PL7N/BUR]V*"!`Uno\:Eg31B
+:C<J`WbVsuV_eg05ghO7_I1`g0&t1N5>DiedB`8qW2W4c;Pqki1:jG<Wlp!mXX-b2
+9e`Tj,2dm@"T^kd+Tqj/OJE0Y3BO$Lq>p~>
+endstream
+endobj
+15 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F6 7 0 R
+/F8 8 0 R
+>>
+/ProcSet 10 0 R
+>>
+/Contents 16 0 R
+/Rotate 90
+/Thumb 17 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+16 0 obj
+<<
+/Length 833
+>>
+stream
+1 0 1 RG
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F8 1 Tf
+0 10.08 -10.08 0 66.115 99.485 Tm
+0.006 Tc
+0 Tw
+(Set main file)Tj
+/F6 1 Tf
+5.0714 0 Td
+0.0017 Tc
+( command uses the current data file by default.  This behavior is known as \223Floating default)Tj
+-5.0714 -1.1905 Td
+0.0019 Tc
+(data file\224 and means that any references to a file format or its fields use the current data file unless you)Tj
+0 -1.1905 Td
+-0.0023 Tc
+(specify otherwise.  To reverse the )Tj
+/F8 1 Tf
+13.6667 0 Td
+0.0061 Tc
+(Set default data file)Tj
+/F6 1 Tf
+7.9286 0 Td
+0.0032 Tc
+( command, you run the command )Tj
+/F8 1 Tf
+13.7857 0 Td
+0.0034 Tc
+(Floating default)Tj
+-35.381 -1.1905 Td
+0.0064 Tc
+(data file)Tj
+/F6 1 Tf
+3.3571 0 Td
+0 Tc
+(.  See the Omnis Reference for details.)Tj
+ET
+
+endstream
+endobj
+17 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 18 0 R
+/BitsPerComponent 8
+/Length 289
+>>
+stream
+J3RF<3$]7K#D>EP:q/UcqYu@>@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?:?iVtg+:$5HCjR.FZTMO`JH)+=-8#0$s<4ZX!SP+phAlUh08gR97<bk\B
+,\hs=T2dDM.j^5!B8KWj'h_Q0ASnnLmM?aXcKQgj?06@3-0G"N^Y:G"48'.GKu6l0
+2_84G&WN)e0,Z=4;YQK?j7<omh?,h^c"8dmD&uVKP1/JL38Imo>D^tj[Q$FA#A\hD
+h`!Krh;0$ai,Ep;2uEd~>
+endstream
+endobj
+18 0 obj
+[ /Indexed /DeviceRGB 255 19 0 R ]
+endobj
+19 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 571
+>>
+stream
+J,g]_#S7%CJ:^&En72V&*5HGG'T@g!Ah<t3\Ng]#gi<Q8NQ5N>oD*c_T9Cqhc1s0p
+9Ktb&bOZDF`BQ(abZjZV+T>.l:Wt49q?m4Rhk7aJ,PCuWRX_34l)XYrI[^;6O5'7U
+g&AFPXfq&-qV2"X5C^nZ-i6Mbd_E/um4jIib"X[b;lc4`Q.Wj$P*b86q,)TC?^F?g
+10Lae90'm]A<LaKT`6F7@3lVH7&$*!PuKG8Whp\7=I%e*Q0]3j`J0[]V768CZNVtk
+@AVA.I$S1tT[Y;'gK_o<N6>mWHX6QpCGhU2-F:<pek[UUc01E!]cu,gVISbpR[$3\
+<jkb=;I60e_,-]U/X*e98o#]]<$[e\AG/d@-H[7$YH=f+rgU,c_Gm`tlk4u>].VRR
+pHJsG0^U9G,)i`SMGf=r.*ghJW@5opgnQAngUa+.$PL7N/BUR]V*"!`Uno\:Eg31B
+:C<J`WbVsuV_eg05ghO7_I1`g0&t1N5>DiedB`8qW2W4c;Pqki1:jG<Wlp!mXX-b2
+9e`Tj,2dm@"T^kd+Tqj/OJE0Y3BO$Lq>p~>
+endstream
+endobj
+xref
+0 20
+0000000000 65535 f 
+0000000015 00000 n 
+0000000081 00000 n 
+0000000121 00000 n 
+0000000170 00000 n 
+0000000371 00000 n 
+0000000499 00000 n 
+0000001895 00000 n 
+0000002020 00000 n 
+0000002146 00000 n 
+0000002271 00000 n 
+0000002318 00000 n 
+0000005612 00000 n 
+0000006138 00000 n 
+0000006189 00000 n 
+0000006850 00000 n 
+0000007031 00000 n 
+0000007916 00000 n 
+0000008355 00000 n 
+0000008406 00000 n 
+trailer
+<<
+/Size 20
+/Root 3 0 R
+/Info 2 0 R
+>>
+startxref
+9067
+%%EOF

@@ -1,0 +1,250 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
+>>
+endobj
+2 0 obj
+<<
+/Producer (PyPDF2)
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F4 5 0 R
+/F6 7 0 R
+/F8 8 0 R
+/F20 9 0 R
+>>
+/ProcSet 10 0 R
+>>
+/Contents 11 0 R
+/Rotate 90
+/Thumb 12 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F4
+/BaseFont /Helvetica-Bold
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Type /Encoding
+/Differences [ 0 /grave /acute /circumflex /tilde /macron /breve /dotaccent /dieresis /ring /cedilla /hungarumlaut /ogonek /caron /dotlessi 39 /quotesingle 96 /grave 127 /bullet /bullet /bullet /quotesinglbase /florin /quotedblbase /ellipsis /dagger /daggerdbl /circumflex /perthousand /Scaron /guilsinglleft /OE /bullet /bullet /bullet /bullet /quoteleft /quoteright /quotedblleft /quotedblright /bullet /endash /emdash /tilde /trademark /scaron /guilsinglright /oe /bullet /bullet /Ydieresis /space 164 /currency 166 /brokenbar 168 /dieresis /copyright /ordfeminine 172 /logicalnot /hyphen /registered /macron /degree /plusminus /twosuperior /threesuperior /acute /mu 183 /periodcentered /cedilla /onesuperior /ordmasculine 188 /onequarter /onehalf /threequarters 192 /Agrave /Aacute /Acircumflex /Atilde /Adieresis /Aring /AE /Ccedilla /Egrave /Eacute /Ecircumflex /Edieresis /Igrave /Iacute /Icircumflex /Idieresis /Eth /Ntilde /Ograve /Oacute /Ocircumflex /Otilde /Odieresis /multiply /Oslash /Ugrave /Uacute /Ucircumflex /Udieresis /Yacute /Thorn /germandbls /agrave /aacute /acircumflex /atilde /adieresis /aring /ae /ccedilla /egrave /eacute /ecircumflex /edieresis /igrave /iacute /icircumflex /idieresis /eth /ntilde /ograve /oacute /ocircumflex /otilde /odieresis /divide /oslash /ugrave /uacute /ucircumflex /udieresis /yacute /thorn /ydieresis ]
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F6
+/BaseFont /Times-Roman
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+8 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F8
+/BaseFont /Times-Italic
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+9 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F20
+/BaseFont /Courier
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+10 0 obj
+[ /PDF /Text /ImageB /ImageC ]
+endobj
+11 0 obj
+<<
+/Length 1755
+>>
+stream
+1 0 1 RG
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F20 1 Tf
+0 10.08 -10.08 0 64.435 135.485 Tm
+0 Tc
+0 Tw
+(Else)Tj
+1.7857 -1.6905 Td
+(Calculate)Tj
+5.3571 0 Td
+-0.005 Tc
+( #S2 as con\(#S2,#S1\))Tj
+-7.1429 -1.6905 Td
+0 Tc
+(End If)Tj
+-1.7857 -1.6905 Td
+(End If)Tj
+-1.7857 -1.6905 Td
+-0.0051 Tc
+(Until flag false)Tj
+/F4 1 Tf
+0 16.08 -16.08 0 159.955 99.485 Tm
+0 Tc
+(Language Independent Libraries)Tj
+/F6 1 Tf
+0 10.08 -10.08 0 179.635 99.485 Tm
+0.0007 Tc
+(If you design your library for use with a different language version of Omnis, watch out for the fact that the)Tj
+0 -1.1905 Td
+0.002 Tc
+(names of the export formats can be translated in Omnis even though your library is expecting to use the)Tj
+0 -1.1905 Td
+0.0033 Tc
+(English names.  The solution to the problem is to use the command )Tj
+/F8 1 Tf
+27.381 0 Td
+0.0039 Tc
+(Build export format list)Tj
+/F6 1 Tf
+9.4524 0 Td
+0.0031 Tc
+( to create a list)Tj
+-36.8333 -1.1905 Td
+0.0012 Tc
+(of available formats and to use a number between 1 and #LN to select the appropriate format, e.g.)Tj
+/F20 1 Tf
+0 -1.6429 Td
+-0.0049 Tc
+(; This is language dependent)Tj
+0 -1.6905 Td
+-0.0051 Tc
+(Set export format)Tj
+10.119 0 Td
+-0.005 Tc
+( {Delimited \(tabs\)})Tj
+-10.119 -1.6905 Td
+(; this is universal)Tj
+0 -1.6905 Td
+-0.0051 Tc
+(Set current list)Tj
+9.5238 0 Td
+-0.0052 Tc
+( LOCAL_LIST)Tj
+-9.5238 -1.6905 Td
+-0.005 Tc
+(Build export format list \()Tj
+15.4762 0 Td
+-0.0053 Tc
+(Clear list)Tj
+5.9524 0 Td
+0 Tc
+(\))Tj
+-21.4286 -1.6905 Td
+-0.0051 Tc
+(Set export format)Tj
+10.119 0 Td
+-0.005 Tc
+( {[LOCAL_LIST\(1,6\)]})Tj
+-10.119 -1.6905 Td
+-0.0049 Tc
+(; Line 6 is tab delimited in all language versions)Tj
+ET
+
+endstream
+endobj
+12 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 13 0 R
+/BitsPerComponent 8
+/Length 332
+>>
+stream
+J3RF<3$]7K#D>EP:q/UcqYu@>@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?=!eho:R:1]S)`:a-nHr&qT$5Ebt3g`eo;)uR(ND#G`C(k?H;Me>8<GN6D
+e3]d7T@W$[gD$[0AXUPO(;".dh/&Wbm1l+];Un71hJX4A/bY$N]jI`0\@oWdLW!Y7
+d<h/05@)6=E`e93hZ\DCAhZ68'R(LVcY+Xcr=ia5V2K'\&PZ</-*>ci[PFD.a(qj!
+AFT6)^9;Uh\*l4uRWejb0&GkR3aQ-NS"Ss)\i3rdc`:aFfm>V*B6V&Hn3Gn#&-~>
+endstream
+endobj
+13 0 obj
+[ /Indexed /DeviceRGB 255 14 0 R ]
+endobj
+14 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 577
+>>
+stream
+J,g]_#S7%CJ:^&En72V&*5HGG'T@g!Ah<t3\R82%!o*eUGE_'lq$^^2IkQl3ns0-L
+^F=ZT8*BF<IV=5"-g$?_UOHo)+3LI[q4/*^6sn=\oLJikI_V?$&+p)(6%;^Le0">a
+qgN<e5M)+ljo'J>?@UR^n+j)is(kKc(\YlIZ8"Y6b%B-aNIKV>]U/+cK)D^b/MG;j
+o,1:9;)lG8-^^;iSl:B/TB10B4Kb$/Q.,5#g7B'a=2`9tEpOLS_hFH1EAIDb_Z_d(
+iFY#29ZAeBPYC638t=2CDOTUjq4/kEEPe2?-PNMMidGa88u3P"eK1VLV;(04r062d
+<N4:p2YlHX;:hFBl>u8S^3se>c6W-&S=]#TW!QBTS>aT)`4.43&p2!sBkkZD0WHU=
+mQ7U6ir,]IgUa/Yl:T'kWN&9cUq>olWhc[GMNY-KcN9-'XK*8*[&JmcRdi![Wg^N%
+.VaR$]S_#sX"90lU=$8D)c#%pBq%Yb47>i)rj\u/9[,rI\uQYsWj>Hl91lk8XKH<L
+\sC$L9ZX<:l^@Hk'EnM.KFeCb$TfRH]^UuXa8,i~>
+endstream
+endobj
+xref
+0 15
+0000000000 65535 f 
+0000000015 00000 n 
+0000000074 00000 n 
+0000000114 00000 n 
+0000000163 00000 n 
+0000000364 00000 n 
+0000000492 00000 n 
+0000001888 00000 n 
+0000002013 00000 n 
+0000002139 00000 n 
+0000002261 00000 n 
+0000002308 00000 n 
+0000004116 00000 n 
+0000004598 00000 n 
+0000004649 00000 n 
+trailer
+<<
+/Size 15
+/Root 3 0 R
+/Info 2 0 R
+>>
+startxref
+5316
+%%EOF

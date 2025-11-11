@@ -1,0 +1,339 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Type /Pages
+/Count 2
+/Kids [ 4 0 R 14 0 R ]
+>>
+endobj
+2 0 obj
+<<
+/Producer (PyPDF2)
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F4 5 0 R
+/F6 7 0 R
+/F8 8 0 R
+>>
+/ProcSet 9 0 R
+>>
+/Contents 10 0 R
+/Rotate 90
+/Thumb 11 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F4
+/BaseFont /Helvetica-Bold
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Type /Encoding
+/Differences [ 0 /grave /acute /circumflex /tilde /macron /breve /dotaccent /dieresis /ring /cedilla /hungarumlaut /ogonek /caron /dotlessi 39 /quotesingle 96 /grave 127 /bullet /bullet /bullet /quotesinglbase /florin /quotedblbase /ellipsis /dagger /daggerdbl /circumflex /perthousand /Scaron /guilsinglleft /OE /bullet /bullet /bullet /bullet /quoteleft /quoteright /quotedblleft /quotedblright /bullet /endash /emdash /tilde /trademark /scaron /guilsinglright /oe /bullet /bullet /Ydieresis /space 164 /currency 166 /brokenbar 168 /dieresis /copyright /ordfeminine 172 /logicalnot /hyphen /registered /macron /degree /plusminus /twosuperior /threesuperior /acute /mu 183 /periodcentered /cedilla /onesuperior /ordmasculine 188 /onequarter /onehalf /threequarters 192 /Agrave /Aacute /Acircumflex /Atilde /Adieresis /Aring /AE /Ccedilla /Egrave /Eacute /Ecircumflex /Edieresis /Igrave /Iacute /Icircumflex /Idieresis /Eth /Ntilde /Ograve /Oacute /Ocircumflex /Otilde /Odieresis /multiply /Oslash /Ugrave /Uacute /Ucircumflex /Udieresis /Yacute /Thorn /germandbls /agrave /aacute /acircumflex /atilde /adieresis /aring /ae /ccedilla /egrave /eacute /ecircumflex /edieresis /igrave /iacute /icircumflex /idieresis /eth /ntilde /ograve /oacute /ocircumflex /otilde /odieresis /divide /oslash /ugrave /uacute /ucircumflex /udieresis /yacute /thorn /ydieresis ]
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F6
+/BaseFont /Times-Roman
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+8 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F8
+/BaseFont /Times-Italic
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+9 0 obj
+[ /PDF /Text /ImageB /ImageC ]
+endobj
+10 0 obj
+<<
+/Length 1352
+>>
+stream
+1 0 1 RG
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F4 1 Tf
+0 12 -12 0 71.395 99.485 Tm
+0.0011 Tc
+0 Tw
+(Logical Validation and Integrity Constraints)Tj
+/F6 1 Tf
+0 10.08 -10.08 0 86.995 99.485 Tm
+0 Tc
+(Some requirements for data validity go beyond simple data type constraints.  The ANSI SQL extensions)Tj
+0 -1.1905 Td
+(give you the power of SQL expressions in expressing these rules, which SQL calls )Tj
+/F8 1 Tf
+33.2619 0 Td
+0.0029 Tc
+(integrity constraints)Tj
+/F6 1 Tf
+8.1429 0 Td
+0 Tc
+(.  If)Tj
+-41.4048 -1.1905 Td
+(your chosen database manager software implements SQL constraints, you can easily implement logical)Tj
+0 -1.1905 Td
+0.0035 Tc
+(constraints in the database.  This is preferable to the alternative, which is to code the constraints into)Tj
+0 -1.1905 Td
+0.0009 Tc
+(application template procedures.  You can either code the SQL expressions into your application, or you can)Tj
+0 -1.1905 Td
+0.0011 Tc
+(use native Omnis expressions to validate the data you bring over from the server.)Tj
+0 -1.8095 Td
+0 Tc
+(For example, in the F_BOOKINGS table, the B_CUST_ID field must refer to the F_CUSTOMERS)Tj
+0 -1.1905 Td
+(C_CODE field, the primary key of that table.  Also, the B_TOT_PRICE field must be \(as a policy matter\))Tj
+0 -1.1905 Td
+(between $50 and $5,000.)Tj
+ET
+
+endstream
+endobj
+11 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 12 0 R
+/BitsPerComponent 8
+/Length 320
+>>
+stream
+J3RF<3$]7K#D>EP:q/UcqYu@>@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?:?iVtg+:$5HCjR.FOLs7=^35#ZU7u:*B'T,j^HV^85.TIC_k)2m6;JS/$
+CdISuYZP^B4!g3;@Z=H)eQZT[h//e'/QK?(WkUL)fImnrc1^s_^!<H54/B%BDo>m4
+n_>H-#EGZND"i=1>8rikjsYM&e9a3H[-/hsr=r[4/^eA$>-'Wf<N4S@[PL(:QXR/R
+laJq"hQ)"$hs#AH/foY'S`AkC3K@EIRulgn\i<f)=0:*@5i;&B~>
+endstream
+endobj
+12 0 obj
+[ /Indexed /DeviceRGB 255 13 0 R ]
+endobj
+13 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 570
+>>
+stream
+J,g]_#S7%CJ:^&En72V&*5HGG'T@g!Ah<t6`ZO`,'PmdgNQ0<+nbR]*^QLP:O80pr
+r]`'Zcgp`+]mh\RbMVmd/AXP'T;Ul<q>5Vis.>A(o*SY"QCk"Wl#$9$rg#cebUY(;
+b'pY2XLILKqT/X80XID<l2*O@cJPtJa7h@eP%-\Q<im#AL">Q70?K.CK)DR^/<XBd
+F$'kkDhX>!jHqANr_5_qaf*j;2(Io?VdO'N/1dNt.D![&Ql/nV$S&GSm]t#:#$Gi\
+b9M&\*4f]GVb=(6R>*4.Q-a9SS*>mWB/QS\k;K<0Q:K;jd&GJt26(Faa%YXg$?Y.(
+C7Ed"I6#PuSN3rYV`&@Mc?F*&:@8msh9S.NW(AJ1Y,uF/lC+q.\koRgbR/lf]+3$(
+p:fcA0'oN/&r<_>8j\8r.$!#SW$mOtfV0l)e$u)"b6#>O/;cJ^UcZb/TVO1J@Z\-s
+%g%uhW[dl!VDIR\5gd!A\m3T/mb>nY^Ffkdd5')&Uo6_^6DDl)o"(YNWf(nnX<eB>
+9e`T*'&7o,"T^kd+Tqj+O/)<84HLg:#Q~>
+endstream
+endobj
+14 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F6 7 0 R
+/F20 15 0 R
+>>
+/ProcSet 9 0 R
+>>
+/Contents 16 0 R
+/Rotate 90
+/Thumb 17 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+15 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F20
+/BaseFont /Courier
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+16 0 obj
+<<
+/Length 1464
+>>
+stream
+1 0 1 RG
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F6 1 Tf
+0 10.08 -10.08 0 69.235 99.485 Tm
+0.0016 Tc
+0 Tw
+(In standard SQL, you can express these two constraints as follows in the CREATE TABLE statement that)Tj
+0 -1.1905 Td
+-0.0018 Tc
+(creates the F_BOOKINGS table:)Tj
+/F20 1 Tf
+0 -1.6429 Td
+-0.005 Tc
+(CREATE TABLE F_BOOKINGS \()Tj
+1.7857 -1.6905 Td
+-0.0051 Tc
+(B_DATE TIMESTAMP,)Tj
+0 -1.6905 Td
+-0.005 Tc
+(B_AG_ID VARCHAR\(4\) REF)Tj
+13.0952 0 Td
+-0.005 Tc
+(ERENCES F_AGENTS\(AG_ID\),)Tj
+-13.0952 -1.6905 Td
+-0.0049 Tc
+(B_TO_ID VARCHAR\(4\) REFERENCES F_TOURS\(TO_ID\),)Tj
+0 -1.6905 Td
+-0.0049 Tc
+(B_CUST_ID VARCHAR\(6\) REFERENCES F_CUSTOMERS\(C_CODE\),)Tj
+0 -1.6905 Td
+-0.0051 Tc
+(B_SIZE SMALLINT,)Tj
+0 -1.6905 Td
+-0.005 Tc
+(B_TOT_PRICE FLOAT\(2\))Tj
+1.7857 -1.6905 Td
+-0.0049 Tc
+(CHECK \(B_TOT_PRICE BETWEEN 50 and 5000\))Tj
+-1.7857 -1.6905 Td
+-0.0051 Tc
+(B_PAID SMALLINT)Tj
+0 -1.6905 Td
+-0.0049 Tc
+(PRIMARY KEY \(B_AG_ID, B_TO_ID, B_CUST_ID\))Tj
+/F6 1 Tf
+-1.7857 -1.8571 Td
+0.0005 Tc
+(Alternatively, you could code a procedure, rule, or trigger in ORACLE or SYBASE to enforce the constraint)Tj
+0 -1.1905 Td
+0.0048 Tc
+(with a simple expression, taking a real number as a parameter:)Tj
+/F20 1 Tf
+0 -1.6429 Td
+-0.0051 Tc
+(CheckPrice\(price\))Tj
+/F6 1 Tf
+0 -1.8571 Td
+0 Tc
+(Finally, you could code a simple Omnis procedure to correct the value up or down:)Tj
+ET
+
+endstream
+endobj
+17 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 18 0 R
+/BitsPerComponent 8
+/Length 334
+>>
+stream
+J3RF<3$]7K#D>EP:q/UcqYu@>@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?:?iVtg+:$5HCjR.FZTMO`JH)/TB)5>(,'8g&ORnK:!j7Je*<[1S#:hs'G
+7<6'SXAZ%k3OO=JB!5<P1b.=iI4hp2-+=_F6Cgf_?11j1[)V?NPi(l\4(Z-=J?*(Z
+Q`NSQs,E6'./<_)HRY5>Ab-Lmeo!(1cXX=@3:0(-VpoI'q)o_#eZ.8<G$@*fIp4DL
+D<;e:0'@/ef'E%"4f/I0^#R3o)EqJ_S"Ag*qDjS-=0%MMj?#?XhBEipn9B=W2uEd~>
+endstream
+endobj
+18 0 obj
+[ /Indexed /DeviceRGB 255 19 0 R ]
+endobj
+19 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 570
+>>
+stream
+J,g]_#S7%CJ:^&En72V&*5HGG'T@g!Ah<t6`ZO`,'PmdgNQ0<+nbR]*^QLP:O80pr
+r]`'Zcgp`+]mh\RbMVmd/AXP'T;Ul<q>5Vis.>A(o*SY"QCk"Wl#$9$rg#cebUY(;
+b'pY2XLILKqT/X80XID<l2*O@cJPtJa7h@eP%-\Q<im#AL">Q70?K.CK)DR^/<XBd
+F$'kkDhX>!jHqANr_5_qaf*j;2(Io?VdO'N/1dNt.D![&Ql/nV$S&GSm]t#:#$Gi\
+b9M&\*4f]GVb=(6R>*4.Q-a9SS*>mWB/QS\k;K<0Q:K;jd&GJt26(Faa%YXg$?Y.(
+C7Ed"I6#PuSN3rYV`&@Mc?F*&:@8msh9S.NW(AJ1Y,uF/lC+q.\koRgbR/lf]+3$(
+p:fcA0'oN/&r<_>8j\8r.$!#SW$mOtfV0l)e$u)"b6#>O/;cJ^UcZb/TVO1J@Z\-s
+%g%uhW[dl!VDIR\5gd!A\m3T/mb>nY^Ffkdd5')&Uo6_^6DDl)o"(YNWf(nnX<eB>
+9e`T*'&7o,"T^kd+Tqj+O/)<84HLg:#Q~>
+endstream
+endobj
+xref
+0 20
+0000000000 65535 f 
+0000000015 00000 n 
+0000000081 00000 n 
+0000000121 00000 n 
+0000000170 00000 n 
+0000000359 00000 n 
+0000000487 00000 n 
+0000001883 00000 n 
+0000002008 00000 n 
+0000002134 00000 n 
+0000002180 00000 n 
+0000003585 00000 n 
+0000004055 00000 n 
+0000004106 00000 n 
+0000004766 00000 n 
+0000004948 00000 n 
+0000005071 00000 n 
+0000006588 00000 n 
+0000007072 00000 n 
+0000007123 00000 n 
+trailer
+<<
+/Size 20
+/Root 3 0 R
+/Info 2 0 R
+>>
+startxref
+7783
+%%EOF

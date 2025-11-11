@@ -1,0 +1,436 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
+>>
+endobj
+2 0 obj
+<<
+/Producer (PyPDF2)
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F4 5 0 R
+/F6 7 0 R
+/F8 8 0 R
+/F11 9 0 R
+/F20 10 0 R
+>>
+/ProcSet 11 0 R
+>>
+/Contents 12 0 R
+/Rotate 90
+/Thumb 13 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F4
+/BaseFont /Helvetica-Bold
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Type /Encoding
+/Differences [ 0 /grave /acute /circumflex /tilde /macron /breve /dotaccent /dieresis /ring /cedilla /hungarumlaut /ogonek /caron /dotlessi 39 /quotesingle 96 /grave 127 /bullet /bullet /bullet /quotesinglbase /florin /quotedblbase /ellipsis /dagger /daggerdbl /circumflex /perthousand /Scaron /guilsinglleft /OE /bullet /bullet /bullet /bullet /quoteleft /quoteright /quotedblleft /quotedblright /bullet /endash /emdash /tilde /trademark /scaron /guilsinglright /oe /bullet /bullet /Ydieresis /space 164 /currency 166 /brokenbar 168 /dieresis /copyright /ordfeminine 172 /logicalnot /hyphen /registered /macron /degree /plusminus /twosuperior /threesuperior /acute /mu 183 /periodcentered /cedilla /onesuperior /ordmasculine 188 /onequarter /onehalf /threequarters 192 /Agrave /Aacute /Acircumflex /Atilde /Adieresis /Aring /AE /Ccedilla /Egrave /Eacute /Ecircumflex /Edieresis /Igrave /Iacute /Icircumflex /Idieresis /Eth /Ntilde /Ograve /Oacute /Ocircumflex /Otilde /Odieresis /multiply /Oslash /Ugrave /Uacute /Ucircumflex /Udieresis /Yacute /Thorn /germandbls /agrave /aacute /acircumflex /atilde /adieresis /aring /ae /ccedilla /egrave /eacute /ecircumflex /edieresis /igrave /iacute /icircumflex /idieresis /eth /ntilde /ograve /oacute /ocircumflex /otilde /odieresis /divide /oslash /ugrave /uacute /ucircumflex /udieresis /yacute /thorn /ydieresis ]
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F6
+/BaseFont /Times-Roman
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+8 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F8
+/BaseFont /Times-Italic
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+9 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F11
+/BaseFont /Times-Bold
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+10 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F20
+/BaseFont /Courier
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+11 0 obj
+[ /PDF /Text /ImageB /ImageC ]
+endobj
+12 0 obj
+<<
+/Length 4559
+>>
+stream
+1 0 1 RG
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F4 1 Tf
+0 16.08 -16.08 0 71.875 99.485 Tm
+0 Tc
+0 Tw
+(Describe results)Tj
+/F8 1 Tf
+0 10.08 -10.08 0 91.555 99.485 Tm
+(Describe results)Tj
+/F6 1 Tf
+6.5476 0 Td
+0.0041 Tc
+( builds an Omnis list of information similar to )Tj
+/F8 1 Tf
+18.8333 0 Td
+0 Tc
+(Describe table \(Columns\))Tj
+/F6 1 Tf
+10.3333 0 Td
+0.0052 Tc
+( for the current)Tj
+-35.7143 -1.1905 Td
+0.0029 Tc
+(select table.  It builds the list directly rather than requiring you to fetch the rows, since this is describing an)Tj
+0 -1.1905 Td
+0.0047 Tc
+(internal data structure, not a part of the server data dictionary.)Tj
+/F4 1 Tf
+0 16.08 -16.08 0 142.435 99.485 Tm
+0 Tc
+(Describe table \(Indexes\))Tj
+/F8 1 Tf
+0 10.08 -10.08 0 162.115 99.485 Tm
+0.0026 Tc
+(Describe table \(Indexes\) { tablename })Tj
+/F6 1 Tf
+15.6429 0 Td
+0.0013 Tc
+( creates a select table that lists the unique indexes for the specified)Tj
+-15.6429 -1.1905 Td
+0.0014 Tc
+(table.  Each row has the following columns:)Tj
+ET
+182.515 98.765 1.2 1.2 re
+f*
+182.515 98.765 1.2 1.2 re
+f*
+182.515 100.205 m
+182.515 162.605 l
+183.715 162.605 l
+183.715 100.205 l
+f*
+182.515 162.845 1.2 1.2 re
+f*
+182.515 164.285 1.2 253.2 re
+f*
+182.515 417.725 1.2 1.2 re
+f*
+182.515 417.725 1.2 1.2 re
+f*
+183.955 98.765 11.76 1.2 re
+f*
+183.955 162.845 11.76 0.48 re
+f*
+183.955 417.725 11.76 1.2 re
+f*
+1 1 0.898 rg
+183.955 100.205 m
+183.955 162.605 l
+195.715 162.605 l
+195.715 100.205 l
+f*
+BT
+0 g
+/F11 1 Tf
+0 10.08 -10.08 0 193.795 114.605 Tm
+-0.0176 Tc
+(Column)Tj
+ET
+1 1 0.898 rg
+183.955 163.565 11.76 253.92 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 193.795 168.605 Tm
+0 Tc
+(Meaning)Tj
+ET
+195.955 98.765 0.48 1.2 re
+f*
+195.955 100.205 m
+195.955 162.605 l
+196.435 162.605 l
+196.435 100.205 l
+f*
+195.955 162.845 0.48 0.48 re
+f*
+195.955 163.565 0.48 253.92 re
+f*
+195.955 417.725 0.48 1.2 re
+f*
+196.675 98.765 11.76 1.2 re
+f*
+196.675 162.845 11.76 0.48 re
+f*
+196.675 417.725 11.76 1.2 re
+f*
+1 1 0.898 rg
+196.675 100.205 m
+196.675 162.605 l
+208.435 162.605 l
+208.435 100.205 l
+f*
+BT
+0 g
+/F6 1 Tf
+0 10.08 -10.08 0 206.275 129.005 Tm
+(1)Tj
+ET
+1 1 0.898 rg
+196.675 163.565 11.76 253.92 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 206.275 168.605 Tm
+0.0024 Tc
+(the name of the indexed column)Tj
+ET
+208.675 98.765 0.48 1.2 re
+f*
+208.675 100.205 m
+208.675 162.605 l
+209.155 162.605 l
+209.155 100.205 l
+f*
+208.675 162.845 0.48 0.48 re
+f*
+208.675 163.565 0.48 253.92 re
+f*
+208.675 417.725 0.48 1.2 re
+f*
+209.395 98.765 11.76 1.2 re
+f*
+209.395 162.845 11.76 0.48 re
+f*
+209.395 417.725 11.76 1.2 re
+f*
+1 1 0.898 rg
+209.395 100.205 m
+209.395 162.605 l
+221.155 162.605 l
+221.155 100.205 l
+f*
+BT
+0 g
+0 10.08 -10.08 0 218.995 129.005 Tm
+0 Tc
+(2)Tj
+ET
+1 1 0.898 rg
+209.395 163.565 11.76 253.92 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 218.995 168.605 Tm
+0.0029 Tc
+(the name of the index used for the column \(in column 1\))Tj
+ET
+221.395 98.765 0.48 1.2 re
+f*
+221.395 100.205 m
+221.395 162.605 l
+221.875 162.605 l
+221.875 100.205 l
+f*
+221.395 162.845 0.48 0.48 re
+f*
+221.395 163.565 0.48 253.92 re
+f*
+221.395 417.725 0.48 1.2 re
+f*
+222.115 98.765 23.76 1.2 re
+f*
+246.115 98.765 1.2 1.2 re
+f*
+246.115 98.765 1.2 1.2 re
+f*
+246.115 100.205 m
+246.115 162.605 l
+247.315 162.605 l
+247.315 100.205 l
+f*
+222.115 162.845 23.76 0.48 re
+f*
+246.115 162.845 1.2 1.2 re
+f*
+246.115 164.285 1.2 253.2 re
+f*
+222.115 417.725 23.76 1.2 re
+f*
+246.115 417.725 1.2 1.2 re
+f*
+246.115 417.725 1.2 1.2 re
+f*
+1 1 0.898 rg
+222.115 100.205 m
+222.115 162.605 l
+233.875 162.605 l
+233.875 100.205 l
+f*
+BT
+0 g
+0 10.08 -10.08 0 231.715 129.005 Tm
+0 Tc
+(3)Tj
+ET
+1 1 0.898 rg
+234.115 100.205 m
+234.115 162.605 l
+245.875 162.605 l
+245.875 100.205 l
+f*
+222.115 163.565 11.76 253.92 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 231.715 168.605 Tm
+0.0017 Tc
+(the numeric position of the column within a composite)Tj
+ET
+1 1 0.898 rg
+234.115 163.565 11.76 253.92 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 243.715 168.605 Tm
+0 Tc
+(index \(defaults to 1 for non-composite indexes\))Tj
+-6.8571 -1.6429 Td
+0.002 Tc
+(You can obtain the list of non-unique indexes by adding the /N switch to the command:)Tj
+/F20 1 Tf
+0 -1.6429 Td
+-0.0051 Tc
+(Describe table)Tj
+8.3333 0 Td
+-0.005 Tc
+( \(Indexes\) {MyTable /N})Tj
+/F6 1 Tf
+-8.3333 -1.8571 Td
+0.0017 Tc
+(With the /A switch, you obtain a list of all indexes.  /U is the default:  unique indexes only.)Tj
+ET
+
+endstream
+endobj
+13 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 14 0 R
+/BitsPerComponent 8
+/Length 394
+>>
+stream
+J3RF<3$]7K#D>EP:q/UcqYu@>@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?:?iVtg+:$5GhPa6#HTLJ&9)C.q1&q!Sk<4ZX!SPQ1_UD/#+&uem(<T`n1
+9l@LKY?5L=C;lK-B!U!f2S/:M[:kl\mLlRJk3Y7C?11jajmIg?[T%-g/"Fm?$cHLo
+=M/6)*K%F:nbG;E59h#`^+i_.<`^FnX_5"Dm(?[]S'GY$3`rh_=*rS,B)2?_@n4#K
+CEg:Rm>l\/i(c3l%$oq5X5[MF>97E0FXP&Z,9.X=;h$p0iAs+3=#[h<]D"C.0%Z+H
+jmtsT*h&_,?gIGZ4u0m.cAhPRIO$"BfCSM350sDp!BqoB%0OEX8d9d<+9~>
+endstream
+endobj
+14 0 obj
+[ /Indexed /DeviceRGB 255 15 0 R ]
+endobj
+15 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 577
+>>
+stream
+J,g]_#S7%CJ:^&En72V&*5HGG'T@g!Ah<t3\R82%!o*eUGE_'lq$^^2IkQl3ns0-L
+^F=ZT8*BF<IV=5"-g$?_UOHo)+3LI[q4/*^6sn=\oLJikI_V?$&+p)(6%;^Le0">a
+qgN<e5M)+ljo'J>?@UR^n+j)is(kKc(\YlIZ8"Y6b%B-aNIKV>]U/+cK)D^b/MG;j
+o,1:9;)lG8-^^;iSl:B/TB10B4Kb$/Q.,5#g7B'a=2`9tEpOLS_hFH1EAIDb_Z_d(
+iFY#29ZAeBPYC638t=2CDOTUjq4/kEEPe2?-PNMMidGa88u3P"eK1VLV;(04r062d
+<N4:p2YlHX;:hFBl>u8S^3se>c6W-&S=]#TW!QBTS>aT)`4.43&p2!sBkkZD0WHU=
+mQ7U6ir,]IgUa/Yl:T'kWN&9cUq>olWhc[GMNY-KcN9-'XK*8*[&JmcRdi![Wg^N%
+.VaR$]S_#sX"90lU=$8D)c#%pBq%Yb47>i)rj\u/9[,rI\uQYsWj>Hl91lk8XKH<L
+\sC$L9ZX<:l^@Hk'EnM.KFeCb$TfRH]^UuXa8,i~>
+endstream
+endobj
+xref
+0 16
+0000000000 65535 f 
+0000000015 00000 n 
+0000000074 00000 n 
+0000000114 00000 n 
+0000000163 00000 n 
+0000000376 00000 n 
+0000000504 00000 n 
+0000001900 00000 n 
+0000002025 00000 n 
+0000002151 00000 n 
+0000002276 00000 n 
+0000002399 00000 n 
+0000002446 00000 n 
+0000007058 00000 n 
+0000007602 00000 n 
+0000007653 00000 n 
+trailer
+<<
+/Size 16
+/Root 3 0 R
+/Info 2 0 R
+>>
+startxref
+8320
+%%EOF

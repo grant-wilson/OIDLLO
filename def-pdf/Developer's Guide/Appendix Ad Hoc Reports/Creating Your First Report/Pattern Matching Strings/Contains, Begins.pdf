@@ -1,0 +1,391 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Type /Pages
+/Count 2
+/Kids [ 4 0 R 15 0 R ]
+>>
+endobj
+2 0 obj
+<<
+/Producer (PyPDF2)
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F4 5 0 R
+/F6 7 0 R
+/F11 8 0 R
+/F20 9 0 R
+>>
+/ProcSet 10 0 R
+>>
+/Contents 11 0 R
+/Rotate 90
+/Thumb 12 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F4
+/BaseFont /Helvetica-Bold
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Type /Encoding
+/Differences [ 0 /grave /acute /circumflex /tilde /macron /breve /dotaccent /dieresis /ring /cedilla /hungarumlaut /ogonek /caron /dotlessi 39 /quotesingle 96 /grave 127 /bullet /bullet /bullet /quotesinglbase /florin /quotedblbase /ellipsis /dagger /daggerdbl /circumflex /perthousand /Scaron /guilsinglleft /OE /bullet /bullet /bullet /bullet /quoteleft /quoteright /quotedblleft /quotedblright /bullet /endash /emdash /tilde /trademark /scaron /guilsinglright /oe /bullet /bullet /Ydieresis /space 164 /currency 166 /brokenbar 168 /dieresis /copyright /ordfeminine 172 /logicalnot /hyphen /registered /macron /degree /plusminus /twosuperior /threesuperior /acute /mu 183 /periodcentered /cedilla /onesuperior /ordmasculine 188 /onequarter /onehalf /threequarters 192 /Agrave /Aacute /Acircumflex /Atilde /Adieresis /Aring /AE /Ccedilla /Egrave /Eacute /Ecircumflex /Edieresis /Igrave /Iacute /Icircumflex /Idieresis /Eth /Ntilde /Ograve /Oacute /Ocircumflex /Otilde /Odieresis /multiply /Oslash /Ugrave /Uacute /Ucircumflex /Udieresis /Yacute /Thorn /germandbls /agrave /aacute /acircumflex /atilde /adieresis /aring /ae /ccedilla /egrave /eacute /ecircumflex /edieresis /igrave /iacute /icircumflex /idieresis /eth /ntilde /ograve /oacute /ocircumflex /otilde /odieresis /divide /oslash /ugrave /uacute /ucircumflex /udieresis /yacute /thorn /ydieresis ]
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F6
+/BaseFont /Times-Roman
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+8 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F11
+/BaseFont /Times-Bold
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+9 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F20
+/BaseFont /Courier
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+10 0 obj
+[ /PDF /Text /ImageB /ImageC ]
+endobj
+11 0 obj
+<<
+/Length 2181
+>>
+stream
+1 0 1 RG
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F4 1 Tf
+0 12 -12 0 68.275 99.485 Tm
+0 Tc
+0 Tw
+(Like Query)Tj
+/F6 1 Tf
+0 10.08 -10.08 0 84.115 99.485 Tm
+0.0019 Tc
+(For direct access to Omnis data or SQL, the )Tj
+/F11 1 Tf
+17.8571 0 Td
+0 Tc
+(Like)Tj
+/F6 1 Tf
+1.9762 0 Td
+0.0022 Tc
+( query uses a pattern matching system with wild card)Tj
+-19.8333 -1.1905 Td
+0.0037 Tc
+(characters \223_\224 and \223%.\224. The \223%\224 character matches any sequence of characters, including an empty string;)Tj
+0 -1.1905 Td
+0.0027 Tc
+(the \223_\224 matches any single character.  As with all the other query operators, you can enter these from the)Tj
+0 -1.1905 Td
+-0.0023 Tc
+(keyboard.  Here are some examples:)Tj
+/F20 1 Tf
+0 -1.6429 Td
+-0.005 Tc
+(SU_CODE like P%,like C%)Tj
+/F6 1 Tf
+0 -1.8571 Td
+0.0011 Tc
+(matches field values:  Prokofiev, Chopin, Crosse, Carulli.)Tj
+/F20 1 Tf
+0 -1.6429 Td
+-0.0051 Tc
+(SU_CODE like BAN_)Tj
+/F6 1 Tf
+0 -1.8571 Td
+-0.0015 Tc
+(matches field values BANK, BAND and BANE but not BANNER.)Tj
+0 -1.8095 Td
+0 Tc
+(When two or more of these types of comparisons are used in a field's query line, the connecting logic is)Tj
+0 -1.1905 Td
+0.0013 Tc
+(assumed to be OR; the first example is therefore interpreted as:)Tj
+/F20 1 Tf
+0 -1.6429 Td
+-0.0049 Tc
+(SU_CODE like P% OR SU_CODE like C%)Tj
+/F4 1 Tf
+0 12 -12 0 258.355 99.485 Tm
+0 Tc
+(Contains, Begins)Tj
+/F11 1 Tf
+0 10.08 -10.08 0 274.195 99.485 Tm
+-0.0069 Tc
+(Contains)Tj
+/F6 1 Tf
+3.7857 0 Td
+0.014 Tc
+( and )Tj
+/F11 1 Tf
+2 0 Td
+0 Tc
+(Begins With)Tj
+/F6 1 Tf
+5.2857 0 Td
+0.0017 Tc
+( comparisons can be used for string values, either by typing in the )Tj
+/F11 1 Tf
+26.6667 0 Td
+-0.0069 Tc
+(Contains)Tj
+/F6 1 Tf
+3.7857 0 Td
+0 Tc
+( or)Tj
+/F11 1 Tf
+-41.5238 -1.2143 Td
+(Begins with)Tj
+/F6 1 Tf
+5 0 Td
+0.0018 Tc
+( or by selecting the required option from the popup menu.  The query line:)Tj
+/F20 1 Tf
+-5 -1.6429 Td
+-0.0049 Tc
+(SU_CODE contains A, begins with B)Tj
+/F6 1 Tf
+0 -1.8571 Td
+0.0008 Tc
+(produces a table that includes the field values BRAN, BACH, BUTC and is interpreted as:)Tj
+ET
+
+endstream
+endobj
+12 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 13 0 R
+/BitsPerComponent 8
+/Length 308
+>>
+stream
+J3RF<3$]7K#D>EP:q/UcqYu@>@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?:?iVtg*9VsU;eFkOXM7t>O.D6@J6_mRn1jW.[R7rRd-e1298uYai6n%`>
+j`\=EYZPBMR_7q-AY%O,<dRfSfkm!W/2oWg;VuG]`bq-$*V-I]\mT=)C\7JlKob3_
+&_iTZ*BCuGm4jQJK%H1-jt58cFt5R(ceNIW>pXYeT$YE\\lsf_;5o[o00:U0^L=S#
+mPI#,rpr.ac#>HY/=."d`l)mOYg-l?S^2l%i#i~>
+endstream
+endobj
+13 0 obj
+[ /Indexed /DeviceRGB 255 14 0 R ]
+endobj
+14 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 577
+>>
+stream
+J,g]_#S7%CJ:^&En72V&*5HGG'T@g!Ah=gM42;5C"9%(PNQ5Ptq'#[M5>TDQnojr%
+s!Jn\a6!,Zra_Xh0BQ")PQ#,ARA]1(,lJ%!6>t5CoHF)1B21\?PP!u83PS==dtd>d
+ST+U6:Y-EU`r0oW>T^`CG,,#85AFQZS+`g(rp4!UbpYFFmB1(X]Nul&q+6$9?^@&?
+npDFGD1n*JYnCdCT*m)4b%S;!9d^Z)VVWVA*$h\fLm?P&Q\fR/#q`FA-+8)Aia6Q>
+9C=crI$.nbR*B;E)3&sq1WJI])EhuqK/B&lV\L)Vo%Q'e8\/u#/Oj_O[a$>4)78\,
+;4U_SZ`;fMXZWi;B9lb<o$`hm:Ta:-p!29`0$OL:U883[^pb^B_Jm@J8Qs!dY_j?4
+mCSE8i;Fr1e$u-NW]J"kWG41dUV"[;VPC0WHB,,6Y54$OXD80+Z`-MgQLM$AR[1Ld
+l<<P>]P;2?W[pepT$];J)bemC8W-'/43p:Tr]#e)9$G2qWi$[_C84In91l;(X0*qP
+[["O'9ZX99X,6Op'EnM.KFeCb$TfVt]^UrWM'<!~>
+endstream
+endobj
+15 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F6 7 0 R
+/F11 8 0 R
+/F20 9 0 R
+>>
+/ProcSet 10 0 R
+>>
+/Contents 16 0 R
+/Rotate 90
+/Thumb 17 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+16 0 obj
+<<
+/Length 1225
+>>
+stream
+1 0 1 RG
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F20 1 Tf
+0 10.08 -10.08 0 64.435 99.485 Tm
+-0.0049 Tc
+0 Tw
+( \(SU_CODE contains A\) OR \(SU_CODE begins with B\))Tj
+/F6 1 Tf
+0 -1.881 Td
+0.0035 Tc
+(For a SQL report, the )Tj
+/F11 1 Tf
+8.9048 0 Td
+-0.0069 Tc
+(Contains)Tj
+/F6 1 Tf
+3.7857 0 Td
+0.004 Tc
+( condition is translated into \223Where Field Like %String%\224 and sent to the)Tj
+-12.6905 -1.1905 Td
+0.0008 Tc
+(server.  If you want to change the logic so that table entries must contain \223A\224 AND begin with \223B\224, you)Tj
+0 -1.1905 Td
+0.0027 Tc
+(must insert another entry in the Field list for SU_CODE and split the query into two lines, separated by an)Tj
+0 -1.1905 Td
+0.0038 Tc
+(AND.  This is discussed in detail later.)Tj
+/F11 1 Tf
+0 -1.8333 Td
+0 Tc
+(Ends with)Tj
+/F6 1 Tf
+4.2857 0 Td
+0.0019 Tc
+( is an option you can use with a SQL report that generates a WHERE clause that uses the Like)Tj
+-4.2857 -1.1905 Td
+0 Tc
+(query, e.g.)Tj
+/F20 1 Tf
+0 -1.6429 Td
+-0.005 Tc
+(SU_CODE Ends with t)Tj
+/F6 1 Tf
+0 -1.8571 Td
+0 Tc
+(generates the SQL WHERE clause:)Tj
+/F20 1 Tf
+0 -1.6429 Td
+-0.005 Tc
+(Where SU_CODE like \221%t')Tj
+ET
+
+endstream
+endobj
+17 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 18 0 R
+/BitsPerComponent 8
+/Length 302
+>>
+stream
+J3RF<3$]7K#D>EP:q/UcqYu@>@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?=!eho:R:1]QC_r:VYT26p,g)UBS6DRKC<,,tS00#M%A5t+T8tclj<bk^H
+j`\=ET1,dQ=fm_+0sb$EesciOh/B#dj#!f9P1+Q=?0F*AjmL$2M;@Y6>S[fFL9fec
+=BngL)3'U8neWjIY9fHkAb-XQgo!$#QtS,+/KU'@T?c^XHE>,m/$@"\1)hc^dhT=0
+DD9hH*qKEH]PoL9.p!A0%-2GS>dtaP!W~>
+endstream
+endobj
+18 0 obj
+[ /Indexed /DeviceRGB 255 19 0 R ]
+endobj
+19 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 577
+>>
+stream
+J,g]_#S7%CJ:^&En72V&*5HGG'T@g!Ah=gM42;5C"9%(PNQ5Ptq'#[M5>TDQnojr%
+s!Jn\a6!,Zra_Xh0BQ")PQ#,ARA]1(,lJ%!6>t5CoHF)1B21\?PP!u83PS==dtd>d
+ST+U6:Y-EU`r0oW>T^`CG,,#85AFQZS+`g(rp4!UbpYFFmB1(X]Nul&q+6$9?^@&?
+npDFGD1n*JYnCdCT*m)4b%S;!9d^Z)VVWVA*$h\fLm?P&Q\fR/#q`FA-+8)Aia6Q>
+9C=crI$.nbR*B;E)3&sq1WJI])EhuqK/B&lV\L)Vo%Q'e8\/u#/Oj_O[a$>4)78\,
+;4U_SZ`;fMXZWi;B9lb<o$`hm:Ta:-p!29`0$OL:U883[^pb^B_Jm@J8Qs!dY_j?4
+mCSE8i;Fr1e$u-NW]J"kWG41dUV"[;VPC0WHB,,6Y54$OXD80+Z`-MgQLM$AR[1Ld
+l<<P>]P;2?W[pepT$];J)bemC8W-'/43p:Tr]#e)9$G2qWi$[_C84In91l;(X0*qP
+[["O'9ZX99X,6Op'EnM.KFeCb$TfVt]^UrWM'<!~>
+endstream
+endobj
+xref
+0 20
+0000000000 65535 f 
+0000000015 00000 n 
+0000000081 00000 n 
+0000000121 00000 n 
+0000000170 00000 n 
+0000000372 00000 n 
+0000000500 00000 n 
+0000001896 00000 n 
+0000002021 00000 n 
+0000002146 00000 n 
+0000002268 00000 n 
+0000002315 00000 n 
+0000004549 00000 n 
+0000005007 00000 n 
+0000005058 00000 n 
+0000005725 00000 n 
+0000005918 00000 n 
+0000007196 00000 n 
+0000007648 00000 n 
+0000007699 00000 n 
+trailer
+<<
+/Size 20
+/Root 3 0 R
+/Info 2 0 R
+>>
+startxref
+8366
+%%EOF

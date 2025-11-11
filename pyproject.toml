@@ -5,4 +5,5 @@ description = "OMNIS IDE Low-Level Operations - Tools for working with OMNIS Stu
 requires-python = ">=3.10"
 dependencies = [
     "markitdown[pdf]>=0.0.1",
+    "pypdf2>=3.0.0",
 ]

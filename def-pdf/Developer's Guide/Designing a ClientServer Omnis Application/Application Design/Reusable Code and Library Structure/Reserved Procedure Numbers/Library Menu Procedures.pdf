@@ -1,0 +1,481 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
+>>
+endobj
+2 0 obj
+<<
+/Producer (PyPDF2)
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F4 5 0 R
+/F6 7 0 R
+>>
+/ProcSet 8 0 R
+>>
+/Contents 9 0 R
+/Rotate 90
+/Thumb 10 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F4
+/BaseFont /Helvetica-Bold
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Type /Encoding
+/Differences [ 0 /grave /acute /circumflex /tilde /macron /breve /dotaccent /dieresis /ring /cedilla /hungarumlaut /ogonek /caron /dotlessi 39 /quotesingle 96 /grave 127 /bullet /bullet /bullet /quotesinglbase /florin /quotedblbase /ellipsis /dagger /daggerdbl /circumflex /perthousand /Scaron /guilsinglleft /OE /bullet /bullet /bullet /bullet /quoteleft /quoteright /quotedblleft /quotedblright /bullet /endash /emdash /tilde /trademark /scaron /guilsinglright /oe /bullet /bullet /Ydieresis /space 164 /currency 166 /brokenbar 168 /dieresis /copyright /ordfeminine 172 /logicalnot /hyphen /registered /macron /degree /plusminus /twosuperior /threesuperior /acute /mu 183 /periodcentered /cedilla /onesuperior /ordmasculine 188 /onequarter /onehalf /threequarters 192 /Agrave /Aacute /Acircumflex /Atilde /Adieresis /Aring /AE /Ccedilla /Egrave /Eacute /Ecircumflex /Edieresis /Igrave /Iacute /Icircumflex /Idieresis /Eth /Ntilde /Ograve /Oacute /Ocircumflex /Otilde /Odieresis /multiply /Oslash /Ugrave /Uacute /Ucircumflex /Udieresis /Yacute /Thorn /germandbls /agrave /aacute /acircumflex /atilde /adieresis /aring /ae /ccedilla /egrave /eacute /ecircumflex /edieresis /igrave /iacute /icircumflex /idieresis /eth /ntilde /ograve /oacute /ocircumflex /otilde /odieresis /divide /oslash /ugrave /uacute /ucircumflex /udieresis /yacute /thorn /ydieresis ]
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F6
+/BaseFont /Times-Roman
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+8 0 obj
+[ /PDF /Text /ImageB /ImageC ]
+endobj
+9 0 obj
+<<
+/Length 5558
+>>
+stream
+1 0 1 RG
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F4 1 Tf
+0 10.08 -10.08 0 69.235 99.485 Tm
+0 Tc
+0 Tw
+(Library Menu Procedures)Tj
+/F6 1 Tf
+0 -1.8095 Td
+0.002 Tc
+(Library menus are repositories of procedures; you don\222t install these menus in the menu bar.  The)Tj
+0 -1.1905 Td
+0.0016 Tc
+(STARTUP menu is a library menu.)Tj
+ET
+114.835 99.725 1.2 1.2 re
+f*
+114.835 99.725 1.2 1.2 re
+f*
+114.835 101.165 1.2 54.24 re
+f*
+114.835 155.645 1.2 1.2 re
+f*
+114.835 157.085 1.2 291.84 re
+f*
+114.835 449.165 1.2 1.2 re
+f*
+114.835 449.165 1.2 1.2 re
+f*
+116.275 99.725 11.76 1.2 re
+f*
+116.275 155.645 11.76 0.48 re
+f*
+116.275 449.165 11.76 1.2 re
+f*
+1 1 0.898 rg
+116.275 101.165 11.76 54.24 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 125.875 105.965 Tm
+0 Tc
+(0)Tj
+ET
+1 1 0.898 rg
+116.275 156.365 11.76 292.56 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 125.875 161.405 Tm
+0.0041 Tc
+(Initialization procedure)Tj
+ET
+128.275 99.725 0.48 1.2 re
+f*
+128.275 101.165 0.48 54.24 re
+f*
+128.275 155.645 0.48 0.48 re
+f*
+128.275 156.365 0.48 292.56 re
+f*
+128.275 449.165 0.48 1.2 re
+f*
+128.995 99.725 11.76 1.2 re
+f*
+128.995 155.645 11.76 0.48 re
+f*
+128.995 449.165 11.76 1.2 re
+f*
+1 1 0.898 rg
+128.995 101.165 11.76 54.24 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 138.595 105.965 Tm
+0 Tc
+(1-430)Tj
+ET
+1 1 0.898 rg
+128.995 156.365 11.76 292.56 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 138.595 161.405 Tm
+-0.0032 Tc
+(User-defined procedures)Tj
+ET
+140.995 99.725 0.48 1.2 re
+f*
+140.995 101.165 0.48 54.24 re
+f*
+140.995 155.645 0.48 0.48 re
+f*
+140.995 156.365 0.48 292.56 re
+f*
+140.995 449.165 0.48 1.2 re
+f*
+141.715 99.725 11.76 1.2 re
+f*
+141.715 155.645 11.76 0.48 re
+f*
+141.715 449.165 11.76 1.2 re
+f*
+1 1 0.898 rg
+141.715 101.165 11.76 54.24 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 151.315 105.965 Tm
+0 Tc
+(440-459)Tj
+ET
+1 1 0.898 rg
+141.715 156.365 11.76 292.56 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 151.315 161.405 Tm
+0.0015 Tc
+(Additional initialization procedures called by procedure 0)Tj
+ET
+153.715 99.725 0.48 1.2 re
+f*
+153.715 101.165 0.48 54.24 re
+f*
+153.715 155.645 0.48 0.48 re
+f*
+153.715 156.365 0.48 292.56 re
+f*
+153.715 449.165 0.48 1.2 re
+f*
+154.435 99.725 11.76 1.2 re
+f*
+154.435 155.645 11.76 0.48 re
+f*
+154.435 449.165 11.76 1.2 re
+f*
+1 1 0.898 rg
+154.435 101.165 11.76 54.24 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 164.035 105.965 Tm
+0 Tc
+(460-469)Tj
+ET
+1 1 0.898 rg
+154.435 156.365 11.76 292.56 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 164.035 161.405 Tm
+-0.002 Tc
+(Help procedures scoped to the library)Tj
+ET
+166.435 99.725 0.48 1.2 re
+f*
+166.435 101.165 0.48 54.24 re
+f*
+166.435 155.645 0.48 0.48 re
+f*
+166.435 156.365 0.48 292.56 re
+f*
+166.435 449.165 0.48 1.2 re
+f*
+167.155 99.725 11.76 1.2 re
+f*
+167.155 155.645 11.76 0.48 re
+f*
+167.155 449.165 11.76 1.2 re
+f*
+1 1 0.898 rg
+167.155 101.165 11.76 54.24 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 176.755 105.965 Tm
+0 Tc
+(470-479)Tj
+ET
+1 1 0.898 rg
+167.155 156.365 11.76 292.56 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 176.755 161.405 Tm
+-0.002 Tc
+(Security procedures scoped to the library)Tj
+ET
+179.155 99.725 0.48 1.2 re
+f*
+179.155 101.165 0.48 54.24 re
+f*
+179.155 155.645 0.48 0.48 re
+f*
+179.155 156.365 0.48 292.56 re
+f*
+179.155 449.165 0.48 1.2 re
+f*
+179.875 99.725 11.76 1.2 re
+f*
+179.875 155.645 11.76 0.48 re
+f*
+179.875 449.165 11.76 1.2 re
+f*
+1 1 0.898 rg
+179.875 101.165 11.76 54.24 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 189.475 105.965 Tm
+0 Tc
+(480-489)Tj
+ET
+1 1 0.898 rg
+179.875 156.365 11.76 292.56 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 189.475 161.405 Tm
+-0.0036 Tc
+(Reusable window control procedures)Tj
+ET
+191.875 99.725 0.48 1.2 re
+f*
+191.875 101.165 0.48 54.24 re
+f*
+191.875 155.645 0.48 0.48 re
+f*
+191.875 156.365 0.48 292.56 re
+f*
+191.875 449.165 0.48 1.2 re
+f*
+192.595 99.725 11.76 1.2 re
+f*
+192.595 155.645 11.76 0.48 re
+f*
+192.595 449.165 11.76 1.2 re
+f*
+1 1 0.898 rg
+192.595 101.165 11.76 54.24 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 202.195 105.965 Tm
+0 Tc
+(490-494)Tj
+ET
+1 1 0.898 rg
+192.595 156.365 11.76 292.56 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 202.195 161.405 Tm
+-0.0019 Tc
+(Reusable library control procedures)Tj
+ET
+204.595 99.725 0.48 1.2 re
+f*
+204.595 101.165 0.48 54.24 re
+f*
+204.595 155.645 0.48 0.48 re
+f*
+204.595 156.365 0.48 292.56 re
+f*
+204.595 449.165 0.48 1.2 re
+f*
+205.315 99.725 11.76 1.2 re
+f*
+205.315 155.645 11.76 0.48 re
+f*
+205.315 449.165 11.76 1.2 re
+f*
+1 1 0.898 rg
+205.315 101.165 11.76 54.24 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 214.915 105.965 Tm
+0 Tc
+(495)Tj
+ET
+1 1 0.898 rg
+205.315 156.365 11.76 292.56 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 214.915 161.405 Tm
+0.0021 Tc
+(Format variable declarations)Tj
+ET
+217.315 99.725 0.48 1.2 re
+f*
+217.315 101.165 0.48 54.24 re
+f*
+217.315 155.645 0.48 0.48 re
+f*
+217.315 156.365 0.48 292.56 re
+f*
+217.315 449.165 0.48 1.2 re
+f*
+218.035 99.725 11.76 1.2 re
+f*
+230.035 99.725 1.2 1.2 re
+f*
+230.035 99.725 1.2 1.2 re
+f*
+230.035 101.165 1.2 54.24 re
+f*
+218.035 155.645 11.76 0.48 re
+f*
+230.035 155.645 1.2 1.2 re
+f*
+230.035 157.085 1.2 291.84 re
+f*
+218.035 449.165 11.76 1.2 re
+f*
+230.035 449.165 1.2 1.2 re
+f*
+230.035 449.165 1.2 1.2 re
+f*
+1 1 0.898 rg
+218.035 101.165 11.76 54.24 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 227.635 105.965 Tm
+0 Tc
+(496-500)Tj
+ET
+1 1 0.898 rg
+218.035 156.365 11.76 292.56 re
+f*
+BT
+0 g
+0 10.08 -10.08 0 227.635 161.405 Tm
+(Library variable declarations \(STARTUP menu only\))Tj
+ET
+
+endstream
+endobj
+10 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 11 0 R
+/BitsPerComponent 8
+/Length 401
+>>
+stream
+J3RF<3$]7K#D>EP:q/UcqYu@>@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?:?iVtg+:$5GhPa6#HTLJ&9)C.q17AA2h;jq7bF\%J>WY=*O:1I9-en[O[
+`HJq%Y1Dr?4!eW5=L-Xt<kB*<1L,<.lk__mZI`uQ=!mY\K]9Uj^L2!t46;Lm(B@oa
+=M/6)*KS8"in(0;At,-b@;aVcPZKf9cf\c+%40k,Dm/9*R_&3Z72+,9Cmt-bbACk?
+hK)cR-3%2Xg-g,]ILJRls3##"=c-dkMoalD\b0ZZ=/de;Flco#eBb`pmW\Ch.@5h3
+*qO[;?Ct2,g$O]ErXhqmcAhO_rI5Ikhg>3l5O\dWn\B'2$BRJJ_ANNnODGnfTBHO~>
+endstream
+endobj
+11 0 obj
+[ /Indexed /DeviceRGB 255 12 0 R ]
+endobj
+12 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 577
+>>
+stream
+J,g]_#S7%CJ:^&En72V&*5HGG'T@g!Ah<t3\RQ5GbSAt7>C[g`npFmFIkQl3ns0-L
+^F=ZT8*BF<IV=5"-g$?_UOHo)+3LI[q4/*^6sn=\oLJikI_V?$&+p)(6%;^Le0">a
+qgN<e5M)+ljo'J>?@UR^n+j)is(kKc(\YlIZ8"Y6b%B-aNIKV>]U/+cK)D^b/MG;j
+o,1:9;)lG8-^^;iSl:B/TB10B4Kb$/Q.,5#g7B'a=2`9tEpOLS_hFH1EAIDb_Z_d(
+iFY#29ZAeBPYC638t=2CDOTUjq4/kEEPe2?-PNMMidGa88u3P"eK1VLV;(04r062d
+<N4:p2YlHX;:hFBl>u8S^3se>c6W-&S=]#TW!QBTS>aT)`4.43&p2!sBkkZD0WHU=
+mQ7U6ir,]IgUa/Yl:T'kWN&9cUq>olWhc[GMNY-KcN9-'XK*8*[&JmcRdi![Wg^N%
+.VaR$]S_#sX"90lU=$8D)c#%pBq%Yb47>i)rj\u/9[,rI\uQYsWj>Hl91lk8XKH<L
+\sC$L9ZX<:l^@Hk'EnM.KFeCb$TfRH]^V%/a8,i~>
+endstream
+endobj
+xref
+0 13
+0000000000 65535 f 
+0000000015 00000 n 
+0000000074 00000 n 
+0000000114 00000 n 
+0000000163 00000 n 
+0000000341 00000 n 
+0000000469 00000 n 
+0000001865 00000 n 
+0000001990 00000 n 
+0000002036 00000 n 
+0000007646 00000 n 
+0000008197 00000 n 
+0000008248 00000 n 
+trailer
+<<
+/Size 13
+/Root 3 0 R
+/Info 2 0 R
+>>
+startxref
+8915
+%%EOF

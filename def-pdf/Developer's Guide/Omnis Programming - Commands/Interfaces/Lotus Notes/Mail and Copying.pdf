@@ -1,0 +1,231 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
+>>
+endobj
+2 0 obj
+<<
+/Producer (PyPDF2)
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F4 5 0 R
+/F6 7 0 R
+/F20 8 0 R
+>>
+/ProcSet 9 0 R
+>>
+/Contents 10 0 R
+/Rotate 90
+/Thumb 11 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F4
+/BaseFont /Helvetica-Bold
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Type /Encoding
+/Differences [ 0 /grave /acute /circumflex /tilde /macron /breve /dotaccent /dieresis /ring /cedilla /hungarumlaut /ogonek /caron /dotlessi 39 /quotesingle 96 /grave 127 /bullet /bullet /bullet /quotesinglbase /florin /quotedblbase /ellipsis /dagger /daggerdbl /circumflex /perthousand /Scaron /guilsinglleft /OE /bullet /bullet /bullet /bullet /quoteleft /quoteright /quotedblleft /quotedblright /bullet /endash /emdash /tilde /trademark /scaron /guilsinglright /oe /bullet /bullet /Ydieresis /space 164 /currency 166 /brokenbar 168 /dieresis /copyright /ordfeminine 172 /logicalnot /hyphen /registered /macron /degree /plusminus /twosuperior /threesuperior /acute /mu 183 /periodcentered /cedilla /onesuperior /ordmasculine 188 /onequarter /onehalf /threequarters 192 /Agrave /Aacute /Acircumflex /Atilde /Adieresis /Aring /AE /Ccedilla /Egrave /Eacute /Ecircumflex /Edieresis /Igrave /Iacute /Icircumflex /Idieresis /Eth /Ntilde /Ograve /Oacute /Ocircumflex /Otilde /Odieresis /multiply /Oslash /Ugrave /Uacute /Ucircumflex /Udieresis /Yacute /Thorn /germandbls /agrave /aacute /acircumflex /atilde /adieresis /aring /ae /ccedilla /egrave /eacute /ecircumflex /edieresis /igrave /iacute /icircumflex /idieresis /eth /ntilde /ograve /oacute /ocircumflex /otilde /odieresis /divide /oslash /ugrave /uacute /ucircumflex /udieresis /yacute /thorn /ydieresis ]
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F6
+/BaseFont /Times-Roman
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+8 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F20
+/BaseFont /Courier
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+9 0 obj
+[ /PDF /Text /ImageB /ImageC ]
+endobj
+10 0 obj
+<<
+/Length 2269
+>>
+stream
+1 0 1 RG
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F6 1 Tf
+0 10.08 -10.08 0 66.115 99.485 Tm
+0.0031 Tc
+0 Tw
+(You can also specify a fieldname as a parameter, in which case Omnis ignores the mapping and adds the)Tj
+0 -1.1905 Td
+0 Tc
+(value of the field directly to that field:)Tj
+/F20 1 Tf
+0 -1.6429 Td
+-0.0051 Tc
+(NSF Add fields)Tj
+8.3333 0 Td
+-0.0049 Tc
+( \(Note_ID,'NoCommit','Field1','Field2' with return...)Tj
+/F6 1 Tf
+-8.3333 -1.8571 Td
+0.0025 Tc
+(The \223Commit\224 or  \223NoCommit\224 string controls the flushing of the note from the disk cache on the server.)Tj
+0 -1.1905 Td
+0.0013 Tc
+(Any string other than \223commit\224 gives better performance but less data security in case of a server failure.)Tj
+/F4 1 Tf
+0 12 -12 0 145.795 99.485 Tm
+0.0055 Tc
+(Composite fields \(RTF\))Tj
+/F6 1 Tf
+0 10.08 -10.08 0 161.395 99.485 Tm
+0.0028 Tc
+(When reading RTF fields, Omnis converts the RTF to plain text.  To append a text value to an existing RTF)Tj
+0 -1.1905 Td
+0 Tc
+(field you can use the command)Tj
+/F20 1 Tf
+0 -1.6429 Td
+-0.0048 Tc
+(NSF Write Composite \(Note_ID,'Commit','RichStuff'\) with return value #F)Tj
+/F6 1 Tf
+0 -1.8571 Td
+0.0025 Tc
+(This command never uses the mapping and always appends the text in the Omnis field to the composite)Tj
+0 -1.1905 Td
+0.0025 Tc
+(field in Notes with the same name.  It converts the text using the default fonts and styles.  There is no)Tj
+0 -1.1905 Td
+-0.0022 Tc
+(control over the style of the composite field.)Tj
+/F4 1 Tf
+0 12 -12 0 253.075 99.485 Tm
+0 Tc
+(Mail and Copying)Tj
+/F6 1 Tf
+0 10.08 -10.08 0 268.675 99.485 Tm
+(The Lotus Notes mail system is a standard Notes database with fields for items such as To, From, CopyTo,)Tj
+0 -1.1905 Td
+(and so on.  Notes placed in the user's file with the correct fields are forwarded by the Notes Mail Gateway.)Tj
+0 -1.1905 Td
+0.0034 Tc
+(You can insert a note directly into the mail and you can identify the mail server and the user's name:)Tj
+/F20 1 Tf
+0 -1.6429 Td
+-0.005 Tc
+(NSF Where's my mail?)Tj
+11.9048 0 Td
+-0.0049 Tc
+(  with return value ServerName)Tj
+-11.9048 -1.6905 Td
+-0.0052 Tc
+(NSF Who am I)Tj
+7.1429 0 Td
+-0.005 Tc
+(? with return value MyName)Tj
+ET
+
+endstream
+endobj
+11 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 12 0 R
+/BitsPerComponent 8
+/Length 357
+>>
+stream
+J3RF<3$]7K#D>EP:q/UcqYu@>@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?:?iVtg+:$5HCjR.FZTMO`JH)+=-8#0$s<1/u"MbU-=WV%1*7]07d<U1A,
+eD>18Y?1'k)^Q]O@'a$R'5EbDQZ'B=DHAo2[^UIJ?7U0Q?&mB[]3m-K.]r:+@)>=t
+\=&o"&!+e:@i2jhP:;cYAb-N#2FfomN97HdXVQsFVO(q9>)b//=W#KOF;PmtqYOp[
+DKckB-G!9:T^ZW"/gU<]^6N-9G-0@O]rC'bGT8oF$ObA%p+kI,hfCU1n+\]10-?BL
+k4AF+ri.5"h=(,d?r-P'~>
+endstream
+endobj
+12 0 obj
+[ /Indexed /DeviceRGB 255 13 0 R ]
+endobj
+13 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 577
+>>
+stream
+J,g]_#S7%CJ:^&En72V&*5HGG'T@g!Ah=gM42;5C"9%(PNQ5Ptq'#[M5>TDQnojr%
+s!Jn\a6!,Zra_Xh0BQ")PQ#,ARA]1(,lJ%!6>t5CoHF)1B21\?PP!u83PS==dtd>d
+ST+U6:Y-EU`r0oW>T^`CG,,#85AFQZS+`g(rp4!UbpYFFmB1(X]Nul&q+6$9?^@&?
+npDFGD1n*JYnCdCT*m)4b%S;!9d^Z)VVWVA*$h\fLm?P&Q\fR/#q`FA-+8)Aia6Q>
+9C=crI$.nbR*B;E)3&sq1WJI])EhuqK/B&lV\L)Vo%Q'e8\/u#/Oj_O[a$>4)78\,
+;4U_SZ`;fMXZWi;B9lb<o$`hm:Ta:-p!29`0$OL:U883[^pb^B_Jm@J8Qs!dY_j?4
+mCSE8i;Fr1e$u-NW]J"kWG41dUV"[;VPC0WHB,,6Y54$OXD80+Z`-MgQLM$AR[1Ld
+l<<P>]P;2?W[pepT$];J)bemC8W-'/43p:Tr]#e)9$G2qWi$[_C84In91l;(X0*qP
+[["O'9ZX99X,6Op'EnM.KFeCb$TfVt]^UrWM'<!~>
+endstream
+endobj
+xref
+0 14
+0000000000 65535 f 
+0000000015 00000 n 
+0000000074 00000 n 
+0000000114 00000 n 
+0000000163 00000 n 
+0000000353 00000 n 
+0000000481 00000 n 
+0000001877 00000 n 
+0000002002 00000 n 
+0000002124 00000 n 
+0000002170 00000 n 
+0000004492 00000 n 
+0000004999 00000 n 
+0000005050 00000 n 
+trailer
+<<
+/Size 14
+/Root 3 0 R
+/Info 2 0 R
+>>
+startxref
+5717
+%%EOF

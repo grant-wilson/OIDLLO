@@ -1,0 +1,246 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
+>>
+endobj
+2 0 obj
+<<
+/Producer (PyPDF2)
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F4 5 0 R
+/F6 7 0 R
+/F11 8 0 R
+>>
+/ProcSet 9 0 R
+>>
+/Contents 10 0 R
+/Rotate 90
+/Thumb 11 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F4
+/BaseFont /Helvetica-Bold
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Type /Encoding
+/Differences [ 0 /grave /acute /circumflex /tilde /macron /breve /dotaccent /dieresis /ring /cedilla /hungarumlaut /ogonek /caron /dotlessi 39 /quotesingle 96 /grave 127 /bullet /bullet /bullet /quotesinglbase /florin /quotedblbase /ellipsis /dagger /daggerdbl /circumflex /perthousand /Scaron /guilsinglleft /OE /bullet /bullet /bullet /bullet /quoteleft /quoteright /quotedblleft /quotedblright /bullet /endash /emdash /tilde /trademark /scaron /guilsinglright /oe /bullet /bullet /Ydieresis /space 164 /currency 166 /brokenbar 168 /dieresis /copyright /ordfeminine 172 /logicalnot /hyphen /registered /macron /degree /plusminus /twosuperior /threesuperior /acute /mu 183 /periodcentered /cedilla /onesuperior /ordmasculine 188 /onequarter /onehalf /threequarters 192 /Agrave /Aacute /Acircumflex /Atilde /Adieresis /Aring /AE /Ccedilla /Egrave /Eacute /Ecircumflex /Edieresis /Igrave /Iacute /Icircumflex /Idieresis /Eth /Ntilde /Ograve /Oacute /Ocircumflex /Otilde /Odieresis /multiply /Oslash /Ugrave /Uacute /Ucircumflex /Udieresis /Yacute /Thorn /germandbls /agrave /aacute /acircumflex /atilde /adieresis /aring /ae /ccedilla /egrave /eacute /ecircumflex /edieresis /igrave /iacute /icircumflex /idieresis /eth /ntilde /ograve /oacute /ocircumflex /otilde /odieresis /divide /oslash /ugrave /uacute /ucircumflex /udieresis /yacute /thorn /ydieresis ]
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F6
+/BaseFont /Times-Roman
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+8 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F11
+/BaseFont /Times-Bold
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+9 0 obj
+[ /PDF /Text /ImageB /ImageC ]
+endobj
+10 0 obj
+<<
+/Length 2807
+>>
+stream
+1 0 1 RG
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F6 1 Tf
+0 10.08 -10.08 0 66.115 99.485 Tm
+0.0016 Tc
+0 Tw
+(The value window for a list behaves as a spreadsheet with the value for each line and column of the list.)Tj
+0 -1.1905 Td
+0.0028 Tc
+(You can select a field value for a line and edit it.  Values that allow a short text representation display in)Tj
+0 -1.1905 Td
+0.0033 Tc
+(full, but Omnis truncates long character and national fields.  Control characters convert to spaces.  Picture)Tj
+0 -1.1905 Td
+0.002 Tc
+(and binary fields are either "\(empty\)" or "\(not empty\)".  List items show the number of lines in the list.)Tj
+0 -1.8095 Td
+0.001 Tc
+(You can directly change individual column values capable of short text representation by clicking on a value)Tj
+0 -1.1905 Td
+0.0046 Tc
+(or tabbing through the values for that line and entering the new text.  A further tab or a click in the left)Tj
+0 -1.1905 Td
+0.0034 Tc
+(margin enters the edited value into the field and removes the editing cursor.)Tj
+0 -1.8095 Td
+0.0036 Tc
+(The list window shows a "C" and an "S" in the left margin to denote the current line and the selected lines)Tj
+0 -1.1905 Td
+0.0024 Tc
+(for the list, respectively.  Right button/Option-clicking on the left margin pops up a list line menu that you)Tj
+0 -1.1905 Td
+0.0035 Tc
+(can use to change the current and selected lines as well as to clear, insert, and delete list lines.)Tj
+0 -1.8095 Td
+0.0022 Tc
+(Double-clicking on a value in the main list window opens a value window with  a lst\(list name, line)Tj
+0 -1.1905 Td
+0.0014 Tc
+(number, column name\) title.  As usual, you can edit the value in this window.  These windows close when)Tj
+0 -1.1905 Td
+0 Tc
+(you close the main list value window.)Tj
+0 -1.8095 Td
+0.0011 Tc
+(The value window for a local or format variable is only valid for as long as that variable exists.  Value)Tj
+0 -1.1905 Td
+0 Tc
+(windows that no longer correspond to existing variables close whenever procedures stop executing.)Tj
+/F4 1 Tf
+0 -1.8095 Td
+(Active Fields)Tj
+/F6 1 Tf
+0 -1.8333 Td
+(The )Tj
+/F11 1 Tf
+1.8333 0 Td
+(active fields )Tj
+/F6 1 Tf
+5.3095 0 Td
+0.0018 Tc
+(list is a special values list with those fields marked as an active field using the Field popup)Tj
+-7.1429 -1.2143 Td
+0.0021 Tc
+(menu or those fields with a )Tj
+/F11 1 Tf
+11.1667 0 Td
+0 Tc
+(Breakpoint)Tj
+/F6 1 Tf
+4.8571 0 Td
+( or )Tj
+/F11 1 Tf
+1.3571 0 Td
+-0.0042 Tc
+(Store min and max)Tj
+/F6 1 Tf
+8.0714 0 Td
+0 Tc
+( set.  You open the active fields list from the)Tj
+-25.4524 -1.2143 Td
+(debugger )Tj
+/F11 1 Tf
+3.9524 0 Td
+(Options)Tj
+/F6 1 Tf
+3.3571 0 Td
+0.0014 Tc
+( menu.  Whenever procedures stop executing, Omnis redraws the active fields list.)Tj
+ET
+
+endstream
+endobj
+11 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 12 0 R
+/BitsPerComponent 8
+/Length 366
+>>
+stream
+J3RF<3$]7K#D>EP:q/UcqYu@>@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?:?iVtg+:$5HCjR.FZTMO`JH)+=-8#0$s<4ZX!SP4u>AlUmNAtN/+<b`4]
+PYQj<Ti`jEkfn:MB8Kcn(5l1qWGSlpCj.t#QJHblhChq<e@+=X^g+*BC*d&kLW!6T
+QeQYl'9B4bn!M3l4!Brg`j0k]/oN`tNF6^nr:YUdL7?T`1Q>BZ=0L4lFh9eKNshha
+l$"#Igrh:QhX1(sm1'YdU;:=6EkVIqCTuN73W/<1Et+N';R`11B61]Ab4n(_/FSeG
+k0SE")m;3,amS\H4:oi:fBr<`^Yg4~>
+endstream
+endobj
+12 0 obj
+[ /Indexed /DeviceRGB 255 13 0 R ]
+endobj
+13 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 580
+>>
+stream
+J,g]_#S7%CJ:^&En72V&*5HGG'T@g"Q7SJ`5Mtm1q.:!&!%ktspN\qZs$)jjl1n6V
+<8Ws*j[8Y7r4b*Rbu=46r7/P>PRlksAGjl5T;&OQXnjRIMEbImW[IY#I\OTU\*>XC
+M#G(HYFk.FqYL3*hljf\j7iK*g4-Q/mAp,"IbPd79r1d7,tc!kRpM$J3D"[%?^DSk
+"o4C`$RqV)V)-n+VGSh\b7F0d7Ntu/`_.cu3H\700!&NYe]E7M@:I,J/D-qUWag[L
+>VOVWVCH-qREB-*MCh_?@COLdq$bi@?b,.?k;/O^;KG(4:1\I;XR;3MS^T2)\qWt$
+4f_R1[B"uS]d`;Dm$10@U>\>FAZ%;APu:Gj/d_qdbU6"DWj/]V,6j^Cbi2m52f(7.
+S%Gipd.on_><)(#$:9u_.11*YQ75T2XK*dBdc@5Tbko8Q.>ot&VCbDT=Jn8sP,tQ6
+bEABh--n'6UoN`1k,C1rS4M-f:#]j7Vlp3PqEN7\XOFLpqQR"i.WV]A-aMI20rmsA
+YcfA!A5tCc91%ijSco-[;BZ/DrdrGZeF>YsBfZ0CJ,~>
+endstream
+endobj
+xref
+0 14
+0000000000 65535 f 
+0000000015 00000 n 
+0000000074 00000 n 
+0000000114 00000 n 
+0000000163 00000 n 
+0000000353 00000 n 
+0000000481 00000 n 
+0000001877 00000 n 
+0000002002 00000 n 
+0000002127 00000 n 
+0000002173 00000 n 
+0000005033 00000 n 
+0000005549 00000 n 
+0000005600 00000 n 
+trailer
+<<
+/Size 14
+/Root 3 0 R
+/Info 2 0 R
+>>
+startxref
+6270
+%%EOF

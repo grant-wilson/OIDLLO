@@ -65,8 +65,8 @@ def main():
     script_dir = Path(__file__).parent.parent
     
     # Define source and destination folders
-    ref_folder = script_dir / "ref"
-    docs_folder = script_dir / "docs-md"
+    ref_folder = script_dir / "def-pdf"
+    docs_folder = script_dir / "def-md"
     
     # Verify ref folder exists
     if not ref_folder.exists():

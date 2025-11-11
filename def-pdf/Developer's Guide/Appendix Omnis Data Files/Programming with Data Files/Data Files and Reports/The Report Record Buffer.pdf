@@ -1,0 +1,233 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
+>>
+endobj
+2 0 obj
+<<
+/Producer (PyPDF2)
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F4 5 0 R
+/F6 7 0 R
+/F8 8 0 R
+>>
+/ProcSet 9 0 R
+>>
+/Contents 10 0 R
+/Rotate 90
+/Thumb 11 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F4
+/BaseFont /Helvetica-Bold
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Type /Encoding
+/Differences [ 0 /grave /acute /circumflex /tilde /macron /breve /dotaccent /dieresis /ring /cedilla /hungarumlaut /ogonek /caron /dotlessi 39 /quotesingle 96 /grave 127 /bullet /bullet /bullet /quotesinglbase /florin /quotedblbase /ellipsis /dagger /daggerdbl /circumflex /perthousand /Scaron /guilsinglleft /OE /bullet /bullet /bullet /bullet /quoteleft /quoteright /quotedblleft /quotedblright /bullet /endash /emdash /tilde /trademark /scaron /guilsinglright /oe /bullet /bullet /Ydieresis /space 164 /currency 166 /brokenbar 168 /dieresis /copyright /ordfeminine 172 /logicalnot /hyphen /registered /macron /degree /plusminus /twosuperior /threesuperior /acute /mu 183 /periodcentered /cedilla /onesuperior /ordmasculine 188 /onequarter /onehalf /threequarters 192 /Agrave /Aacute /Acircumflex /Atilde /Adieresis /Aring /AE /Ccedilla /Egrave /Eacute /Ecircumflex /Edieresis /Igrave /Iacute /Icircumflex /Idieresis /Eth /Ntilde /Ograve /Oacute /Ocircumflex /Otilde /Odieresis /multiply /Oslash /Ugrave /Uacute /Ucircumflex /Udieresis /Yacute /Thorn /germandbls /agrave /aacute /acircumflex /atilde /adieresis /aring /ae /ccedilla /egrave /eacute /ecircumflex /edieresis /igrave /iacute /icircumflex /idieresis /eth /ntilde /ograve /oacute /ocircumflex /otilde /odieresis /divide /oslash /ugrave /uacute /ucircumflex /udieresis /yacute /thorn /ydieresis ]
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F6
+/BaseFont /Times-Roman
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+8 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F8
+/BaseFont /Times-Italic
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+9 0 obj
+[ /PDF /Text /ImageB /ImageC ]
+endobj
+10 0 obj
+<<
+/Length 1778
+>>
+stream
+1 0 1 RG
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F4 1 Tf
+0 12 -12 0 71.395 99.485 Tm
+0.0025 Tc
+0 Tw
+(The Report Record Buffer)Tj
+/F6 1 Tf
+0 10.08 -10.08 0 86.995 99.485 Tm
+0 Tc
+(The )Tj
+/F8 1 Tf
+1.8333 0 Td
+(Print report)Tj
+/F6 1 Tf
+4.8095 0 Td
+0.0035 Tc
+( command, as well as any report printed using the built-in report generator, sets up its own)Tj
+-6.6429 -1.1905 Td
+0.0033 Tc
+(record buffer before reading in records for printing.  This means that you can print a report without)Tj
+0 -1.1905 Td
+0.0033 Tc
+(worrying about restoring the current record afterwards.  You can even print a report while in )Tj
+/F8 1 Tf
+37.5476 0 Td
+0 Tc
+(Prepare for)Tj
+/F6 1 Tf
+-37.5476 -1.1905 Td
+0.0022 Tc
+(mode without causing any errors when the )Tj
+/F8 1 Tf
+17.3333 0 Td
+0 Tc
+(Update)Tj
+/F6 1 Tf
+2.9524 0 Td
+0.0046 Tc
+( command is reached.  After the report is printed, the)Tj
+-20.2857 -1.1905 Td
+0.0024 Tc
+(totaled values are transferred to the CRB but when the procedure containing the )Tj
+/F8 1 Tf
+32.381 0 Td
+0 Tc
+(Print report)Tj
+/F6 1 Tf
+4.8095 0 Td
+( command)Tj
+-37.1905 -1.1905 Td
+0.0026 Tc
+(terminates, the fields are restored to the pre-report values.)Tj
+0 -1.8095 Td
+0 Tc
+(The )Tj
+/F8 1 Tf
+1.8333 0 Td
+(Print record)Tj
+/F6 1 Tf
+4.9762 0 Td
+0.0053 Tc
+( command, in contrast to the )Tj
+/F8 1 Tf
+11.7857 0 Td
+0 Tc
+(Print report)Tj
+/F6 1 Tf
+4.8095 0 Td
+0.0018 Tc
+( command, prints reports on a record-by-record)Tj
+-23.4048 -1.1905 Td
+0.0025 Tc
+(basis.  In this case, the report buffer is not used; data is taken from the current record buffer.)Tj
+0 -1.8095 Td
+0.0016 Tc
+(The following example illustrates how the totals calculated in the report can be saved:)Tj
+ET
+
+endstream
+endobj
+11 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 12 0 R
+/BitsPerComponent 8
+/Length 317
+>>
+stream
+J3RF<3$]7K#D>EP:q/UcqYu@>@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?:?iVtg+:$5HC[)tTiT29"h$5F=&7&*VY&Llf/SP?%]l;\_g@[BZZea!ku
+e)J&JYZP^B4!g35<fL*/G.Ub_FW%;^jn7<GH>du1h<qba]di,J\D+5gbU#0&J#lmp
+'!,+dB5,6DE-5;I3fB!@ATKZo`bmr1cUP8[)b,urUXMjn1;-/[O06K=,s'kJdp]]:
+DDcdC:@h2odVq$*/GBf:`m"!/goP]U(XBrd3aFqI<X/SSJ,~>
+endstream
+endobj
+12 0 obj
+[ /Indexed /DeviceRGB 255 13 0 R ]
+endobj
+13 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 577
+>>
+stream
+J,g]_#S7%CJ:^&En72V&*5HGG'T@g!Ah<t3\R82%!o*eUGE_'lq$^^2IkQl3ns0-L
+^F=ZT8*BF<IV=5"-g$?_UOHo)+3LI[q4/*^6sn=\oLJikI_V?$&+p)(6%;^Le0">a
+qgN<e5M)+ljo'J>?@UR^n+j)is(kKc(\YlIZ8"Y6b%B-aNIKV>]U/+cK)D^b/MG;j
+o,1:9;)lG8-^^;iSl:B/TB10B4Kb$/Q.,5#g7B'a=2`9tEpOLS_hFH1EAIDb_Z_d(
+iFY#29ZAeBPYC638t=2CDOTUjq4/kEEPe2?-PNMMidGa88u3P"eK1VLV;(04r062d
+<N4:p2YlHX;:hFBl>u8S^3se>c6W-&S=]#TW!QBTS>aT)`4.43&p2!sBkkZD0WHU=
+mQ7U6ir,]IgUa/Yl:T'kWN&9cUq>olWhc[GMNY-KcN9-'XK*8*[&JmcRdi![Wg^N%
+.VaR$]S_#sX"90lU=$8D)c#%pBq%Yb47>i)rj\u/9[,rI\uQYsWj>Hl91lk8XKH<L
+\sC$L9ZX<:l^@Hk'EnM.KFeCb$TfRH]^UuXa8,i~>
+endstream
+endobj
+xref
+0 14
+0000000000 65535 f 
+0000000015 00000 n 
+0000000074 00000 n 
+0000000114 00000 n 
+0000000163 00000 n 
+0000000352 00000 n 
+0000000480 00000 n 
+0000001876 00000 n 
+0000002001 00000 n 
+0000002127 00000 n 
+0000002173 00000 n 
+0000004004 00000 n 
+0000004471 00000 n 
+0000004522 00000 n 
+trailer
+<<
+/Size 14
+/Root 3 0 R
+/Info 2 0 R
+>>
+startxref
+5189
+%%EOF

@@ -1,0 +1,382 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Type /Pages
+/Count 2
+/Kids [ 4 0 R 14 0 R ]
+>>
+endobj
+2 0 obj
+<<
+/Producer (PyPDF2)
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F4 5 0 R
+/F6 7 0 R
+/F20 8 0 R
+>>
+/ProcSet 9 0 R
+>>
+/Contents 10 0 R
+/Rotate 90
+/Thumb 11 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F4
+/BaseFont /Helvetica-Bold
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Type /Encoding
+/Differences [ 0 /grave /acute /circumflex /tilde /macron /breve /dotaccent /dieresis /ring /cedilla /hungarumlaut /ogonek /caron /dotlessi 39 /quotesingle 96 /grave 127 /bullet /bullet /bullet /quotesinglbase /florin /quotedblbase /ellipsis /dagger /daggerdbl /circumflex /perthousand /Scaron /guilsinglleft /OE /bullet /bullet /bullet /bullet /quoteleft /quoteright /quotedblleft /quotedblright /bullet /endash /emdash /tilde /trademark /scaron /guilsinglright /oe /bullet /bullet /Ydieresis /space 164 /currency 166 /brokenbar 168 /dieresis /copyright /ordfeminine 172 /logicalnot /hyphen /registered /macron /degree /plusminus /twosuperior /threesuperior /acute /mu 183 /periodcentered /cedilla /onesuperior /ordmasculine 188 /onequarter /onehalf /threequarters 192 /Agrave /Aacute /Acircumflex /Atilde /Adieresis /Aring /AE /Ccedilla /Egrave /Eacute /Ecircumflex /Edieresis /Igrave /Iacute /Icircumflex /Idieresis /Eth /Ntilde /Ograve /Oacute /Ocircumflex /Otilde /Odieresis /multiply /Oslash /Ugrave /Uacute /Ucircumflex /Udieresis /Yacute /Thorn /germandbls /agrave /aacute /acircumflex /atilde /adieresis /aring /ae /ccedilla /egrave /eacute /ecircumflex /edieresis /igrave /iacute /icircumflex /idieresis /eth /ntilde /ograve /oacute /ocircumflex /otilde /odieresis /divide /oslash /ugrave /uacute /ucircumflex /udieresis /yacute /thorn /ydieresis ]
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F6
+/BaseFont /Times-Roman
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+8 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F20
+/BaseFont /Courier
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+9 0 obj
+[ /PDF /Text /ImageB /ImageC ]
+endobj
+10 0 obj
+<<
+/Length 1927
+>>
+stream
+1 0 1 RG
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F20 1 Tf
+0 10.08 -10.08 0 64.435 99.485 Tm
+-0.0049 Tc
+0 Tw
+(execute procedure jeff\(id=34\) into :LV_Integer;)Tj
+/F6 1 Tf
+0 -1.8571 Td
+0.0032 Tc
+(where LV_INTEGER is an Omnis integer variable.  The return variable can be any Omnis integer variable.)Tj
+0 -1.8095 Td
+0.001 Tc
+(The DAM supports the INGRES SET statement but does not allow bind variables.  For example,)Tj
+/F20 1 Tf
+0 -1.6429 Td
+-0.0049 Tc
+(set lockmode session where readlock = nolock)Tj
+/F6 1 Tf
+0 -1.8571 Td
+0 Tc
+( minimizes INGRES locks.)Tj
+0 -1.8095 Td
+0.0024 Tc
+(The DAM handles dates and times for all settings of II_DATEFORMAT.  Bind variables are in local time.)Tj
+/F4 1 Tf
+0 12 -12 0 175.315 99.485 Tm
+0 Tc
+(ORACLE)Tj
+/F6 1 Tf
+0 10.08 -10.08 0 190.915 99.485 Tm
+-0.0015 Tc
+(This section describes the way the ORACLE DAM lets you use PL/SQL and other ORACLE features.)Tj
+/F4 1 Tf
+0 -1.8095 Td
+0 Tc
+(PL/SQL)Tj
+/F6 1 Tf
+0 -1.8095 Td
+(The Omnis ORACLE DAM fully supports ORACLE PL/SQL, offering a tremendous increase in)Tj
+0 -1.1905 Td
+0.0016 Tc
+(functionality for Omnis users.  PL/SQL is a procedural language that the server executes.  You create a)Tj
+0 -1.1905 Td
+0.0011 Tc
+(PL/SQL script, send it to ORACLE in the same way as any SQL statement, and the server executes it.)Tj
+0 -1.8095 Td
+0.001 Tc
+(The DAM improves PL/SQL performance by deferring binding for parsing SQL and PL/SQL statements.  It)Tj
+0 -1.1905 Td
+0 Tc
+(also reduces numeric conversions between Omnis and ORACLE variables.)Tj
+0 -1.8095 Td
+0.0013 Tc
+(With PL/SQL support, you can establish updatable bind variables. That is, you can include Omnis variables)Tj
+0 -1.1905 Td
+0.0024 Tc
+(in a PL/SQL statement, and when the PL/SQL statement executes, it updates the Omnis variables with a)Tj
+0 -1.1905 Td
+0 Tc
+(new value. For example:)Tj
+ET
+
+endstream
+endobj
+11 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 12 0 R
+/BitsPerComponent 8
+/Length 354
+>>
+stream
+J3RF<3$]7K#D>EP:q/UcqYu@>@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?=!eho:R:1]QC_r:VYT26p,g)UBS6DRKC<,,t[/NB;#A5T?8riK2%<U3YR
+j_h1@W)TZq(l^/=8Z(2lo.),ECMgOSDAO15cKQjh:bPn^jnAY&^e^s(HBmXeKTKKE
+&mR="*KS7\EEKb8;JhW@8$a)$]i)OLctDuNRfm@IVpo'/=j*,#;m4[8op8s-_ekO,
+m-bmmDJse7`pNP&ll>TFB!lZ)*4i4YID:V[q@u2c1TT*mja/tYhfHDun+]"*h]Bta
+cL]%!T"epIh#i/B5Q~>
+endstream
+endobj
+12 0 obj
+[ /Indexed /DeviceRGB 255 13 0 R ]
+endobj
+13 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 577
+>>
+stream
+J,g]_#S7%CJ:^&En72V&*5HGG'T@g!Ah=gM42;5C"9%(PNQ5Ptq'#[M5>TDQnojr%
+s!Jn\a6!,Zra_Xh0BQ")PQ#,ARA]1(,lJ%!6>t5CoHF)1B21\?PP!u83PS==dtd>d
+ST+U6:Y-EU`r0oW>T^`CG,,#85AFQZS+`g(rp4!UbpYFFmB1(X]Nul&q+6$9?^@&?
+npDFGD1n*JYnCdCT*m)4b%S;!9d^Z)VVWVA*$h\fLm?P&Q\fR/#q`FA-+8)Aia6Q>
+9C=crI$.nbR*B;E)3&sq1WJI])EhuqK/B&lV\L)Vo%Q'e8\/u#/Oj_O[a$>4)78\,
+;4U_SZ`;fMXZWi;B9lb<o$`hm:Ta:-p!29`0$OL:U883[^pb^B_Jm@J8Qs!dY_j?4
+mCSE8i;Fr1e$u-NW]J"kWG41dUV"[;VPC0WHB,,6Y54$OXD80+Z`-MgQLM$AR[1Ld
+l<<P>]P;2?W[pepT$];J)bemC8W-'/43p:Tr]#e)9$G2qWi$[_C84In91l;(X0*qP
+[["O'9ZX99X,6Op'EnM.KFeCb$TfVt]^UrWM'<!~>
+endstream
+endobj
+14 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F6 7 0 R
+/F8 15 0 R
+/F20 8 0 R
+>>
+/ProcSet 9 0 R
+>>
+/Contents 16 0 R
+/Rotate 90
+/Thumb 17 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+15 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F8
+/BaseFont /Times-Italic
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+16 0 obj
+<<
+/Length 2239
+>>
+stream
+1 0 1 RG
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F20 1 Tf
+0 10.08 -10.08 0 64.435 99.485 Tm
+0 Tc
+0 Tw
+(BEGIN)Tj
+0 -1.6905 Td
+-0.0049 Tc
+(SELECT id INTO :XINT FROM Emp WHERE name = \221Jones\222;)Tj
+0 -1.6905 Td
+0 Tc
+(END;)Tj
+/F6 1 Tf
+0 -1.8571 Td
+0.0026 Tc
+(In this example, ':XINT' is a PL/SQL bind variable associated with the Omnis variable 'XINT'. After the)Tj
+0 -1.1905 Td
+0.0012 Tc
+(PL/SQL executes, the Omnis variable XINT has the value associated with the column id from the row with)Tj
+0 -1.1905 Td
+0 Tc
+(the name \221Jones\222.)Tj
+0 -1.8095 Td
+0.003 Tc
+(The ORACLE DAM supports the standard Omnis bind variables that allow an Omnis user to send)Tj
+0 -1.1905 Td
+0.0007 Tc
+(information to a server but that do not allow values to be set by the server. These bind variables have the)Tj
+0 -1.1905 Td
+0.0028 Tc
+(following notation in Omnis:)Tj
+/F20 1 Tf
+0 -1.6429 Td
+-0.0051 Tc
+(@[Omnis varname])Tj
+/F6 1 Tf
+0 -1.8571 Td
+0 Tc
+(The DAM also makes available the )Tj
+/F8 1 Tf
+14.4286 0 Td
+0.0036 Tc
+(updatable bind variable)Tj
+/F6 1 Tf
+9.6905 0 Td
+0 Tc
+(. These bind variables have the following)Tj
+-24.119 -1.1905 Td
+0.0069 Tc
+(notation in Omnis:)Tj
+/F20 1 Tf
+0 -1.6429 Td
+-0.0052 Tc
+(:OmnisVarname)Tj
+/F6 1 Tf
+0 -1.8571 Td
+0.0013 Tc
+(Since ORACLE PL/SQL variable names and Omnis variable names use a different set of characters, the)Tj
+0 -1.1905 Td
+0.0011 Tc
+(DAM needs to remap some Omnis variables to be able to refer to them in PL/SQL.  This is automatic, but)Tj
+0 -1.1905 Td
+0.0023 Tc
+(there are some mappings that you should be aware of.  The DAM translates all occurrences of '.' in Omnis)Tj
+0 -1.1905 Td
+0.0047 Tc
+(variable names to '_'.  In addition, for hash variables, the DAM translates '#' to a 'z'.)Tj
+0 -1.8095 Td
+0.0021 Tc
+(When you create a PL/SQL program and pass Omnis variables to the ORACLE Server, the input and output)Tj
+0 -1.1905 Td
+0.001 Tc
+(sizes of the variables may be different for character, picture, and binary fields; the initial size may even be)Tj
+0 -1.1905 Td
+0.001 Tc
+(zero. Omnis must allocate a buffer for each updatable bind variable.  The size of the buffer is set as the)Tj
+ET
+
+endstream
+endobj
+17 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 18 0 R
+/BitsPerComponent 8
+/Length 347
+>>
+stream
+J3RF<3$]7K#D>EP:q/UcqYu@>@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?=!eho:R:1]QC_r:VYT26p,g)UBS6DRKBP.ANrSKa%hWUf=k:30Ekd\t^-
+/U!=_YLf`CMT&b1A[>%s'FSJ)diGf"l'ElB`p#:<gM^0*jnAY"Z<h>^X1V?tKp1LC
+\9q8&)3(-DYPC;X:Et.Wk%\$)Sj,4O[G^ZH/G>,6VNkk<&KM==#Hu`qCc:ZEY"PeL
+BQC_srSq`?h/>8X34@jK_;Xs*gftW<$+&geCQY2HUT:9XkkdC>hK-;jn)JdTY9"l*
+kOa(K:cJ:T~>
+endstream
+endobj
+18 0 obj
+[ /Indexed /DeviceRGB 255 19 0 R ]
+endobj
+19 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 577
+>>
+stream
+J,g]_#S7%CJ:^&En72V&*5HGG'T@g!Ah=gM42;5C"9%(PNQ5Ptq'#[M5>TDQnojr%
+s!Jn\a6!,Zra_Xh0BQ")PQ#,ARA]1(,lJ%!6>t5CoHF)1B21\?PP!u83PS==dtd>d
+ST+U6:Y-EU`r0oW>T^`CG,,#85AFQZS+`g(rp4!UbpYFFmB1(X]Nul&q+6$9?^@&?
+npDFGD1n*JYnCdCT*m)4b%S;!9d^Z)VVWVA*$h\fLm?P&Q\fR/#q`FA-+8)Aia6Q>
+9C=crI$.nbR*B;E)3&sq1WJI])EhuqK/B&lV\L)Vo%Q'e8\/u#/Oj_O[a$>4)78\,
+;4U_SZ`;fMXZWi;B9lb<o$`hm:Ta:-p!29`0$OL:U883[^pb^B_Jm@J8Qs!dY_j?4
+mCSE8i;Fr1e$u-NW]J"kWG41dUV"[;VPC0WHB,,6Y54$OXD80+Z`-MgQLM$AR[1Ld
+l<<P>]P;2?W[pepT$];J)bemC8W-'/43p:Tr]#e)9$G2qWi$[_C84In91l;(X0*qP
+[["O'9ZX99X,6Op'EnM.KFeCb$TfVt]^UrWM'<!~>
+endstream
+endobj
+xref
+0 20
+0000000000 65535 f 
+0000000015 00000 n 
+0000000081 00000 n 
+0000000121 00000 n 
+0000000170 00000 n 
+0000000360 00000 n 
+0000000488 00000 n 
+0000001884 00000 n 
+0000002009 00000 n 
+0000002131 00000 n 
+0000002177 00000 n 
+0000004157 00000 n 
+0000004661 00000 n 
+0000004712 00000 n 
+0000005379 00000 n 
+0000005571 00000 n 
+0000005698 00000 n 
+0000007990 00000 n 
+0000008487 00000 n 
+0000008538 00000 n 
+trailer
+<<
+/Size 20
+/Root 3 0 R
+/Info 2 0 R
+>>
+startxref
+9205
+%%EOF

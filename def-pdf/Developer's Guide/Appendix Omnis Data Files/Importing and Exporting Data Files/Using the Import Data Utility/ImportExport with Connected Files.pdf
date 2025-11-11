@@ -1,0 +1,289 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
+>>
+endobj
+2 0 obj
+<<
+/Producer (PyPDF2)
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F4 5 0 R
+/F6 7 0 R
+/T361 8 0 R
+>>
+/ProcSet 13 0 R
+>>
+/Contents 14 0 R
+/Rotate 90
+/Thumb 15 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F4
+/BaseFont /Helvetica-Bold
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Type /Encoding
+/Differences [ 0 /grave /acute /circumflex /tilde /macron /breve /dotaccent /dieresis /ring /cedilla /hungarumlaut /ogonek /caron /dotlessi 39 /quotesingle 96 /grave 127 /bullet /bullet /bullet /quotesinglbase /florin /quotedblbase /ellipsis /dagger /daggerdbl /circumflex /perthousand /Scaron /guilsinglleft /OE /bullet /bullet /bullet /bullet /quoteleft /quoteright /quotedblleft /quotedblright /bullet /endash /emdash /tilde /trademark /scaron /guilsinglright /oe /bullet /bullet /Ydieresis /space 164 /currency 166 /brokenbar 168 /dieresis /copyright /ordfeminine 172 /logicalnot /hyphen /registered /macron /degree /plusminus /twosuperior /threesuperior /acute /mu 183 /periodcentered /cedilla /onesuperior /ordmasculine 188 /onequarter /onehalf /threequarters 192 /Agrave /Aacute /Acircumflex /Atilde /Adieresis /Aring /AE /Ccedilla /Egrave /Eacute /Ecircumflex /Edieresis /Igrave /Iacute /Icircumflex /Idieresis /Eth /Ntilde /Ograve /Oacute /Ocircumflex /Otilde /Odieresis /multiply /Oslash /Ugrave /Uacute /Ucircumflex /Udieresis /Yacute /Thorn /germandbls /agrave /aacute /acircumflex /atilde /adieresis /aring /ae /ccedilla /egrave /eacute /ecircumflex /edieresis /igrave /iacute /icircumflex /idieresis /eth /ntilde /ograve /oacute /ocircumflex /otilde /odieresis /divide /oslash /ugrave /uacute /ucircumflex /udieresis /yacute /thorn /ydieresis ]
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F6
+/BaseFont /Times-Roman
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+8 0 obj
+<<
+/Type /Font
+/Subtype /Type3
+/Name /T361
+/CharProcs 9 0 R
+/FontBBox [ 0 0 34 30 ]
+/FontMatrix [ 0.0238 0 0 0.0238 0 0 ]
+/FirstChar 32
+/LastChar 113
+/Widths [ 42 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 37 ]
+/Encoding 12 0 R
+>>
+endobj
+9 0 obj
+<<
+/G71 10 0 R
+/G20 11 0 R
+>>
+endobj
+10 0 obj
+<<
+/Length 244
+>>
+stream
+37 0 4 0 34 30 d1
+q
+30 0 0 30 4 0 cm
+BI
+/W 30
+/H 30
+/BPC 1
+/IM true
+/F /A85
+ID
+!!!!=!!!!-5QC`d5QC``5QC``5QC``5QC``5QC``5QC``5QC``5QC``5QC``5QC``
+5QC``5QC``5QC``5QC``5QC``5QC``5QC``5QC``5QC``5QC``5QC``zzzJ,fQL^]4?7
+huE`W~>
+EI
+Q
+
+
+endstream
+endobj
+11 0 obj
+<<
+/Length 19
+>>
+stream
+42 0 0 0 0 0 d1
+
+
+endstream
+endobj
+12 0 obj
+<<
+/Type /Encoding
+/Differences [ 32 /G20 113 /G71 ]
+>>
+endobj
+13 0 obj
+[ /PDF /Text /ImageB /ImageC ]
+endobj
+14 0 obj
+<<
+/Length 2501
+>>
+stream
+1 0 1 RG
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F4 1 Tf
+0 12 -12 0 68.275 99.485 Tm
+0.0013 Tc
+0 Tw
+(Import/Export with Connected Files)Tj
+/F6 1 Tf
+0 10.08 -10.08 0 83.875 99.485 Tm
+0.0033 Tc
+(When records from an import file are inserted to a file that has parent files, the first indexed import field for)Tj
+0 -1.1905 Td
+0.0032 Tc
+(each parent file is used as an auto find field so that, as each record is read in, the import field locates a)Tj
+0 -1.1905 Td
+0.0029 Tc
+(matching record in the parent file before the file is updated.)Tj
+0 -1.8095 Td
+0.0011 Tc
+(The rules to be followed when exporting or importing data from database files that have connected files are:)Tj
+/T361 1 Tf
+0 -1.8095 Td
+0 Tc
+(q )Tj
+/F6 1 Tf
+1.7857 0 Td
+0.0025 Tc
+(When exporting data for a child file, at least one unique indexed field for each parent file must be)Tj
+-0.0238 -1.1905 Td
+0 Tc
+(included)Tj
+/T361 1 Tf
+-1.7619 -1.8095 Td
+(q )Tj
+/F6 1 Tf
+1.7857 0 Td
+0.0033 Tc
+(Data for the parent file is imported first)Tj
+/T361 1 Tf
+-1.7857 -1.8095 Td
+0 Tc
+(q )Tj
+/F6 1 Tf
+1.7857 0 Td
+0.0032 Tc
+(When the child file is imported, a unique indexed parent file field is treated as an auto find field)Tj
+-1.7857 -1.8095 Td
+0.0022 Tc
+(An exact match find is immediately carried out using the contents of the field.  Provided that the connected)Tj
+0 -1.1905 Td
+0.0028 Tc
+(parent record exists, the connection is established.  If the find fails, no connection is made to a parent)Tj
+0 -1.1905 Td
+0 Tc
+(record.)Tj
+/T361 1 Tf
+0 -1.8095 Td
+(q )Tj
+/F6 1 Tf
+1.7857 0 Td
+(Sequence fields can be exported but cannot be imported with the same values into sequence fields)Tj
+-1.7857 -1.8095 Td
+0.0024 Tc
+(It is unlikely that sequence numbers in a rebuilt data file will be the same as in the original file because)Tj
+0 -1.1905 Td
+0 Tc
+(some records in the original file might have been deleted.  If you have used sequence fields as the only)Tj
+0 -1.1905 Td
+0.0033 Tc
+(unique index, create a new numeric index field and import the sequence numbers into it.  This new field can)Tj
+0 -1.1905 Td
+0.0012 Tc
+(then be used to re-create the connections.)Tj
+0 -1.8095 Td
+0.0006 Tc
+(The best way of tackling a complete export and import of a set of connected files is to draw a hierarchical)Tj
+0 -1.1905 Td
+0.0026 Tc
+(block diagram of the connections.  Start at the top by exporting unconnected records in Omnis data transfer)Tj
+ET
+
+endstream
+endobj
+15 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 16 0 R
+/BitsPerComponent 8
+/Length 360
+>>
+stream
+J3RF<3$]7K#D>EP:q/UcqYu@>@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?:?iVtg+:$5HCjQ^:mRSW-H#g;4I7[qgSe9Y[QRnKYYC)&ctZA2MU<\%$.
+$r3-rYZP^B$GCVl6aK0sG.V=oh-Z(DD"B0Bc<k_+95bO/[H9c%^J*[rq\Au/JWaI3
+(]7PH'oe70Bj!KG;Pf\ZASCb(^(WZ%Yf:\Y%2BYZUseNSfe!E;4fQt(opY9EZXL,'
+m.S'',\$:,i(j&P*[_JXI>V_4(!^'bQ-GF\\@k'j=/j9AF>5qX00c/ek4grc/]X&b
+k1+c8*j$fr+Un-nIU>&RrW3~>
+endstream
+endobj
+16 0 obj
+[ /Indexed /DeviceRGB 255 17 0 R ]
+endobj
+17 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 571
+>>
+stream
+J,g]_#S7%CJ:^&En72V&*5HGG'T@g"rVknP`]t(0gi<Q6NQ5MSoD*c_T9Cqhc1s0p
+9Ktb&bOZDF`BQ(abZjZV+T>.l:Wt49q?m4Rhk7aJ,PCuWRX_34l)XYrI[^;6O5'7U
+g&AFPXfq&-qV2"X5C^nZ-i6Mbd_E/um4i>Ib"X[b;lc4`Q.Wj$P*b86q,)TC?^F?g
+10Lae90'm]A<LaKT`6F7@3lVH7&$*!PuKG8Whp\7=I%e*Q0]3j`J0[]V768CZNVtk
+@AV@cI$S1tT[Y;'gK_o<N6>mWHX6QpCGhU2-F:<pek[UUc01E!]cu,gVISbpR[$3\
+<jkb=;I60e_,-]U/X*e98o#]]<$[e\AG/d@-H[7$YH=f+rgU,c_Gm`tlk4u>].VRR
+pHJsG0^U9G,)i`SMGf=r.*ghJW@5opgnQAngUa+.$PL7N/BUR]V*"!`Uno\:Eg31B
+:C<J`WbVsuV_eg05ghO7_I1`g0&t1N5>DiedB`8qW2W4c;Pqki1:jG<Wlp!mXX-b2
+9e`Tj,2dm@"T^kd+Tqj/OJE0Y3BO$Lq>p~>
+endstream
+endobj
+xref
+0 18
+0000000000 65535 f 
+0000000015 00000 n 
+0000000074 00000 n 
+0000000114 00000 n 
+0000000163 00000 n 
+0000000355 00000 n 
+0000000483 00000 n 
+0000001879 00000 n 
+0000002004 00000 n 
+0000002367 00000 n 
+0000002412 00000 n 
+0000002708 00000 n 
+0000002778 00000 n 
+0000002850 00000 n 
+0000002897 00000 n 
+0000005451 00000 n 
+0000005961 00000 n 
+0000006012 00000 n 
+trailer
+<<
+/Size 18
+/Root 3 0 R
+/Info 2 0 R
+>>
+startxref
+6673
+%%EOF

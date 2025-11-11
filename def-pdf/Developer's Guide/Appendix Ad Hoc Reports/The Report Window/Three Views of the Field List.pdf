@@ -1,0 +1,304 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
+>>
+endobj
+2 0 obj
+<<
+/Producer (PyPDF2)
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F4 5 0 R
+/F6 7 0 R
+/F11 8 0 R
+>>
+/ProcSet 9 0 R
+>>
+/Contents 10 0 R
+/Rotate 90
+/Thumb 11 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F4
+/BaseFont /Helvetica-Bold
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Type /Encoding
+/Differences [ 0 /grave /acute /circumflex /tilde /macron /breve /dotaccent /dieresis /ring /cedilla /hungarumlaut /ogonek /caron /dotlessi 39 /quotesingle 96 /grave 127 /bullet /bullet /bullet /quotesinglbase /florin /quotedblbase /ellipsis /dagger /daggerdbl /circumflex /perthousand /Scaron /guilsinglleft /OE /bullet /bullet /bullet /bullet /quoteleft /quoteright /quotedblleft /quotedblright /bullet /endash /emdash /tilde /trademark /scaron /guilsinglright /oe /bullet /bullet /Ydieresis /space 164 /currency 166 /brokenbar 168 /dieresis /copyright /ordfeminine 172 /logicalnot /hyphen /registered /macron /degree /plusminus /twosuperior /threesuperior /acute /mu 183 /periodcentered /cedilla /onesuperior /ordmasculine 188 /onequarter /onehalf /threequarters 192 /Agrave /Aacute /Acircumflex /Atilde /Adieresis /Aring /AE /Ccedilla /Egrave /Eacute /Ecircumflex /Edieresis /Igrave /Iacute /Icircumflex /Idieresis /Eth /Ntilde /Ograve /Oacute /Ocircumflex /Otilde /Odieresis /multiply /Oslash /Ugrave /Uacute /Ucircumflex /Udieresis /Yacute /Thorn /germandbls /agrave /aacute /acircumflex /atilde /adieresis /aring /ae /ccedilla /egrave /eacute /ecircumflex /edieresis /igrave /iacute /icircumflex /idieresis /eth /ntilde /ograve /oacute /ocircumflex /otilde /odieresis /divide /oslash /ugrave /uacute /ucircumflex /udieresis /yacute /thorn /ydieresis ]
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F6
+/BaseFont /Times-Roman
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+8 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F11
+/BaseFont /Times-Bold
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+9 0 obj
+[ /PDF /Text /ImageB /ImageC ]
+endobj
+10 0 obj
+<<
+/Length 3295
+>>
+stream
+1 0 1 RG
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F6 1 Tf
+0 10.08 -10.08 0 66.355 99.485 Tm
+0.0032 Tc
+0 Tw
+(Three popup menus, )Tj
+/F11 1 Tf
+8.5 0 Td
+0 Tc
+(Field)Tj
+/F6 1 Tf
+2.1667 0 Td
+(, )Tj
+/F11 1 Tf
+0.5238 0 Td
+(Sort,)Tj
+/F6 1 Tf
+2.0714 0 Td
+0.014 Tc
+( and )Tj
+/F11 1 Tf
+2 0 Td
+0 Tc
+(Query)Tj
+/F6 1 Tf
+2.7381 0 Td
+0.0018 Tc
+(, are available along the top of the window.  These are)Tj
+-18 -1.1905 Td
+0 Tc
+(described later.)Tj
+0 -1.8095 Td
+0.001 Tc
+(These operator pushbuttons are used when entering queries.  Queries allow certain records to be selected)Tj
+0 -1.1905 Td
+0.0014 Tc
+(from the files.  The check mark and X pushbuttons are used to confirm or cancel any text you type into the)Tj
+0 -1.1905 Td
+0 Tc
+(text entry area at the top of the window.  If you use a spreadsheet, you will be familiar with this system.)Tj
+0 -1.8095 Td
+0.0032 Tc
+(Selecting the check mark \(or pressing Return\) removes the editing cursor so that no additional or)Tj
+0 -1.1905 Td
+0.0023 Tc
+(extraneous text is entered in the text entry box.)Tj
+0 -1.8095 Td
+0.0021 Tc
+(The result of a query is always a table of records.  The table can be printed using the report template and the)Tj
+0 -1.1905 Td
+0.0019 Tc
+(printed output can be customized by adding graphics, color, and so on to the report layout as required.)Tj
+/F4 1 Tf
+0 16.08 -16.08 0 207.955 99.485 Tm
+0 Tc
+(Three Views of the Field List)Tj
+/F6 1 Tf
+0 10.08 -10.08 0 227.875 99.485 Tm
+0.0045 Tc
+(The three pushbuttons on the right of the )Tj
+/F11 1 Tf
+16.7381 0 Td
+0 Tc
+(Report)Tj
+/F6 1 Tf
+2.9762 0 Td
+( window relate only to the )Tj
+/F11 1 Tf
+10.7143 0 Td
+(Field List)Tj
+/F6 1 Tf
+4.0952 0 Td
+0.0078 Tc
+( and change the)Tj
+-34.5238 -1.2143 Td
+0 Tc
+(information shown for the fields.  The default view shows the query lines, )Tj
+/F11 1 Tf
+29.9048 0 Td
+(Titles)Tj
+/F6 1 Tf
+2.4048 0 Td
+( shows the text labels and)Tj
+-32.3095 -1.2143 Td
+0.0028 Tc
+(formatting commands selected for each field in the list, and )Tj
+/F11 1 Tf
+24.1905 0 Td
+-0.0044 Tc
+(Calculations)Tj
+/F6 1 Tf
+5.2857 0 Td
+0 Tc
+( displays the calculations used to)Tj
+-29.4762 -1.1905 Td
+-0.0015 Tc
+(work out the values of any calculated fields.)Tj
+0 -1.8333 Td
+0.002 Tc
+(All the field options selected through the )Tj
+/F11 1 Tf
+16.6667 0 Td
+0 Tc
+(Sort)Tj
+/F6 1 Tf
+1.8095 0 Td
+0.0018 Tc
+( popup menu are shown on the first view, )Tj
+/F11 1 Tf
+16.9048 0 Td
+0 Tc
+(Queries)Tj
+/F6 1 Tf
+3.3571 0 Td
+(.  Options)Tj
+-38.7381 -1.2143 Td
+(selected in the )Tj
+/F11 1 Tf
+6 0 Td
+(Field)Tj
+/F6 1 Tf
+2.1667 0 Td
+( popup menu are displayed on the second view, )Tj
+/F11 1 Tf
+19.2143 0 Td
+(Titles)Tj
+/F6 1 Tf
+2.4048 0 Td
+(.)Tj
+-29.7857 -1.8333 Td
+0.0107 Tc
+(In the )Tj
+/F11 1 Tf
+2.619 0 Td
+0 Tc
+(Titles)Tj
+/F6 1 Tf
+2.4048 0 Td
+0.0008 Tc
+( view, you specify the text label required for each field in the report.  For column reports, the)Tj
+-5.0238 -1.1905 Td
+0.0034 Tc
+(title is placed at the top of the column.  You can also include a formatting command so that the data for that)Tj
+0 -1.1905 Td
+0.0025 Tc
+(field is displayed in the required form:  centered, right-justified, converted to a string/number/date, etc.  The)Tj
+ET
+
+endstream
+endobj
+11 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 12 0 R
+/BitsPerComponent 8
+/Length 357
+>>
+stream
+J3RF<3$]7K#D>EP:q/UcqYu@>@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?:?iVtg+:$5HCjR.FZTMM>h8>G1(8"32KoL`+A/PN'A@PnLX7]?rp<bk^H
+j`\=.Mq.+"WtgY)A[>%2<Vp@9fcIQH.+<O6*pI^@g1D/$XePV?^L-'2)nm*TLUuJ`
+(i34g1P*A6nhfZl]"_arAF:>9,\ht(TBLA8%")\>Vpna`3Q[Rg;m3Xpo\(mmk4tFr
+7Q29TIe)$\g@03*XoA/u]Al;i*17TFLX4q$D_XCu_l[5$o-Smghf;<3k'/mM/iSuB
+k2(DC5-8?Oh=(,d?uPfG~>
+endstream
+endobj
+12 0 obj
+[ /Indexed /DeviceRGB 255 13 0 R ]
+endobj
+13 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 577
+>>
+stream
+J,g]_#S7%CJ:^&En72V&*5HGG'T@g!Ah<t3\R82%!o*eUGE_'lq$^^2IkQl3ns0-L
+^F=ZT8*BF<IV=5"-g$?_UOHo)+3LI[q4/*^6sn=\oLJikI_V?$&+p)(6%;^Le0">a
+qgN<e5M)+ljo'J>?@UR^n+j)is(kKc(\YlIZ8"Y6b%B-aNIKV>]U/+cK)D^b/MG;j
+o,1:9;)lG8-^^;iSl:B/TB10B4Kb$/Q.,5#g7B'a=2`9tEpOLS_hFH1EAIDb_Z_d(
+iFY#29ZAeBPYC638t=2CDOTUjq4/kEEPe2?-PNMMidGa88u3P"eK1VLV;(04r062d
+<N4:p2YlHX;:hFBl>u8S^3se>c6W-&S=]#TW!QBTS>aT)`4.43&p2!sBkkZD0WHU=
+mQ7U6ir,]IgUa/Yl:T'kWN&9cUq>olWhc[GMNY-KcN9-'XK*8*[&JmcRdi![Wg^N%
+.VaR$]S_#sX"90lU=$8D)c#%pBq%Yb47>i)rj\u/9[,rI\uQYsWj>Hl91lk8XKH<L
+\sC$L9ZX<:l^@Hk'EnM.KFeCb$TfRH]^UuXa8,i~>
+endstream
+endobj
+xref
+0 14
+0000000000 65535 f 
+0000000015 00000 n 
+0000000074 00000 n 
+0000000114 00000 n 
+0000000163 00000 n 
+0000000353 00000 n 
+0000000481 00000 n 
+0000001877 00000 n 
+0000002002 00000 n 
+0000002127 00000 n 
+0000002173 00000 n 
+0000005521 00000 n 
+0000006028 00000 n 
+0000006079 00000 n 
+trailer
+<<
+/Size 14
+/Root 3 0 R
+/Info 2 0 R
+>>
+startxref
+6746
+%%EOF

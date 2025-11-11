@@ -1,0 +1,1200 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Type /Pages
+/Count 6
+/Kids [ 4 0 R 14 0 R 20 0 R 25 0 R 30 0 R 41 0 R ]
+>>
+endobj
+2 0 obj
+<<
+/Producer (PyPDF2)
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F4 5 0 R
+/F6 7 0 R
+/F8 8 0 R
+>>
+/ProcSet 9 0 R
+>>
+/Contents 10 0 R
+/Rotate 90
+/Thumb 11 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F4
+/BaseFont /Helvetica-Bold
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Type /Encoding
+/Differences [ 0 /grave /acute /circumflex /tilde /macron /breve /dotaccent /dieresis /ring /cedilla /hungarumlaut /ogonek /caron /dotlessi 39 /quotesingle 96 /grave 127 /bullet /bullet /bullet /quotesinglbase /florin /quotedblbase /ellipsis /dagger /daggerdbl /circumflex /perthousand /Scaron /guilsinglleft /OE /bullet /bullet /bullet /bullet /quoteleft /quoteright /quotedblleft /quotedblright /bullet /endash /emdash /tilde /trademark /scaron /guilsinglright /oe /bullet /bullet /Ydieresis /space 164 /currency 166 /brokenbar 168 /dieresis /copyright /ordfeminine 172 /logicalnot /hyphen /registered /macron /degree /plusminus /twosuperior /threesuperior /acute /mu 183 /periodcentered /cedilla /onesuperior /ordmasculine 188 /onequarter /onehalf /threequarters 192 /Agrave /Aacute /Acircumflex /Atilde /Adieresis /Aring /AE /Ccedilla /Egrave /Eacute /Ecircumflex /Edieresis /Igrave /Iacute /Icircumflex /Idieresis /Eth /Ntilde /Ograve /Oacute /Ocircumflex /Otilde /Odieresis /multiply /Oslash /Ugrave /Uacute /Ucircumflex /Udieresis /Yacute /Thorn /germandbls /agrave /aacute /acircumflex /atilde /adieresis /aring /ae /ccedilla /egrave /eacute /ecircumflex /edieresis /igrave /iacute /icircumflex /idieresis /eth /ntilde /ograve /oacute /ocircumflex /otilde /odieresis /divide /oslash /ugrave /uacute /ucircumflex /udieresis /yacute /thorn /ydieresis ]
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F6
+/BaseFont /Times-Roman
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+8 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F8
+/BaseFont /Times-Italic
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+9 0 obj
+[ /PDF /Text /ImageB /ImageC ]
+endobj
+10 0 obj
+<<
+/Length 2563
+>>
+stream
+1 0 1 RG
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F6 1 Tf
+0 10.08 -10.08 0 66.115 99.485 Tm
+0.0029 Tc
+0 Tw
+(If System 7 is not running, commands that try to send Apple event do nothing except clear the flag.  There)Tj
+0 -1.1905 Td
+0.0037 Tc
+(is an error reporting mechanism within Omnis which uses two hash variables #ERRCODE and)Tj
+0 -1.1905 Td
+0 Tc
+(#ERRTEXT; these allow target programs to pass back errors into your library and allow your procedures to)Tj
+0 -1.1905 Td
+0.0042 Tc
+(analyze errors in more detail than a simple 'flag false'.)Tj
+/F4 1 Tf
+0 12 -12 0 122.515 99.485 Tm
+0 Tc
+(Scripts)Tj
+/F6 1 Tf
+0 10.08 -10.08 0 138.115 99.485 Tm
+(The )Tj
+/F8 1 Tf
+1.8333 0 Td
+(Do script)Tj
+/F6 1 Tf
+3.7619 0 Td
+( commands, )Tj
+/F8 1 Tf
+5.119 0 Td
+0.0017 Tc
+(Send Core event {Do Script \(FIELDNAME\)})Tj
+/F6 1 Tf
+18 0 Td
+0.014 Tc
+( and )Tj
+/F8 1 Tf
+2 0 Td
+0.0022 Tc
+(Send Core event with return)Tj
+-30.7143 -1.1905 Td
+0 Tc
+(value RETURNFIELD {Do Script \(FIELDNAME\)})Tj
+/F6 1 Tf
+20.4286 0 Td
+0.0011 Tc
+( can be used to send a series of commands to the target)Tj
+-20.4286 -1.1905 Td
+0.0018 Tc
+(program in the form of an executable script.  Scripts can be sent or received by Omnis, and the format of the)Tj
+0 -1.1905 Td
+0.0021 Tc
+(script will depend on the particular program being used by the source.)Tj
+0 -1.8095 Td
+0 Tc
+(The syntax for Omnis scripts is defined simply by the form of the commands as displayed by Omnis in the)Tj
+0 -1.1905 Td
+0.0029 Tc
+(procedure design window \(top right-hand area\).)Tj
+0 -1.8095 Td
+0.0027 Tc
+(A useful tip when creating scripts is to write and debug the procedure in Omnis in the usual way, then use)Tj
+0 -1.1905 Td
+0.001 Tc
+(the procedure editor in freetype entry mode to copy the required text to the clipboard, and paste into the)Tj
+0 -1.1905 Td
+0 Tc
+(appropriate field.)Tj
+0 -1.8095 Td
+0.0014 Tc
+(To split a command between two lines of script, you add '&' to the end of the line and continue the)Tj
+0 -1.1905 Td
+0.0045 Tc
+(command after the carriage return character.  When the script is read by Omnis, the two lines are)Tj
+0 -1.1905 Td
+0.0013 Tc
+(concatenated with a space in the position of the &.  When each script is received by Omnis, it is converted)Tj
+0 -1.1905 Td
+0.0011 Tc
+(into procedure form and, if free from syntax errors, pushed onto the procedure stack and executed)Tj
+0 -1.1905 Td
+0 Tc
+(immediately.)Tj
+0 -1.8095 Td
+0.0028 Tc
+(This is a simple example written in Hypercard:)Tj
+ET
+
+endstream
+endobj
+11 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 12 0 R
+/BitsPerComponent 8
+/Length 360
+>>
+stream
+J3RF<3$]7K#D>EP:q/UcqYu@>@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?:?iVtg+:$5HCjR.FZTMO`JH)+=-8#0$s<4ZX!SO\agAlUh08gR97<bk[W
+,\hs=ThVPL3jk!m,.$!4Q<8hjeLJ"3ju447f'Q_F`[V[Z^$bhY^Y`uI4;J_.:lARr
+;X@D9*F[$!k;(62hX>O)g9FeML2tU^b?M,P]_%OVU"!+]3a/,==Wl("[Imgqb?_N8
+D>+uCXr@IuhsbTT#k"<`a1PtBEkXIWO2[(9H$6oo1TR)4bkjQ+gllm:R!:M10-???
+hsU>&I]h#'Y712RIU>&RrW3~>
+endstream
+endobj
+12 0 obj
+[ /Indexed /DeviceRGB 255 13 0 R ]
+endobj
+13 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 577
+>>
+stream
+J,g]_#S7%CJ:^&En72V&*5HGG'T@g!Ah=gM42;5C"9%(PNQ5Ptq'#[M5>TDQnojr%
+s!Jn\a6!,Zra_Xh0BQ")PQ#,ARA]1(,lJ%!6>t5CoHF)1B21\?PP!u83PS==dtd>d
+ST+U6:Y-EU`r0oW>T^`CG,,#85AFQZS+`g(rp4!UbpYFFmB1(X]Nul&q+6$9?^@&?
+npDFGD1n*JYnCdCT*m)4b%S;!9d^Z)VVWVA*$h\fLm?P&Q\fR/#q`FA-+8)Aia6Q>
+9C=crI$.nbR*B;E)3&sq1WJI])EhuqK/B&lV\L)Vo%Q'e8\/u#/Oj_O[a$>4)78\,
+;4U_SZ`;fMXZWi;B9lb<o$`hm:Ta:-p!29`0$OL:U883[^pb^B_Jm@J8Qs!dY_j?4
+mCSE8i;Fr1e$u-NW]J"kWG41dUV"[;VPC0WHB,,6Y54$OXD80+Z`-MgQLM$AR[1Ld
+l<<P>]P;2?W[pepT$];J)bemC8W-'/43p:Tr]#e)9$G2qWi$[_C84In91l;(X0*qP
+[["O'9ZX99X,6Op'EnM.KFeCb$TfVt]^UrWM'<!~>
+endstream
+endobj
+14 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F6 7 0 R
+/F20 15 0 R
+>>
+/ProcSet 9 0 R
+>>
+/Contents 16 0 R
+/Rotate 90
+/Thumb 17 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+15 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F20
+/BaseFont /Courier
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+16 0 obj
+<<
+/Length 1486
+>>
+stream
+1 0 1 RG
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F20 1 Tf
+0 10.08 -10.08 0 64.435 99.485 Tm
+-0.0053 Tc
+0 Tw
+(on mouseUp)Tj
+1.7857 -1.6905 Td
+-0.0049 Tc
+(Send "Ok message {Hypercard says Hi}")Tj
+1.7857 -1.0714 Td
+-0.005 Tc
+(to program "Omnis 7")Tj
+-3.5714 -1.6905 Td
+-0.0052 Tc
+(end mouseUp)Tj
+/F6 1 Tf
+0 -1.8571 Td
+0.002 Tc
+(Variables used in the script must be defined before being used in commands and are never shown in the)Tj
+0 -1.1905 Td
+0.0011 Tc
+(variable list from within Omnis \(% local variables can be used\).  Even format variables are destroyed after)Tj
+0 -1.1905 Td
+0.003 Tc
+(executing the script.)Tj
+0 -1.8095 Td
+0 Tc
+(To send this procedure,)Tj
+/F20 1 Tf
+0 -1.6429 Td
+-0.0051 Tc
+(Local variable)Tj
+8.3333 0 Td
+-0.005 Tc
+( TOTAL \(Number  2 dp\))Tj
+-8.3333 -1.6905 Td
+0 Tc
+(Find)Tj
+2.381 0 Td
+-0.0051 Tc
+( first on CSEQ)Tj
+-2.381 -1.6905 Td
+(Call procedure)Tj
+8.3333 0 Td
+-0.0052 Tc
+( STARTUP/50)Tj
+-8.3333 -1.6905 Td
+-0.0051 Tc
+(Prepare for edit)Tj
+0 -1.6905 Td
+0 Tc
+(Calculate)Tj
+5.3571 0 Td
+-0.005 Tc
+( TOTAL as TOTAL*17.5+TOTAL)Tj
+-5.3571 -1.6905 Td
+-0.0052 Tc
+(Update files)Tj
+0 -1.6905 Td
+0 Tc
+(Next)Tj
+/F6 1 Tf
+0 -1.8571 Td
+0.001 Tc
+(you would type the commands into the field as they appear in the Omnis procedure editor, one command)Tj
+0 -1.1905 Td
+0.0037 Tc
+(per line, and send the value of the text field \(LTEXT\) to the target Omnis program:)Tj
+ET
+
+endstream
+endobj
+17 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 18 0 R
+/BitsPerComponent 8
+/Length 317
+>>
+stream
+J3RF<3$]7K#D>EP:q/UcqYu@>@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?=!eho:R:1]R>`:a-nHr&qT$5Ec%5+PFmoEo.fM)pSnWYGl*7\*)LaXX]d
+X_t[(Y?0i9lFiM.B=(fNp)=^Kfklu.mLi_MT'&t_c>L([9lf?@O5B<W#aPDr2iQWC
+\-t8:nJK"#Uff2h-P^=0AL4i;?>Cp[\EGb1/#JM'OJ>YF>+K4@>t<H2k]lr1?YtFt
+Bt$1'"uf8jdVq$J/I)qP`m&NZS?/&5*R;R?3aFqI<X/SSJ,~>
+endstream
+endobj
+18 0 obj
+[ /Indexed /DeviceRGB 255 19 0 R ]
+endobj
+19 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 577
+>>
+stream
+J,g]_#S7%CJ:^&En72V&*5HGG'T@g!Ah=gM42;5C"9%(PNQ5Ptq'#[M5>TDQnojr%
+s!Jn\a6!,Zra_Xh0BQ")PQ#,ARA]1(,lJ%!6>t5CoHF)1B21\?PP!u83PS==dtd>d
+ST+U6:Y-EU`r0oW>T^`CG,,#85AFQZS+`g(rp4!UbpYFFmB1(X]Nul&q+6$9?^@&?
+npDFGD1n*JYnCdCT*m)4b%S;!9d^Z)VVWVA*$h\fLm?P&Q\fR/#q`FA-+8)Aia6Q>
+9C=crI$.nbR*B;E)3&sq1WJI])EhuqK/B&lV\L)Vo%Q'e8\/u#/Oj_O[a$>4)78\,
+;4U_SZ`;fMXZWi;B9lb<o$`hm:Ta:-p!29`0$OL:U883[^pb^B_Jm@J8Qs!dY_j?4
+mCSE8i;Fr1e$u-NW]J"kWG41dUV"[;VPC0WHB,,6Y54$OXD80+Z`-MgQLM$AR[1Ld
+l<<P>]P;2?W[pepT$];J)bemC8W-'/43p:Tr]#e)9$G2qWi$[_C84In91l;(X0*qP
+[["O'9ZX99X,6Op'EnM.KFeCb$TfVt]^UrWM'<!~>
+endstream
+endobj
+20 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F6 7 0 R
+/F20 15 0 R
+>>
+/ProcSet 9 0 R
+>>
+/Contents 21 0 R
+/Rotate 90
+/Thumb 22 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+21 0 obj
+<<
+/Length 1584
+>>
+stream
+1 0 1 RG
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F20 1 Tf
+0 10.08 -10.08 0 64.435 99.485 Tm
+-0.005 Tc
+0 Tw
+(Set event recipient)Tj
+0 -1.6905 Td
+-0.0051 Tc
+(Send Core event)Tj
+8.9286 0 Td
+-0.005 Tc
+( {Do script \(LTEXT\)})Tj
+-8.9286 -1.6905 Td
+-0.005 Tc
+(; Sending to myself)Tj
+/F6 1 Tf
+0 -1.8571 Td
+0.0021 Tc
+(This illustration assumes that you are sending events from Omnis to Hypercard.  The Set event recipient)Tj
+0 -1.1905 Td
+0.0035 Tc
+(command is first used to see if the target program is already in the Application menu; if not, it is launched.)Tj
+/F20 1 Tf
+0 -1.6429 Td
+-0.005 Tc
+(Set event recipient)Tj
+11.3095 0 Td
+-0.0052 Tc
+( {Hypercard})Tj
+-11.3095 -1.6905 Td
+-0.0049 Tc
+(; Checks App menu to see whether HC is running)Tj
+0 -1.6905 Td
+-0.0052 Tc
+(If flag false)Tj
+1.7857 -1.6905 Td
+-0.0051 Tc
+(Send Finder event)Tj
+10.119 0 Td
+-0.0052 Tc
+( {Open files})Tj
+-10.119 -1.6905 Td
+-0.0049 Tc
+(; prompts the user to locate Hypercard,)Tj
+0 -1.6905 Td
+-0.005 Tc
+(; add it to the Applicati)Tj
+14.881 0 Td
+0 Tc
+(on Menu)Tj
+-14.881 -1.6905 Td
+-0.0049 Tc
+(; and open the Hypercard stack 'SalesStack')Tj
+0 -1.6905 Td
+-0.0049 Tc
+(; Alternatively, the file path could be given)Tj
+0 -1.6905 Td
+-0.0051 Tc
+(; as a parameter:)Tj
+0 -1.6905 Td
+0 Tc
+(; )Tj
+1.1905 0 Td
+-0.0051 Tc
+(Send Finder event)Tj
+10.119 0 Td
+-0.005 Tc
+( {Open files \('Macintosh)Tj
+-11.3095 -1.6905 Td
+-0.0049 Tc
+(; HD:Apps:Hypercard:SalesStack'\)})Tj
+0 -1.6905 Td
+(; in which case you could add the)Tj
+ET
+
+endstream
+endobj
+22 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 23 0 R
+/BitsPerComponent 8
+/Length 335
+>>
+stream
+J3RF<3$]7K#D>EP:q/UcqYu@>@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?=!eho:R:1]QC_r:VYT26p,g)UBS6CgMW'UiSc-UFBSC(olCG+DX&<T4^=
+jVkg$YY_E$gC52Y>-(D7(7B<JfdjF4/9UeXZJBG`g?Nf2jmN(qR9f7o>E.(1K<sPb
+2gbN^q.[ZSU\N#u<t0qRjDn76p,bE7WogX-S>KW9VRkN(G-,#a7BN-I-!L83951er
+DD+)NS9BIui,EouNP=E._W5`^S'3688]BEU2I.ni;d7i'p,%3!hfC(Pn9B=e3#hhu~>
+endstream
+endobj
+23 0 obj
+[ /Indexed /DeviceRGB 255 24 0 R ]
+endobj
+24 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 577
+>>
+stream
+J,g]_#S7%CJ:^&En72V&*5HGG'T@g!Ah=gM42;5C"9%(PNQ5Ptq'#[M5>TDQnojr%
+s!Jn\a6!,Zra_Xh0BQ")PQ#,ARA]1(,lJ%!6>t5CoHF)1B21\?PP!u83PS==dtd>d
+ST+U6:Y-EU`r0oW>T^`CG,,#85AFQZS+`g(rp4!UbpYFFmB1(X]Nul&q+6$9?^@&?
+npDFGD1n*JYnCdCT*m)4b%S;!9d^Z)VVWVA*$h\fLm?P&Q\fR/#q`FA-+8)Aia6Q>
+9C=crI$.nbR*B;E)3&sq1WJI])EhuqK/B&lV\L)Vo%Q'e8\/u#/Oj_O[a$>4)78\,
+;4U_SZ`;fMXZWi;B9lb<o$`hm:Ta:-p!29`0$OL:U883[^pb^B_Jm@J8Qs!dY_j?4
+mCSE8i;Fr1e$u-NW]J"kWG41dUV"[;VPC0WHB,,6Y54$OXD80+Z`-MgQLM$AR[1Ld
+l<<P>]P;2?W[pepT$];J)bemC8W-'/43p:Tr]#e)9$G2qWi$[_C84In91l;(X0*qP
+[["O'9ZX99X,6Op'EnM.KFeCb$TfVt]^UrWM'<!~>
+endstream
+endobj
+25 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F20 15 0 R
+>>
+/ProcSet 9 0 R
+>>
+/Contents 26 0 R
+/Rotate 90
+/Thumb 27 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+26 0 obj
+<<
+/Length 1606
+>>
+stream
+1 0 1 RG
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F20 1 Tf
+0 10.08 -10.08 0 64.435 117.485 Tm
+-0.005 Tc
+0 Tw
+(; following condition:)Tj
+0 -1.6905 Td
+-0.005 Tc
+(Set event recipient)Tj
+11.3095 0 Td
+-0.0052 Tc
+( {Hypercard})Tj
+-11.3095 -1.6905 Td
+-0.0052 Tc
+(If flag false)Tj
+1.7857 -1.6905 Td
+-0.0053 Tc
+(OK message)Tj
+5.9524 0 Td
+-0.005 Tc
+( {Can't start Hypercard})Tj
+-5.9524 -1.6905 Td
+-0.005 Tc
+(Quit procedure flag false)Tj
+-1.7857 -1.6905 Td
+0 Tc
+(End If)Tj
+-1.7857 -1.6905 Td
+(End If)Tj
+0 -1.6905 Td
+-0.0049 Tc
+(; with 'SalesStack'open, and Hypercard the)Tj
+0 -1.6905 Td
+-0.0049 Tc
+(; recipient, a HyperText message can be sent)Tj
+0 -1.6905 Td
+-0.0051 Tc
+(Send Core event)Tj
+8.9286 0 Td
+-0.0051 Tc
+( {Do script \('Go )Tj
+10.119 0 Td
+0 Tc
+(Next)Tj
+2.381 0 Td
+('\)})Tj
+-21.4286 -1.6905 Td
+-0.0053 Tc
+(OK message)Tj
+5.9524 0 Td
+-0.0048 Tc
+( {Error handling: Code is [#ERRCODE], text is [#ERRTEXT]})Tj
+-5.9524 -1.6905 Td
+-0.0049 Tc
+(; This has opened a stack and advanced one card)Tj
+0 -1.6905 Td
+-0.0049 Tc
+(; Now publish a field on this card)Tj
+0 -1.6905 Td
+-0.0051 Tc
+(Send Core event)Tj
+8.9286 0 Td
+-0.0048 Tc
+( {Create publisher \('Card Field TEXT','SalesStack-TEXT'\)})Tj
+-8.9286 -1.6905 Td
+-0.0049 Tc
+(; Second parameter not required here)Tj
+0 -1.6905 Td
+0 Tc
+(; )Tj
+1.1905 0 Td
+(Next)Tj
+2.381 0 Td
+-0.0049 Tc
+( I send HC a value from Omnis)Tj
+-3.5714 -1.6905 Td
+-0.005 Tc
+(Send Database event)Tj
+11.3095 0 Td
+-0.0049 Tc
+( {Set field \('Card Field TEXT','Omnis Text'\)})Tj
+ET
+
+endstream
+endobj
+27 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 28 0 R
+/BitsPerComponent 8
+/Length 324
+>>
+stream
+J3RF<3$]7K#D>EP:q/UcqYu@>@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?=!eho:R:1]R>`:a-nHr&qT$5Ebn3f-T\'Y77ENBa@<BlWud:2O!g;!V(q
+h%k]8XAu,U(nEk8;7'H$<iV^R+[ib0/_:l1C7fUY?7.Zne`Q`a^0fp1*#*#lKo=p[
+'>.SM_a):RE`kN%=!rX?b45:Dk'!RR`F`R>]_5OJU!ZOY)I6sa.>cR1FaEG'[pp`4
+D)*tc7Z2?!i++=,Gp`8A`l@R(I&ogo$dQS10E!Ei;Y:IbG'dN))u]m~>
+endstream
+endobj
+28 0 obj
+[ /Indexed /DeviceRGB 255 29 0 R ]
+endobj
+29 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 577
+>>
+stream
+J,g]_#S7%CJ:^&En72V&*5HGG'T@g!Ah=gM42;5C"9%(PNQ5Ptq'#[M5>TDQnojr%
+s!Jn\a6!,Zra_Xh0BQ")PQ#,ARA]1(,lJ%!6>t5CoHF)1B21\?PP!u83PS==dtd>d
+ST+U6:Y-EU`r0oW>T^`CG,,#85AFQZS+`g(rp4!UbpYFFmB1(X]Nul&q+6$9?^@&?
+npDFGD1n*JYnCdCT*m)4b%S;!9d^Z)VVWVA*$h\fLm?P&Q\fR/#q`FA-+8)Aia6Q>
+9C=crI$.nbR*B;E)3&sq1WJI])EhuqK/B&lV\L)Vo%Q'e8\/u#/Oj_O[a$>4)78\,
+;4U_SZ`;fMXZWi;B9lb<o$`hm:Ta:-p!29`0$OL:U883[^pb^B_Jm@J8Qs!dY_j?4
+mCSE8i;Fr1e$u-NW]J"kWG41dUV"[;VPC0WHB,,6Y54$OXD80+Z`-MgQLM$AR[1Ld
+l<<P>]P;2?W[pepT$];J)bemC8W-'/43p:Tr]#e)9$G2qWi$[_C84In91l;(X0*qP
+[["O'9ZX99X,6Op'EnM.KFeCb$TfVt]^UrWM'<!~>
+endstream
+endobj
+30 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F6 7 0 R
+/F8 8 0 R
+/F11 31 0 R
+/F20 15 0 R
+/T261 32 0 R
+>>
+/ProcSet 9 0 R
+>>
+/Contents 37 0 R
+/Rotate 90
+/Thumb 38 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+31 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F11
+/BaseFont /Times-Bold
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+32 0 obj
+<<
+/Type /Font
+/Subtype /Type3
+/Name /T261
+/CharProcs 33 0 R
+/FontBBox [ 0 0 34 30 ]
+/FontMatrix [ 0.0238 0 0 0.0238 0 0 ]
+/FirstChar 32
+/LastChar 113
+/Widths [ 42 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 37 ]
+/Encoding 36 0 R
+>>
+endobj
+33 0 obj
+<<
+/G71 34 0 R
+/G20 35 0 R
+>>
+endobj
+34 0 obj
+<<
+/Length 244
+>>
+stream
+37 0 4 0 34 30 d1
+q
+30 0 0 30 4 0 cm
+BI
+/W 30
+/H 30
+/BPC 1
+/IM true
+/F /A85
+ID
+!!!!=!!!!-5QC`d5QC``5QC``5QC``5QC``5QC``5QC``5QC``5QC``5QC``5QC``
+5QC``5QC``5QC``5QC``5QC``5QC``5QC``5QC``5QC``5QC``5QC``zzzJ,fQL^]4?7
+huE`W~>
+EI
+Q
+
+
+endstream
+endobj
+35 0 obj
+<<
+/Length 19
+>>
+stream
+42 0 0 0 0 0 d1
+
+
+endstream
+endobj
+36 0 obj
+<<
+/Type /Encoding
+/Differences [ 32 /G20 113 /G71 ]
+>>
+endobj
+37 0 obj
+<<
+/Length 3210
+>>
+stream
+1 0 1 RG
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F20 1 Tf
+0 10.08 -10.08 0 64.435 99.485 Tm
+-0.0049 Tc
+0 Tw
+(; And finally, get a value back from HC)Tj
+0 -1.6905 Td
+-0.0049 Tc
+(Send Core event with return value)Tj
+19.6429 0 Td
+-0.0049 Tc
+( #S1 {Get data \('Card Field TEXT'\)})Tj
+/F6 1 Tf
+-19.6429 -1.8571 Td
+0 Tc
+(Note the different uses made of the commands )Tj
+/F8 1 Tf
+18.881 0 Td
+0.0046 Tc
+(Send Core event)Tj
+/F6 1 Tf
+6.619 0 Td
+0.014 Tc
+( and )Tj
+/F8 1 Tf
+2 0 Td
+0.0029 Tc
+(Send Core event with return value)Tj
+/F6 1 Tf
+13.7857 0 Td
+0 Tc
+(.)Tj
+-41.2857 -1.1905 Td
+0.0032 Tc
+(Clearly, the latter is capable of getting data from the target program.  The data passing protocol uses either)Tj
+0 -1.1905 Td
+0.0025 Tc
+(text or PICT and Omnis uses its usual character-to-number conversion routine when receiving numbers)Tj
+0 -1.1905 Td
+0.0024 Tc
+(from another program such as Hypercard.)Tj
+0 -1.8095 Td
+0.0039 Tc
+(If an event is sent which returns an error to Omnis, the hash variables #ERRCODE and #ERRTEXT are)Tj
+0 -1.1905 Td
+0.0005 Tc
+(used to store the error code and message.  The flag is set if the event evokes a positive response \(no errors)Tj
+0 -1.1905 Td
+0.0024 Tc
+(are returned\).  Omnis waits for a reply for the default timeout period and, while waiting, allows the user to)Tj
+0 -1.2143 Td
+0 Tc
+(cancel by pressing Cmnd-period or )Tj
+/F11 1 Tf
+14.3333 0 Td
+(Cancel)Tj
+/F6 1 Tf
+2.9524 0 Td
+0.0022 Tc
+( if a working message with a )Tj
+/F11 1 Tf
+11.8095 0 Td
+0 Tc
+(Cancel)Tj
+/F6 1 Tf
+2.9524 0 Td
+( button is visible.)Tj
+-32.0476 -1.8095 Td
+0.0028 Tc
+(If there is a syntax error when converting the text to a procedure, an error code of -1 together with an)Tj
+0 -1.1905 Td
+0.0048 Tc
+(appropriate error string is returned in the reply message to the sender.  If there are multiple errors, then)Tj
+0 -1.1905 Td
+0.0025 Tc
+(only the first is reported.  If the Omnis debugger is available, a procedure is still created and pushed on the)Tj
+0 -1.1905 Td
+0.0023 Tc
+(procedure stack.  A syntax error is replaced by a breakpoint command which contains the error text.)Tj
+0 -1.8333 Td
+0.0008 Tc
+(The debugger window for a procedure created from a script is titled )Tj
+/F11 1 Tf
+27.381 0 Td
+0 Tc
+(External)Tj
+/F6 1 Tf
+3.7143 0 Td
+( )Tj
+/F11 1 Tf
+0.2619 0 Td
+(Script)Tj
+/F6 1 Tf
+2.619 0 Td
+(; the procedure can be)Tj
+-33.9762 -1.1905 Td
+(modified but Save and Revert To Saved are not available.)Tj
+0 -1.8095 Td
+0.0019 Tc
+(If there are no syntax errors, the created procedure is pushed onto the procedure stack and immediately)Tj
+0 -1.1905 Td
+0.0017 Tc
+(executed.  A reply is not returned to the sender of the )Tj
+/F8 1 Tf
+21.619 0 Td
+0.0046 Tc
+(Do Script event)Tj
+/F6 1 Tf
+6.2857 0 Td
+0 Tc
+( until one of the following occurs:)Tj
+/T261 1 Tf
+-27.9048 -1.8095 Td
+(q )Tj
+/F6 1 Tf
+1.7857 0 Td
+0.0018 Tc
+(The created procedure \(and all its called procedures\) have finished executing)Tj
+/T261 1 Tf
+-1.7857 -1.8095 Td
+0 Tc
+(q )Tj
+/F6 1 Tf
+1.7857 0 Td
+0.0007 Tc
+(An error occurs when executing the procedure \(or any of its called procedures\))Tj
+ET
+
+endstream
+endobj
+38 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 39 0 R
+/BitsPerComponent 8
+/Length 366
+>>
+stream
+J3RF<3$]7K#D>EP:q/UcqYu@>@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?=!eho:R:1]QC_r:VYT26p,g)UBS6DRKC<,,t#F\doj,*WuD<iK0$<biG]
+eRgU8W(sE0)7>JJ5dX^3<kDqOh&*J$-8um.]'4@&ghkZTjn@5DNE7f6g`@6C(VANM
+2l^^B)bZpdES2gB+u=\lAnY&s:+Ao-cUmabS7ZP2R)!Ct\d_\]09=as2E<mjIp4\>
+@CK?5jps&QQfBu/4f%qn^u4-p]Y31jD9/%/3YT6!0<6SeFlGM90$b][lZTW60-?BH
+k)ab6?EVndYO:]R3cNECfBr<`^Yg4~>
+endstream
+endobj
+39 0 obj
+[ /Indexed /DeviceRGB 255 40 0 R ]
+endobj
+40 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 573
+>>
+stream
+J,g]_#S7%CJ:^&En72V&*5HGG'T@g!Ah9C0!$Ca0g^4!"O@S?oo(`/J-""bunlPaR
+IX`H+jp1^6IUKpX2s(YHKUQABQd?E<"oSJ:5_%,clhQMos%H5;(\G`G1&joh\)oQC
+rFnK"?e1_>Vu::Xs-VLNp4WC<IqWcS,NJZpIS2Ggdqa,pN5k7.Or*3@q+6$9?^AfQ
+1.e>M8N=UZ-^%^SSGst1i?\&C7%T`gPgf,"R[tEr=-['fFkd\6_hOH0AX@+JY6?Me
+iMEgTFHTueTMstFb>cLuN6>mWHX6QlBf);Xk*)iNdS2"Nc)>a[[3!pXV;p^%MN'f>
+<OL+&1/=Y1^JCD&m;o<l8ngDre*!&:>k7+)4:3!#W%6&#I_-rN'/5ZOmCNLoVG>=A
+nib=99[#Rj)MXuel5Gh[,jHniW2_<sWj\k+b;SdeC-'58W9YppPGp22g8Lu$MV=l/
+M+b^^W/?bR[jeE]*tYf=F)[JQ.Dr[e4qH+qW3gBR32ro4Eg!CYM8ZWtbR1B,WN.I@
+d1a_rWlDN?B7W<E'So$TNh]/)$BNK3&jChr~>
+endstream
+endobj
+41 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F6 7 0 R
+/F8 8 0 R
+/T262 42 0 R
+>>
+/ProcSet 9 0 R
+>>
+/Contents 47 0 R
+/Rotate 90
+/Thumb 48 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+42 0 obj
+<<
+/Type /Font
+/Subtype /Type3
+/Name /T262
+/CharProcs 43 0 R
+/FontBBox [ 0 0 34 30 ]
+/FontMatrix [ 0.0238 0 0 0.0238 0 0 ]
+/FirstChar 32
+/LastChar 113
+/Widths [ 42 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 37 ]
+/Encoding 46 0 R
+>>
+endobj
+43 0 obj
+<<
+/G71 44 0 R
+/G20 45 0 R
+>>
+endobj
+44 0 obj
+<<
+/Length 244
+>>
+stream
+37 0 4 0 34 30 d1
+q
+30 0 0 30 4 0 cm
+BI
+/W 30
+/H 30
+/BPC 1
+/IM true
+/F /A85
+ID
+!!!!=!!!!-5QC`d5QC``5QC``5QC``5QC``5QC``5QC``5QC``5QC``5QC``5QC``
+5QC``5QC``5QC``5QC``5QC``5QC``5QC``5QC``5QC``5QC``5QC``zzzJ,fQL^]4?7
+huE`W~>
+EI
+Q
+
+
+endstream
+endobj
+45 0 obj
+<<
+/Length 19
+>>
+stream
+42 0 0 0 0 0 d1
+
+
+endstream
+endobj
+46 0 obj
+<<
+/Type /Encoding
+/Differences [ 32 /G20 113 /G71 ]
+>>
+endobj
+47 0 obj
+<<
+/Length 2459
+>>
+stream
+1 0 1 RG
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/T262 1 Tf
+0 10.08 -10.08 0 66.115 99.485 Tm
+0 Tc
+0 Tw
+(q )Tj
+/F6 1 Tf
+1.7857 0 Td
+0.0032 Tc
+(A command which returns control to the user is encountered \(such as Enter data or any of the Prompt)Tj
+-0.0238 -1.1905 Td
+0 Tc
+(for commands which open a non-modal window\))Tj
+-1.7619 -1.8095 Td
+0.0039 Tc
+(If an error occurs, then an error code of -2 with the usual error string is returned in the reply message to the)Tj
+0 -1.1905 Td
+0.0019 Tc
+(sender.  If the debugger is available, then a debugger window is opened at the error in the usual way, but)Tj
+0 -1.1905 Td
+0.0028 Tc
+(otherwise no error is reported to the Omnis user.)Tj
+0 -1.8095 Td
+0.0016 Tc
+(Procedures which display an OK message or other modal window do not count as returning control to the)Tj
+0 -1.1905 Td
+0.0016 Tc
+(user, so the sender may be waiting for a reply for the period that the message is being displayed; this means)Tj
+0 -1.1905 Td
+0 Tc
+(that eventually the sender may receive a time-out reply to the )Tj
+/F8 1 Tf
+24.7857 0 Td
+(Do Script)Tj
+/F6 1 Tf
+3.881 0 Td
+( message \(the default time out period)Tj
+-28.6667 -1.1905 Td
+0.0024 Tc
+(set by Apple is currently around a minute but the sender can override this\).)Tj
+0 -1.8095 Td
+0.0042 Tc
+(If the script contains a )Tj
+/F8 1 Tf
+9.2381 0 Td
+0.0043 Tc
+(Set return value)Tj
+/F6 1 Tf
+6.4524 0 Td
+0.0049 Tc
+( command, Omnis returns this value to the caller as a)Tj
+-15.6905 -1.1905 Td
+0.0021 Tc
+(keyDirectObject parameter in the return message.  If the value is a picture, then it is sent as typePict; else it)Tj
+0 -1.1905 Td
+0.0031 Tc
+(is sent as typeChar \(lists are converted into their tab-delimited forms\).  If, for example, there is an Enter)Tj
+0 -1.1905 Td
+0.0048 Tc
+(data command in the script, the reply is returned to the sender when the Enter data command is)Tj
+0 -1.1905 Td
+0.0037 Tc
+(encountered, and any return value which has been set at that stage is included in the reply.)Tj
+0 -1.8095 Td
+0 Tc
+(The )Tj
+/F8 1 Tf
+1.8333 0 Td
+0.0015 Tc
+(Send Core event with return value RETURNFIELD {Do Script SCRIPTFIELD})Tj
+/F6 1 Tf
+31.9286 0 Td
+0 Tc
+( can be used if the result)Tj
+-33.7619 -1.1905 Td
+0.0037 Tc
+(of running a script \(for example, sent to Hypercard \) returns a value, which is then placed in the Omnis)Tj
+0 -1.1905 Td
+-0.0075 Tc
+(RETURNFIELD.)Tj
+ET
+
+endstream
+endobj
+48 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 49 0 R
+/BitsPerComponent 8
+/Length 337
+>>
+stream
+J3RF<3$]7K#D>EP:q/UcqYu@>@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?:?iVtg+:$5HCjR.FZTMO`JH)0!\8#0$s<4YK?=\bncBXJbS8uG[he`&F.
+j`\=EVFE(9MM7)41:(-Fp1ji?h/8rVB_-SA2XPY":+nP!eb8fgVqS0eRLU*eL;[N[
+f#rM#PqKH%V0O&FV^[moj"]6"D9"A.bNIq'9NEN8V4ko93[j^*=fU*-2DZ?(F)>6g
+D!cSNL@SQOhaI5Z(lo2a0]V;@4K_q]S'L3;ptSW:#HPT)mlNV6hTrg=L3S)P59p^<!<~>
+endstream
+endobj
+49 0 obj
+[ /Indexed /DeviceRGB 255 50 0 R ]
+endobj
+50 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 573
+>>
+stream
+J,g]_#S7%CJ:^&En72V&*5HGG'T@g!Ah9C0!$Ca0g^4!"O@S?oo(`/J-""bunlPaR
+IX`H+jp1^6IUKpX2s(YHKUQABQd?E<"oSJ:5_%,clhQMos%H5;(\G`G1&joh\)oQC
+rFnK"?e1_>Vu::Xs-VLNp4WC<IqWcS,NJZpIS2Ggdqa,pN5k7.Or*3@q+6$9?^AfQ
+1.e>M8N=UZ-^%^SSGst1i?\&C7%T`gPgf,"R[tEr=-['fFkd\6_hOH0AX@+JY6?Me
+iMEgTFHTueTMstFb>cLuN6>mWHX6QlBf);Xk*)iNdS2"Nc)>a[[3!pXV;p^%MN'f>
+<OL+&1/=Y1^JCD&m;o<l8ngDre*!&:>k7+)4:3!#W%6&#I_-rN'/5ZOmCNLoVG>=A
+nib=99[#Rj)MXuel5Gh[,jHniW2_<sWj\k+b;SdeC-'58W9YppPGp22g8Lu$MV=l/
+M+b^^W/?bR[jeE]*tYf=F)[JQ.Dr[e4qH+qW3gBR32ro4Eg!CYM8ZWtbR1B,WN.I@
+d1a_rWlDN?B7W<E'So$TNh]/)$BNK3&jChr~>
+endstream
+endobj
+xref
+0 51
+0000000000 65535 f 
+0000000015 00000 n 
+0000000109 00000 n 
+0000000149 00000 n 
+0000000198 00000 n 
+0000000387 00000 n 
+0000000515 00000 n 
+0000001911 00000 n 
+0000002036 00000 n 
+0000002162 00000 n 
+0000002208 00000 n 
+0000004824 00000 n 
+0000005334 00000 n 
+0000005385 00000 n 
+0000006052 00000 n 
+0000006234 00000 n 
+0000006357 00000 n 
+0000007896 00000 n 
+0000008363 00000 n 
+0000008414 00000 n 
+0000009081 00000 n 
+0000009263 00000 n 
+0000010900 00000 n 
+0000011385 00000 n 
+0000011436 00000 n 
+0000012103 00000 n 
+0000012275 00000 n 
+0000013934 00000 n 
+0000014408 00000 n 
+0000014459 00000 n 
+0000015126 00000 n 
+0000015343 00000 n 
+0000015469 00000 n 
+0000015834 00000 n 
+0000015880 00000 n 
+0000016176 00000 n 
+0000016246 00000 n 
+0000016318 00000 n 
+0000019581 00000 n 
+0000020097 00000 n 
+0000020148 00000 n 
+0000020811 00000 n 
+0000021004 00000 n 
+0000021369 00000 n 
+0000021415 00000 n 
+0000021711 00000 n 
+0000021781 00000 n 
+0000021853 00000 n 
+0000024365 00000 n 
+0000024852 00000 n 
+0000024903 00000 n 
+trailer
+<<
+/Size 51
+/Root 3 0 R
+/Info 2 0 R
+>>
+startxref
+25566
+%%EOF

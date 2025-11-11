@@ -1,0 +1,135 @@
+Message Variables
+Message variables tell you about the action of the user in the window. They are Boolean hash variables,
+taking the value kTrue or kFalse depending on the event.  You use message variables in almost every user-
+interfaced-related procedure to handle the basic events of the user interface such as entering and leaving
+fields, mouse events, and keypresses.  See the Omnis Reference manual for detailed explanations and
+examples of these variables.
+
+Several dot notation attributes in the library preferences object control whether Omnis generates events that
+set certain message variables.
+
+The field events let you handle user actions on fields.  These events always occur.
+
+q #BEFORE
+#BEFORE1
+#BEFORE2
+ true if the user is about to enter data in a field; #BEFORE1 if this is the first time; and #BEFORE2 if
+not for the first time
+
+q #MODIFIED
+
+true if the user changed the data in the field
+
+q #AFTER
+
+true if the user is leaving the field
+
+q #CLOSE
+
+true if the user clicks on the window close box
+
+q #HSCROLLED
+#VSCROLLED
+true if the user has scrolled horizontally or vertically, respectively
+
+q #INSIDE
+
+#LCHANGED
+true if the field is in a table and the field receives a message; this lets you know the field is part of a
+table and what specific sort of event is happening
+
+q #TOTOP
+#TOTOP1
+#TOTOP2
+true when the window is brought to the fore; #TOTOP1 is true when this is the first time, and
+#TOTOP2 is true otherwise
+
+There are several field-related events that appear only if lib.$prefs.$statusevents is true:
+
+q #ENABLED
+#DISABLED
+true if the field is enabled or disabled, respectively
+
+q #SHOWN
+#HIDDEN
+true if the field is visible or invisible, respectively
+
+The pushbutton events detect when the user has pushed one of the standard pushbuttons.  These events
+always occur.
+
+q #CANCEL
+q #DELETE
+q #EDIT
+q #FIND
+q #INSERT
+q #INSERTCV
+q #NEXT
+q #OK
+q #PREVIOUS
+
+The keypress events detect a keypress:
+
+q #ALT
+q #CANCEL (escape or Cmnd-period)
+
+q #COMMAND
+q #CTRL
+q #ENTER
+q #OPTION
+
+q #RETURN
+q #SHIFT
+q #STAB
+q #TAB
+
+If lib.$prefs.$keyevents is true, you also have the variable #KEYPRESS, which is true if the user presses any
+key at all.  This lets you trap all keypresses.
+
+The $KEY and $SKEY variables hold the value of the most recent key pressed, with $KEY holding normal
+characters and $SKEY holding a set of predefined constants for special characters (see the key constants in
+the Omnis Reference).
+
+The mouse events detect one of several mouse actions.  This first group appears if lib.$prefs.$mouseevents
+is true.
+
+q #MOUSEUP
+q #MOUSEDOWN
+q #HOLD
+q #MOUSEENTER
+q #MOUSELEAVE
+
+Right mouse button events appear if lib.$prefs.$rmouseevents is true.
+
+(cid:73)(cid:32) The #MOUSEENTER and #MOUSELEAVE events do not distinguish between separate
+
+rows of a table field.
+
+q #RMOUSEUP
+q #RMOUSEDOWN
+q #RMOUSEHOLD
+(cid:73)(cid:32) On the Macintosh, a combination of Option and clicking the mouse generates an
+#RMOUSEDOWN event but not an #OPTION or #MOUSEDOWN event.
+
+The other mouse events always appear:
+
+q #CLICK
+
+true for single clicks
+
+q #DCLICK
+
+true for double clicks
+
+q #WCLICK
+
+true if the top window has Allow clicks behind set true and the user clicked on a user-defined window
+behind the top window; that is, a window click to bring the back window to the front
+
+See the section on drag-and-drop programming below for message variables associated with drag-and-drop
+events.
+
+(cid:112)(cid:32) To speed up event processing, turn off the $keyevents, $mouseevents, $rmouseevents, and
+
+$statusevents preferences except when required.  The checking for these events can slow
+processing a great deal.
+

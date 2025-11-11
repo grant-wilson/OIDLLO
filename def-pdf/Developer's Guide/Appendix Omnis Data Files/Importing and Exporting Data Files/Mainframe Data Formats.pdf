@@ -1,0 +1,475 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Type /Pages
+/Count 3
+/Kids [ 4 0 R 13 0 R 19 0 R ]
+>>
+endobj
+2 0 obj
+<<
+/Producer (PyPDF2)
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F4 5 0 R
+/F6 7 0 R
+>>
+/ProcSet 8 0 R
+>>
+/Contents 9 0 R
+/Rotate 90
+/Thumb 10 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F4
+/BaseFont /Helvetica-Bold
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Type /Encoding
+/Differences [ 0 /grave /acute /circumflex /tilde /macron /breve /dotaccent /dieresis /ring /cedilla /hungarumlaut /ogonek /caron /dotlessi 39 /quotesingle 96 /grave 127 /bullet /bullet /bullet /quotesinglbase /florin /quotedblbase /ellipsis /dagger /daggerdbl /circumflex /perthousand /Scaron /guilsinglleft /OE /bullet /bullet /bullet /bullet /quoteleft /quoteright /quotedblleft /quotedblright /bullet /endash /emdash /tilde /trademark /scaron /guilsinglright /oe /bullet /bullet /Ydieresis /space 164 /currency 166 /brokenbar 168 /dieresis /copyright /ordfeminine 172 /logicalnot /hyphen /registered /macron /degree /plusminus /twosuperior /threesuperior /acute /mu 183 /periodcentered /cedilla /onesuperior /ordmasculine 188 /onequarter /onehalf /threequarters 192 /Agrave /Aacute /Acircumflex /Atilde /Adieresis /Aring /AE /Ccedilla /Egrave /Eacute /Ecircumflex /Edieresis /Igrave /Iacute /Icircumflex /Idieresis /Eth /Ntilde /Ograve /Oacute /Ocircumflex /Otilde /Odieresis /multiply /Oslash /Ugrave /Uacute /Ucircumflex /Udieresis /Yacute /Thorn /germandbls /agrave /aacute /acircumflex /atilde /adieresis /aring /ae /ccedilla /egrave /eacute /ecircumflex /edieresis /igrave /iacute /icircumflex /idieresis /eth /ntilde /ograve /oacute /ocircumflex /otilde /odieresis /divide /oslash /ugrave /uacute /ucircumflex /udieresis /yacute /thorn /ydieresis ]
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F6
+/BaseFont /Times-Roman
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+8 0 obj
+[ /PDF /Text /ImageB /ImageC ]
+endobj
+9 0 obj
+<<
+/Length 1733
+>>
+stream
+1 0 1 RG
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F6 1 Tf
+0 10.08 -10.08 0 66.115 99.485 Tm
+0.002 Tc
+0 Tw
+(Before rebuilding the file, create a new numeric field in the parent. Now when the files are imported for the)Tj
+0 -1.1905 Td
+0.0042 Tc
+(parent, the PSEQ data is read into the PCODE field.)Tj
+0 -1.8095 Td
+0.0016 Tc
+(After the parent file is imported, the PCODE field contains a set of unique references that reflect the RSNs)Tj
+0 -1.1905 Td
+0.0006 Tc
+(of the old data file. They are different from the values in the PSEQ field because some records in the)Tj
+0 -1.1905 Td
+0.0035 Tc
+(original file might have been deleted.  When the child file is imported, the import list contains the PCODE)Tj
+0 -1.1905 Td
+0.0038 Tc
+(field, and the PSEQ number from the export file is read into it.  An exact match find is carried out on the)Tj
+0 -1.1905 Td
+0.0013 Tc
+(parent file for each imported child record.  The connection is established by storing the new RSN of the)Tj
+0 -1.1905 Td
+0.0034 Tc
+(parent record in the child record; PCODE is no longer needed after the child file is imported.)Tj
+/F4 1 Tf
+0 16.08 -16.08 0 183.235 99.485 Tm
+0 Tc
+(Mainframe Data Formats)Tj
+/F6 1 Tf
+0 10.08 -10.08 0 202.915 99.485 Tm
+0.0015 Tc
+(Some mainframe database systems use an import/export format in which the data is placed into fields of)Tj
+0 -1.1905 Td
+0.0018 Tc
+(fixed length.  Most will, however, support a more standard delimited format if pushed.  The fixed field)Tj
+0 -1.1905 Td
+0.0018 Tc
+(length format can be imported and exported using Omnis procedures; here is one possible solution \(not)Tj
+0 -1.1905 Td
+0.0041 Tc
+(tested on a real mainframe!\):)Tj
+ET
+
+endstream
+endobj
+10 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 11 0 R
+/BitsPerComponent 8
+/Length 342
+>>
+stream
+J3RF<3$]7K#D>EP:q/UcqYu@>@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?:?iVtg+:$5HCjR.FZTMOb!aM["s8#0$s<1/tSBhbNpl1Gsj8uG[he`&Es
+j`\=EVFG?$MM7)41:'fU2S2ttff#g4mT,gA[`r3m?>4EfV:JXp^J*ZEBtb4@Kq)SU
+Qg=n\8WCbt0R'Uq<tB;FicA4\jrZaDc0+\A/<*-JDmsJ('AY!I_53"L2A*'Wc7u`]
+;n"O\`p[EO]5T'ChA!kcK&astS1\.NS%e(RqE(:?gT.[HloR77hFG2<n).WG5:;fB
+"+S*O~>
+endstream
+endobj
+11 0 obj
+[ /Indexed /DeviceRGB 255 12 0 R ]
+endobj
+12 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 577
+>>
+stream
+J,g]_#S7%CJ:^&En72V&*5HGG'T@g!Ah<t3\R82%!o*eUGE_'lq$^^2IkQl3ns0-L
+^F=ZT8*BF<IV=5"-g$?_UOHo)+3LI[q4/*^6sn=\oLJikI_V?$&+p)(6%;^Le0">a
+qgN<e5M)+ljo'J>?@UR^n+j)is(kKc(\YlIZ8"Y6b%B-aNIKV>]U/+cK)D^b/MG;j
+o,1:9;)lG8-^^;iSl:B/TB10B4Kb$/Q.,5#g7B'a=2`9tEpOLS_hFH1EAIDb_Z_d(
+iFY#29ZAeBPYC638t=2CDOTUjq4/kEEPe2?-PNMMidGa88u3P"eK1VLV;(04r062d
+<N4:p2YlHX;:hFBl>u8S^3se>c6W-&S=]#TW!QBTS>aT)`4.43&p2!sBkkZD0WHU=
+mQ7U6ir,]IgUa/Yl:T'kWN&9cUq>olWhc[GMNY-KcN9-'XK*8*[&JmcRdi![Wg^N%
+.VaR$]S_#sX"90lU=$8D)c#%pBq%Yb47>i)rj\u/9[,rI\uQYsWj>Hl91lk8XKH<L
+\sC$L9ZX<:l^@Hk'EnM.KFeCb$TfRH]^UuXa8,i~>
+endstream
+endobj
+13 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F6 7 0 R
+/F20 14 0 R
+>>
+/ProcSet 8 0 R
+>>
+/Contents 15 0 R
+/Rotate 90
+/Thumb 16 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+14 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F20
+/BaseFont /Courier
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+15 0 obj
+<<
+/Length 1256
+>>
+stream
+1 0 1 RG
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F20 1 Tf
+0 10.08 -10.08 0 64.435 99.485 Tm
+-0.005 Tc
+0 Tw
+(Procedure 1 - Fix Len Out)Tj
+0 -1.6905 Td
+(-------------------------)Tj
+0 -1.6905 Td
+-0.0052 Tc
+(Set main file)Tj
+7.7381 0 Td
+( {FSUPPLIERS})Tj
+-7.7381 -1.6905 Td
+-0.0052 Tc
+(Send to file)Tj
+0 -1.6905 Td
+-0.005 Tc
+(Set print file name)Tj
+11.3095 0 Td
+-0.0053 Tc
+( {OUTFILE})Tj
+-11.3095 -1.6905 Td
+0 Tc
+(Find)Tj
+2.381 0 Td
+( first)Tj
+-2.381 -1.6905 Td
+(Repeat)Tj
+1.7857 -1.6905 Td
+(Calculate)Tj
+5.3571 0 Td
+( #S1 as)Tj
+-3.5714 -1.0714 Td
+-0.0049 Tc
+(jst\(SU_CODE,'4X',SU_NAME,'8X',SU_TOWN,'12X'\))Tj
+-1.7857 -1.6905 Td
+-0.0049 Tc
+(Transmit text to file \(add new line\){[#S1]})Tj
+0 -1.6905 Td
+0 Tc
+(Next)Tj
+-1.7857 -1.6905 Td
+-0.0051 Tc
+(Until flag false)Tj
+0 -1.6905 Td
+(Close print file)Tj
+/F6 1 Tf
+0 -1.8571 Td
+0.0019 Tc
+(The jst\(\) function is the best way of padding the text to a constant width.  In this case, spaces are added to)Tj
+0 -1.1905 Td
+0.0044 Tc
+(the right-hand end of the strings, and the X parameter chops off any characters that exceed the length)Tj
+0 -1.1905 Td
+0 Tc
+(specified.  To import the same format, you could try:)Tj
+ET
+
+endstream
+endobj
+16 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 17 0 R
+/BitsPerComponent 8
+/Length 320
+>>
+stream
+J3RF<3$]7K#D>EP:q/UcqYu@>@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?=!eho:R:1]QC_r:VYT26p,g)Ts3)4XRg<1'3\InutABi0b!:2O!e;(,C9
+[">PgQe1L<3gE=R&[>L#<Vk6deK2*PjL-O\b!0mX=0FDa`U5g9ZIpp6)m$LFI\]K7
+G1mE]MiXQ*E;57&`f64@AFgC+AiDkKb\"2$/#EhCPgO1*>,b8p<MdQH[Q?W1-WtNF
+mPcnLhXc)<hs`TarZ;f3[c?Ip2,7L/RlffOp"DB<=0:*@5i;&B~>
+endstream
+endobj
+17 0 obj
+[ /Indexed /DeviceRGB 255 18 0 R ]
+endobj
+18 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 577
+>>
+stream
+J,g]_#S7%CJ:^&En72V&*5HGG'T@g!Ah<t3\R82%!o*eUGE_'lq$^^2IkQl3ns0-L
+^F=ZT8*BF<IV=5"-g$?_UOHo)+3LI[q4/*^6sn=\oLJikI_V?$&+p)(6%;^Le0">a
+qgN<e5M)+ljo'J>?@UR^n+j)is(kKc(\YlIZ8"Y6b%B-aNIKV>]U/+cK)D^b/MG;j
+o,1:9;)lG8-^^;iSl:B/TB10B4Kb$/Q.,5#g7B'a=2`9tEpOLS_hFH1EAIDb_Z_d(
+iFY#29ZAeBPYC638t=2CDOTUjq4/kEEPe2?-PNMMidGa88u3P"eK1VLV;(04r062d
+<N4:p2YlHX;:hFBl>u8S^3se>c6W-&S=]#TW!QBTS>aT)`4.43&p2!sBkkZD0WHU=
+mQ7U6ir,]IgUa/Yl:T'kWN&9cUq>olWhc[GMNY-KcN9-'XK*8*[&JmcRdi![Wg^N%
+.VaR$]S_#sX"90lU=$8D)c#%pBq%Yb47>i)rj\u/9[,rI\uQYsWj>Hl91lk8XKH<L
+\sC$L9ZX<:l^@Hk'EnM.KFeCb$TfRH]^UuXa8,i~>
+endstream
+endobj
+19 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F6 7 0 R
+/F20 14 0 R
+>>
+/ProcSet 8 0 R
+>>
+/Contents 20 0 R
+/Rotate 90
+/Thumb 21 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+20 0 obj
+<<
+/Length 1470
+>>
+stream
+1 0 1 RG
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F20 1 Tf
+0 10.08 -10.08 0 64.435 99.485 Tm
+-0.005 Tc
+0 Tw
+(Procedure 2 - Fix Len In)Tj
+0 -1.6905 Td
+(------------------------)Tj
+0 -1.6905 Td
+-0.0052 Tc
+(Set main file)Tj
+7.7381 0 Td
+( {FSUPPLIERS})Tj
+-7.7381 -1.6905 Td
+-0.005 Tc
+(Prompt for import file)Tj
+0 -1.6905 Td
+(Import field from file)Tj
+13.0952 0 Td
+0 Tc
+( into #S1)Tj
+-13.0952 -1.6905 Td
+(Repeat)Tj
+1.7857 -1.6905 Td
+-0.005 Tc
+(Prepare for insert)Tj
+0 -1.6905 Td
+0 Tc
+(Calculate)Tj
+5.3571 0 Td
+-0.005 Tc
+( SU_CODE as mid\(#S1,1,4\))Tj
+-5.3571 -1.6905 Td
+0 Tc
+(Calculate)Tj
+5.3571 0 Td
+-0.005 Tc
+( SU_NAME as mid\(#S1,5,8\))Tj
+-5.3571 -1.6905 Td
+0 Tc
+(Calculate)Tj
+5.3571 0 Td
+-0.005 Tc
+( SU_TOWN as mid\(#S1,13,12\))Tj
+-5.3571 -1.6905 Td
+-0.0052 Tc
+(Update files)Tj
+0 -1.6905 Td
+-0.005 Tc
+(Import field from file)Tj
+13.0952 0 Td
+0 Tc
+( into #S1)Tj
+-14.881 -1.6905 Td
+-0.0051 Tc
+(Until flag false)Tj
+/F6 1 Tf
+0 -1.8571 Td
+0.0011 Tc
+(These two procedures do tend to assume that the total record is made up of relatively short fields; this tends)Tj
+0 -1.1905 Td
+0.0012 Tc
+(to be the case in typical systems.  The procedures can be written in a completely general format, so that the)Tj
+0 -1.1905 Td
+0.001 Tc
+(user can choose the fields and specify the field lengths; some useful hints are included in the following)Tj
+0 -1.1905 Td
+0 Tc
+(section.)Tj
+ET
+
+endstream
+endobj
+21 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 22 0 R
+/BitsPerComponent 8
+/Length 328
+>>
+stream
+J3RF<3$]7K#D>EP:q/UcqYu@>@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?=!eho:R:1]QC_r:VYT26p,g)Ts3)4XRg<1'3\InutABi0b!:2O!e;(,GU
+eQSqYX&^`.$RJEA@$k+Gp+#I0:Mu_*U,Hd5_C'B98M:mJ"n)1-^L--u.=ML.(W0\E
+Gc=EsJWHO7YrKgj4!Bs7A*_f1Ul$src!g43gLc(4VpoFc);1U2;m4hgU=rd'f"")K
+DKd&5[d+1"]l5qn/+4.0`kZUT4K\W=^Wu$72LR/a;]"$-_`M/<kB7".J:I~>
+endstream
+endobj
+22 0 obj
+[ /Indexed /DeviceRGB 255 23 0 R ]
+endobj
+23 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 577
+>>
+stream
+J,g]_#S7%CJ:^&En72V&*5HGG'T@g!Ah<t3\R82%!o*eUGE_'lq$^^2IkQl3ns0-L
+^F=ZT8*BF<IV=5"-g$?_UOHo)+3LI[q4/*^6sn=\oLJikI_V?$&+p)(6%;^Le0">a
+qgN<e5M)+ljo'J>?@UR^n+j)is(kKc(\YlIZ8"Y6b%B-aNIKV>]U/+cK)D^b/MG;j
+o,1:9;)lG8-^^;iSl:B/TB10B4Kb$/Q.,5#g7B'a=2`9tEpOLS_hFH1EAIDb_Z_d(
+iFY#29ZAeBPYC638t=2CDOTUjq4/kEEPe2?-PNMMidGa88u3P"eK1VLV;(04r062d
+<N4:p2YlHX;:hFBl>u8S^3se>c6W-&S=]#TW!QBTS>aT)`4.43&p2!sBkkZD0WHU=
+mQ7U6ir,]IgUa/Yl:T'kWN&9cUq>olWhc[GMNY-KcN9-'XK*8*[&JmcRdi![Wg^N%
+.VaR$]S_#sX"90lU=$8D)c#%pBq%Yb47>i)rj\u/9[,rI\uQYsWj>Hl91lk8XKH<L
+\sC$L9ZX<:l^@Hk'EnM.KFeCb$TfRH]^UuXa8,i~>
+endstream
+endobj
+xref
+0 24
+0000000000 65535 f 
+0000000015 00000 n 
+0000000088 00000 n 
+0000000128 00000 n 
+0000000177 00000 n 
+0000000355 00000 n 
+0000000483 00000 n 
+0000001879 00000 n 
+0000002004 00000 n 
+0000002050 00000 n 
+0000003835 00000 n 
+0000004327 00000 n 
+0000004378 00000 n 
+0000005045 00000 n 
+0000005227 00000 n 
+0000005350 00000 n 
+0000006659 00000 n 
+0000007129 00000 n 
+0000007180 00000 n 
+0000007847 00000 n 
+0000008029 00000 n 
+0000009552 00000 n 
+0000010030 00000 n 
+0000010081 00000 n 
+trailer
+<<
+/Size 24
+/Root 3 0 R
+/Info 2 0 R
+>>
+startxref
+10748
+%%EOF

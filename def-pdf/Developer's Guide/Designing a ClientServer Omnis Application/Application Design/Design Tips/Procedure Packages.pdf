@@ -1,0 +1,230 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
+>>
+endobj
+2 0 obj
+<<
+/Producer (PyPDF2)
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F4 5 0 R
+/F6 7 0 R
+/F8 8 0 R
+>>
+/ProcSet 9 0 R
+>>
+/Contents 10 0 R
+/Rotate 90
+/Thumb 11 0 R
+/MediaBox [ 0 0 421 595 ]
+/Parent 1 0 R
+>>
+endobj
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F4
+/BaseFont /Helvetica-Bold
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Type /Encoding
+/Differences [ 0 /grave /acute /circumflex /tilde /macron /breve /dotaccent /dieresis /ring /cedilla /hungarumlaut /ogonek /caron /dotlessi 39 /quotesingle 96 /grave 127 /bullet /bullet /bullet /quotesinglbase /florin /quotedblbase /ellipsis /dagger /daggerdbl /circumflex /perthousand /Scaron /guilsinglleft /OE /bullet /bullet /bullet /bullet /quoteleft /quoteright /quotedblleft /quotedblright /bullet /endash /emdash /tilde /trademark /scaron /guilsinglright /oe /bullet /bullet /Ydieresis /space 164 /currency 166 /brokenbar 168 /dieresis /copyright /ordfeminine 172 /logicalnot /hyphen /registered /macron /degree /plusminus /twosuperior /threesuperior /acute /mu 183 /periodcentered /cedilla /onesuperior /ordmasculine 188 /onequarter /onehalf /threequarters 192 /Agrave /Aacute /Acircumflex /Atilde /Adieresis /Aring /AE /Ccedilla /Egrave /Eacute /Ecircumflex /Edieresis /Igrave /Iacute /Icircumflex /Idieresis /Eth /Ntilde /Ograve /Oacute /Ocircumflex /Otilde /Odieresis /multiply /Oslash /Ugrave /Uacute /Ucircumflex /Udieresis /Yacute /Thorn /germandbls /agrave /aacute /acircumflex /atilde /adieresis /aring /ae /ccedilla /egrave /eacute /ecircumflex /edieresis /igrave /iacute /icircumflex /idieresis /eth /ntilde /ograve /oacute /ocircumflex /otilde /odieresis /divide /oslash /ugrave /uacute /ucircumflex /udieresis /yacute /thorn /ydieresis ]
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F6
+/BaseFont /Times-Roman
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+8 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F8
+/BaseFont /Times-Italic
+/FirstChar 0
+/LastChar 255
+/Encoding 6 0 R
+>>
+endobj
+9 0 obj
+[ /PDF /Text /ImageB /ImageC ]
+endobj
+10 0 obj
+<<
+/Length 2504
+>>
+stream
+1 0 1 RG
+1 i 0 J 0 j 15.12 w 10 M []0 d
+-0.125 0.125 420.96 595.2 re
+s
+BT
+0 Tr
+0 g
+/F4 1 Tf
+0 12 -12 0 71.395 99.485 Tm
+0 Tc
+0 Tw
+(Procedure Packages)Tj
+/F6 1 Tf
+0 10.08 -10.08 0 86.995 99.485 Tm
+(Using object-oriented design techniques can help you to organize your procedures and keep them simple,)Tj
+0 -1.1905 Td
+-0.0024 Tc
+(self contained, and easy to modify.  In object-oriented design, you first classify the objects in your system)Tj
+0 -1.1905 Td
+-0.0053 Tc
+(into types of objects:  )Tj
+/F8 1 Tf
+8.7381 0 Td
+0 Tc
+(classes)Tj
+/F6 1 Tf
+2.8333 0 Td
+0.0025 Tc
+(.  You then associate data and procedures with the appropriate classes,)Tj
+-11.5714 -1.1905 Td
+0.0049 Tc
+(encapsulating the class and its behavior in a single unit.)Tj
+0 -1.8095 Td
+0 Tc
+(This approach makes the procedures more cohesive, since they deal only with the specific, well-defined)Tj
+0 -1.1905 Td
+(functions associated with the kind of object.  Usually, you will find that you don\222t have to duplicate as much)Tj
+0 -1.1905 Td
+(code because you\222ve put it in a single place associated with the object, and you can ensure that code changes)Tj
+0 -1.1905 Td
+0.0013 Tc
+(do not affect other parts of a library or application.  Also, each individual procedure tends to be a lot less)Tj
+0 -1.1905 Td
+0 Tc
+(complex.)Tj
+0 -1.8095 Td
+0.0041 Tc
+(On the other hand, this approach results in a large number of procedures and increases the number of)Tj
+0 -1.1905 Td
+0.0035 Tc
+(procedure calls in the system, which in turn leads to increasing navigation through the code in the debugger)Tj
+0 -1.1905 Td
+0.0021 Tc
+(and a potential performance decrease due to the large number of )Tj
+/F8 1 Tf
+26.0952 0 Td
+0 Tc
+(Call procedure)Tj
+/F6 1 Tf
+6.119 0 Td
+( commands.)Tj
+-32.2143 -1.8095 Td
+0.0013 Tc
+(For example, if your application has several features \(windows, commands, and so on\) relating to)Tj
+0 -1.1905 Td
+0.0006 Tc
+(customers, you could organize all the features into a single menu object, M_CUSTOMERS, and a single file)Tj
+0 -1.1905 Td
+0.0018 Tc
+(format, F_CUSTOMERS.  You could then place all the procedures in the system that write to fields in that)Tj
+0 -1.1905 Td
+0 Tc
+(file format in the M_CUSTOMERS menu \(aside from the specific window field procedures for entering data)Tj
+0 -1.1905 Td
+0.0008 Tc
+(into the fields\).  Then wherever you need to refer to a customer, you call procedures in that menu to process)Tj
+0 -1.1905 Td
+0.008 Tc
+(the data.)Tj
+ET
+
+endstream
+endobj
+11 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Width 74
+/Height 52
+/ColorSpace 12 0 R
+/BitsPerComponent 8
+/Length 328
+>>
+stream
+J3RF<3$]7K#D>EP:q/UcqYu@>@So+\<\5,H7UiUse93tsO@1=V)'kM8,Ek`2;7Tr?
+>n34FAC?:?iVtg+:$5GhPa6#HTLJ&9)C.q17AA2h;jq7bSP?%]l;\`;,-=>8enItd
+`HJq%YZP^@MVVlOA[,EU<kDq'X(JYB/hrfSeu*`(?)<l;-'n?UZraI%$hb'%J[XQX
+<k-Ek%>;<%nl\$W>5``ZAoeX,p,a@eccgIa*,KCLRac'COZabKhl`5R17LC,>@B&5
+mIckbf'@OoT5ZbP.6eK(`fKP4>cn;fIEpYj2Z54_;dIu&6T\SfkB7(0J:I~>
+endstream
+endobj
+12 0 obj
+[ /Indexed /DeviceRGB 255 13 0 R ]
+endobj
+13 0 obj
+<<
+/Filter [ /ASCII85Decode /LZWDecode ]
+/Length 577
+>>
+stream
+J,g]_#S7%CJ:^&En72V&*5HGG'T@g!Ah<t3\RQ5GbSAt7>C[g`npFmFIkQl3ns0-L
+^F=ZT8*BF<IV=5"-g$?_UOHo)+3LI[q4/*^6sn=\oLJikI_V?$&+p)(6%;^Le0">a
+qgN<e5M)+ljo'J>?@UR^n+j)is(kKc(\YlIZ8"Y6b%B-aNIKV>]U/+cK)D^b/MG;j
+o,1:9;)lG8-^^;iSl:B/TB10B4Kb$/Q.,5#g7B'a=2`9tEpOLS_hFH1EAIDb_Z_d(
+iFY#29ZAeBPYC638t=2CDOTUjq4/kEEPe2?-PNMMidGa88u3P"eK1VLV;(04r062d
+<N4:p2YlHX;:hFBl>u8S^3se>c6W-&S=]#TW!QBTS>aT)`4.43&p2!sBkkZD0WHU=
+mQ7U6ir,]IgUa/Yl:T'kWN&9cUq>olWhc[GMNY-KcN9-'XK*8*[&JmcRdi![Wg^N%
+.VaR$]S_#sX"90lU=$8D)c#%pBq%Yb47>i)rj\u/9[,rI\uQYsWj>Hl91lk8XKH<L
+\sC$L9ZX<:l^@Hk'EnM.KFeCb$TfRH]^V%/a8,i~>
+endstream
+endobj
+xref
+0 14
+0000000000 65535 f 
+0000000015 00000 n 
+0000000074 00000 n 
+0000000114 00000 n 
+0000000163 00000 n 
+0000000352 00000 n 
+0000000480 00000 n 
+0000001876 00000 n 
+0000002001 00000 n 
+0000002127 00000 n 
+0000002173 00000 n 
+0000004730 00000 n 
+0000005208 00000 n 
+0000005259 00000 n 
+trailer
+<<
+/Size 14
+/Root 3 0 R
+/Info 2 0 R
+>>
+startxref
+5926
+%%EOF
