@@ -4,6 +4,8 @@ version = "0.1.0"
 description = "OMNIS IDE Low-Level Operations - Tools for working with OMNIS Studio"
 requires-python = ">=3.10"
 dependencies = [
+    "anthropic>=0.72.0",
     "markitdown[pdf]>=0.0.1",
     "pypdf2>=3.0.0",
+    "python-dotenv>=1.2.1",
 ]
