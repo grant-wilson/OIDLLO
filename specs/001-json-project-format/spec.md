@@ -44,7 +44,7 @@ An Omnis developer has an existing Omnis library file and wants to convert it to
 
 **Acceptance Scenarios**:
 
-1. **Given** an Omnis library with multiple windows, menus, and tables, **When** the developer initiates export, **Then** a complete project directory is created with the `.omnisproj` root file and separate component files maintaining all attributes and relationships
+1. **Given** an Omnis library with multiple windows, menus, and files, **When** the developer initiates export, **Then** a complete project directory is created with the `.omnisproj` root file and separate component files maintaining all attributes and relationships
 2. **Given** a library with complex window classes containing multiple methods, **When** export is executed, **Then** each window is represented as a JSON file with an ordered array of procedure file paths, and each method is saved as a separate procedure file with valid Omnis code
 3. **Given** a library with custom menus and menu hierarchies, **When** export completes, **Then** all menu definitions are preserved in their respective JSON files with correct parent-child relationships and references to menu procedure code
 
@@ -98,7 +98,7 @@ An Omnis developer wants to use external tools to manage their project - such as
 ### Functional Requirements
 
 - **FR-001**: System MUST define a root `.omnisproj` JSON file that contains all writable library-level attributes and references to all component files
-- **FR-002**: System MUST define separate JSON schemas for each Omnis component type (windows, menus, tables, reports, schemas, classes, tasks, etc.)
+- **FR-002**: System MUST define separate JSON schemas for each Omnis component type (windows, menus, files, reports, searches)
 - **FR-003**: System MUST support schema inheritance where common attributes across component types are defined in shared base schemas
 - **FR-004**: System MUST represent each window or menu as a JSON file containing its attributes and an ordered array of file paths to associated procedure files
 - **FR-005**: System MUST store each procedure's code in a separate text file containing pure Omnis programming language code
@@ -123,10 +123,10 @@ An Omnis developer wants to use external tools to manage their project - such as
 ### Key Entities
 
 - **OmnisProject**: Root entity representing the entire library, contains library-level attributes, project settings, and references to all component files
-- **Component**: Base entity for all Omnis components (windows, menus, tables, etc.), contains common attributes like name, description, and procedure references
+- **Component**: Base entity for all Omnis components (windows, menus, files, reports, searches), contains common attributes like name, description, and procedure references
 - **Window**: Specialized component representing an Omnis window class, contains layout information, field definitions, and references to window procedure files
 - **Menu**: Specialized component representing an Omnis menu, contains menu structure, menu items, and references to menu command procedures
-- **Table**: Specialized component representing an Omnis table or schema class, contains field definitions, indexes, and references to table procedures
+- **File**: Specialized component representing an Omnis file (data structure definition), contains field definitions, indexes, and references to file procedures
 - **ProcedureFile**: Text file containing Omnis programming language code for a specific method or procedure
 - **ResourceFile**: Binary file (image, icon, or other resource) stored in native format with references from component JSON files
 - **Schema**: JSON Schema definition files that define the structure and validation rules for each component type
@@ -153,7 +153,7 @@ An Omnis developer wants to use external tools to manage their project - such as
 - **SC-002**: All component attributes that are writable in Omnis Studio are correctly represented in the JSON format and preserved through round-trip operations
 - **SC-003**: Procedure code files can be edited in any text editor and changes are correctly incorporated when the project is imported
 - **SC-004**: Validation of a JSON project against schemas completes in under 5 seconds for projects with up to 500 components
-- **SC-005**: Export of a medium-complexity library (100 windows, 50 menus, 200 procedures) completes in under 30 seconds
+- **SC-005**: Export of a medium-complexity library (100 windows, 50 menus, 20 files, 200 procedures) completes in under 30 seconds
 - **SC-006**: Import of a JSON project recreates a working Omnis library with all relationships and dependencies intact
 - **SC-007**: Schema validation identifies and reports all schema violations with clear, actionable error messages
 - **SC-008**: The JSON format is human-readable and can be effectively reviewed in standard diff tools for version control
