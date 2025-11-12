@@ -19,6 +19,11 @@
 - Q: When importing a JSON project that references external Omnis libraries, how should these be handled? → A: Import fails if any external library reference is detected (no external library support)
 - Q: How should binary data or resources embedded in Omnis components be represented in the JSON format? → A: Store binary resources as separate files (PNG, ICO, etc.) with references in JSON
 - Q: What level of schema validation should be performed during import? → A: Strict validation on required fields, warnings on unknown fields (allow forward compatibility)
+- Q: For component attributes that reference other objects (like `$objs`, `$bobjs`, `$fvars` groups), how should the JSON schema represent these nested object collections? → A: Each group has dedicated schema object type with array of typed children (e.g., `fields: Field[]`, `buttons: Button[]`)
+- Q: Should any read-only attributes (like `$ident`, `$moddate`, `$createdate`, `$disksize`) be stored in the JSON format? → A: Store only date/time metadata (creation, modification) for human reference, exclude runtime IDs
+- Q: When exporting to JSON, how should complex UI layouts (window field positions, sizes, z-order) be represented? → A: Structured JSON with explicit coordinate/layout properties for each UI element (x, y, width, height, z-order)
+- Q: For table structure JSON schemas (mirroring `$datahead` and field definitions), how should field data types and constraints be validated? → A: JSON schema enums for Omnis data types (kCharacter, kNumber, kDate, etc.) with nested constraint objects (maxLength, precision, etc.)
+- Q: For the `.omnisproj` root file schema (representing library-level attributes), what organizational structure should be used for referencing component files? → A: Grouped by component type with relative paths (e.g., `windows: ["windows/main.json"], menus: ["menus/edit.json"]`)
 
 ## User Scenarios & Testing *(mandatory)*
 
@@ -103,11 +108,14 @@ An Omnis developer wants to use external tools to manage their project - such as
 ### Functional Requirements
 
 - **FR-001**: System MUST define a root `.omnisproj` JSON file that contains all writable library-level attributes and references to all component files
+- **FR-001a**: The `.omnisproj` root file MUST organize component references grouped by type with relative paths (e.g., `windows: ["windows/main.json"], menus: ["menus/edit.json"]`), mirroring Omnis' internal `$formats` organization by type and enabling clean version control diffs and partial imports
 - **FR-002**: System MUST define separate JSON schemas for each Omnis 7 component type (windows, menus, tables/files, reports, searches)
+- **FR-002a**: System MUST represent nested object collections (like `$objs`, `$bobjs`, `$fvars` groups from Format attributes) using dedicated schema object types with strongly-typed arrays of children (e.g., `fields: Field[]`, `buttons: Button[]`), mirroring Omnis' internal attribute structure
 - **FR-003**: System MUST support schema inheritance where common attributes across component types are defined in shared base schemas
 - **FR-004**: System MUST represent each window or menu as a JSON file containing its attributes and an ordered array of procedure entries, where each entry contains metadata (procedure name, attributes) and a file path to the procedure code file
 - **FR-005**: System MUST store each procedure's code in a separate text file containing pure Omnis programming language code
 - **FR-005a**: System MUST store binary resources (images, icons, custom resources) as separate files in their native formats with relative path references in component JSON files
+- **FR-005b**: System MUST represent complex UI layouts (window field positions, sizes, z-order) as structured JSON with explicit coordinate and layout properties for each UI element, avoiding opaque binary representations; this ensures layouts are human-readable, diff-friendly, and editable
 - **FR-006**: System MUST provide an export function accessible via menu commands in the Omnis 7 library that converts an existing Omnis library to the JSON project format
 - **FR-007**: System MUST provide an import function accessible via menu commands in the Omnis 7 library that converts a JSON project back into an Omnis library file
 - **FR-007a**: System MUST provide minimal template files (.omnisproj root file, basic window/menu templates) that developers can copy and customize to bootstrap new projects manually
@@ -118,12 +126,13 @@ An Omnis developer wants to use external tools to manage their project - such as
 - **FR-010a**: Schema validation MUST strictly enforce all required fields and data types, but MUST allow unknown fields with warnings to support forward compatibility with future schema versions
 - **FR-011**: System MUST maintain the order of procedures as specified in the ordered array within component JSON files
 - **FR-012**: System MUST handle all Omnis data types and attributes that can be set programmatically
+- **FR-012a**: System MUST validate table/file field data types using JSON schema enums for Omnis data types (kCharacter, kNumber, kDate, kBoolean, etc.) with nested constraint objects for type-specific validations (maxLength for character fields, precision/scale for numeric fields, etc.), mirroring Omnis internal field definition structure
 - **FR-013**: System MUST provide clear error messages when schema validation fails, including file path, line number, and specific validation error
 - **FR-013a**: When import fails partway through, system MUST leave partially imported components in the library and provide a detailed error report indicating which components failed and why, allowing developers to manually fix issues and retry
 - **FR-014**: System MUST support relative file paths in all component references to enable project portability
 - **FR-015**: System MUST handle special characters and encoding in procedure code files using UTF-8 with BOM encoding for maximum compatibility with text editors and version control systems
 - **FR-016**: System MUST preserve component metadata (creation date, modification date, author information) in JSON files, relying on external version control systems (such as Git) for version history tracking
-- **FR-017**: System MUST exclude read-only and calculated attributes from JSON files, storing only writable attributes that can be set during import
+- **FR-017**: System MUST exclude read-only and calculated attributes from JSON files, storing only writable attributes that can be set during import; EXCEPTION: creation date and modification date metadata MUST be stored for human reference but are not re-applied during import (runtime-generated values like `$ident`, `$disksize` are excluded)
 - **FR-018**: System MAY optionally export table/file data records to separate data files (JSON or CSV format), and import MUST support creating tables/files without data (structure-only import)
 
 ### Key Entities
