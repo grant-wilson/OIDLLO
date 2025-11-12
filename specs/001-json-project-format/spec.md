@@ -10,6 +10,11 @@
 ### Session 2025-11-11
 
 - Q: For bootstrapping new projects, what approach should be used to help developers create JSON projects manually? → A: Provide minimal template files (.omnisproj, basic window/menu templates) that developers can copy and customize
+- Q: Should the format target Omnis 7 exclusively or support multiple Omnis versions? → A: Target Omnis 7 exclusively - format represents only Omnis 7 components and attributes
+- Q: Should the format support all Omnis 7 component types from the start, or focus on a prioritized subset? → A: All Omnis 7 component types (windows, menus, tables/files, reports, searches)
+- Q: How should developers access and execute the export/import functionality? → A: Omnis 7 library with menu commands that developers install and run from within Omnis
+- Q: How should procedures be organized in the JSON format for Omnis 7 components? → A: Single ordered array with metadata
+- Q: How should the import handle existing data records in tables/files when converting from JSON? → A: Support optional data export/import - JSON can include data files but import works without them
 - Q: When an import fails partway through, what should happen to maintain system reliability? → A: Leave partially imported components and report errors for developer to manually fix
 - Q: When importing a JSON project that references external Omnis libraries, how should these be handled? → A: Import fails if any external library reference is detected (no external library support)
 - Q: How should binary data or resources embedded in Omnis components be represented in the JSON format? → A: Store binary resources as separate files (PNG, ICO, etc.) with references in JSON
@@ -98,13 +103,13 @@ An Omnis developer wants to use external tools to manage their project - such as
 ### Functional Requirements
 
 - **FR-001**: System MUST define a root `.omnisproj` JSON file that contains all writable library-level attributes and references to all component files
-- **FR-002**: System MUST define separate JSON schemas for each Omnis component type (windows, menus, files, reports, searches)
+- **FR-002**: System MUST define separate JSON schemas for each Omnis 7 component type (windows, menus, tables/files, reports, searches)
 - **FR-003**: System MUST support schema inheritance where common attributes across component types are defined in shared base schemas
-- **FR-004**: System MUST represent each window or menu as a JSON file containing its attributes and an ordered array of file paths to associated procedure files
+- **FR-004**: System MUST represent each window or menu as a JSON file containing its attributes and an ordered array of procedure entries, where each entry contains metadata (procedure name, attributes) and a file path to the procedure code file
 - **FR-005**: System MUST store each procedure's code in a separate text file containing pure Omnis programming language code
 - **FR-005a**: System MUST store binary resources (images, icons, custom resources) as separate files in their native formats with relative path references in component JSON files
-- **FR-006**: System MUST provide an export function that converts an existing Omnis library to the JSON project format
-- **FR-007**: System MUST provide an import function that converts a JSON project back into an Omnis library file
+- **FR-006**: System MUST provide an export function accessible via menu commands in the Omnis 7 library that converts an existing Omnis library to the JSON project format
+- **FR-007**: System MUST provide an import function accessible via menu commands in the Omnis 7 library that converts a JSON project back into an Omnis library file
 - **FR-007a**: System MUST provide minimal template files (.omnisproj root file, basic window/menu templates) that developers can copy and customize to bootstrap new projects manually
 - **FR-008**: System MUST preserve all functional behavior during export-import round trips (data integrity, method execution, UI layout, etc.)
 - **FR-009**: System MUST preserve component relationships and dependencies (window inheritance, menu attachments, schema references, etc.)
@@ -119,26 +124,31 @@ An Omnis developer wants to use external tools to manage their project - such as
 - **FR-015**: System MUST handle special characters and encoding in procedure code files using UTF-8 with BOM encoding for maximum compatibility with text editors and version control systems
 - **FR-016**: System MUST preserve component metadata (creation date, modification date, author information) in JSON files, relying on external version control systems (such as Git) for version history tracking
 - **FR-017**: System MUST exclude read-only and calculated attributes from JSON files, storing only writable attributes that can be set during import
+- **FR-018**: System MAY optionally export table/file data records to separate data files (JSON or CSV format), and import MUST support creating tables/files without data (structure-only import)
 
 ### Key Entities
 
 - **OmnisProject**: Root entity representing the entire library, contains library-level attributes, project settings, and references to all component files
-- **Component**: Base entity for all Omnis components (windows, menus, files, reports, searches), contains common attributes like name, description, and procedure references
+- **Component**: Base entity for all Omnis 7 components (windows, menus, tables/files, reports, searches), contains common attributes like name, description, and procedure references
 - **Window**: Specialized component representing an Omnis window class, contains layout information, field definitions, and references to window procedure files
 - **Menu**: Specialized component representing an Omnis menu, contains menu structure, menu items, and references to menu command procedures
-- **File**: Specialized component representing an Omnis file (data structure definition), contains field definitions, indexes, and references to file procedures
+- **File**: Specialized component representing an Omnis 7 table/file (data structure definition), contains field definitions, indexes, and references to file procedures
+- **Report**: Specialized component representing an Omnis 7 report, contains report layout, sections, fields, and references to report procedures
+- **Search**: Specialized component representing an Omnis 7 search format, contains search criteria definitions and references to search procedures
 - **ProcedureFile**: Text file containing Omnis programming language code for a specific method or procedure
 - **ResourceFile**: Binary file (image, icon, or other resource) stored in native format with references from component JSON files
 - **Schema**: JSON Schema definition files that define the structure and validation rules for each component type
 
 ### Compatibility Requirements
 
-- **Omnis Version**: Target Omnis Studio 10.x and later (the format should be version-agnostic where possible, with version metadata stored in `.omnisproj`)
+- **Omnis Version**: Target Omnis 7 exclusively - the format represents only Omnis 7 components, attributes, and programming language features (version metadata stored in `.omnisproj`)
 - **Schema Version**: Include a schema version identifier in all JSON files to support format evolution and backward compatibility
 - **Round-Trip**: All functional attributes, relationships, and code must be preserved exactly through export-import cycles; any loss of functionality or data corruption is considered a critical defect
 
 ### Assumptions
 
+- **Delivery Mechanism**: The export/import functionality will be delivered as an Omnis 7 library with menu commands that developers install and run from within the Omnis environment. This provides seamless integration with the Omnis workflow.
+- **Data Handling**: The JSON format focuses primarily on application structure and code. Data export is optional - tables/files can be exported with or without their data records. Import always works structure-only; data can be loaded separately using standard Omnis data import tools. This aligns with version control best practices where application code and production data are managed separately.
 - **Character Encoding**: UTF-8 with BOM will be used for all procedure code text files, ensuring broad compatibility with modern text editors and version control systems. Any conversion from Omnis internal encoding will be handled transparently during export/import.
 - **Version Control**: The JSON format will store current metadata (creation date, modification date, author) but will not include embedded version history. Version history tracking is delegated to external version control systems (Git, SVN, etc.), following standard modern development practices.
 - **Attribute Scope**: Only writable attributes will be included in JSON files. Read-only and calculated attributes will be excluded to maintain clean, editable project files and will be recalculated during import as needed.
