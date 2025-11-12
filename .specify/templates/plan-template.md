@@ -31,7 +31,11 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+- [ ] **Schema-First**: All new formats have JSON schemas defined
+- [ ] **Round-Trip Fidelity**: Import/export preserves all functionality
+- [ ] **Source Control Friendly**: Changes produce readable diffs
+- [ ] **Omnis Language Preservation**: Language semantics maintained
+- [ ] **Modular Architecture**: Components properly separated
 
 ## Project Structure
 

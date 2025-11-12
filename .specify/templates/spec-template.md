@@ -100,6 +100,12 @@
 - **[Entity 1]**: [What it represents, key attributes without implementation]
 - **[Entity 2]**: [What it represents, relationships to other entities]
 
+### Compatibility Requirements *(include if feature involves Omnis formats)*
+
+- **Omnis Version**: [Target Omnis Studio version]
+- **Schema Version**: [Target schema version if applicable]
+- **Round-Trip**: [Specify what must be preserved]
+
 ## Success Criteria *(mandatory)*
 
 <!--

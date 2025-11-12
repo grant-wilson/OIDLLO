@@ -69,6 +69,13 @@ Examples of foundational tasks (adjust based on your project):
 - [ ] T008 Configure error handling and logging infrastructure
 - [ ] T009 Setup environment configuration management
 
+**For Omnis format features** (if applicable):
+
+- [ ] T0XX Define/update JSON schema for format type
+- [ ] T0XX Create schema validation tests
+- [ ] T0XX Create example JSON files for validation
+- [ ] T0XX Setup round-trip test infrastructure
+
 **Checkpoint**: Foundation ready - user story implementation can now begin in parallel
 
 ---

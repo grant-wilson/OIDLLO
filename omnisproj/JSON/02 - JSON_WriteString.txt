@@ -1,7 +1,0 @@
-; JSON_WriteString(refnum, value)
-Parameter refnum (Long integer)
-Parameter value (Character 10000000)
-Local variable esc (Character 10000000)
-Call procedure JSON/0 (value) {JSON_EscapeText} with return value esc
-Call procedure JSON/1 (refnum, con('"',esc,'"')) {JSON_Write}
-Quit procedure

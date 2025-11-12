@@ -1,50 +1,95 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!-- Sync Impact Report
+Version change: N/A → 1.0.0 (Initial constitution)
+Added sections:
+  - Core Principles (5 principles)
+  - Compatibility Standards
+  - Development Workflow
+  - Governance
+Templates requiring updates: 
+  ✅ plan-template.md - added constitution check gates
+  ✅ spec-template.md - added compatibility requirements section
+  ✅ tasks-template.md - added schema validation task examples
+Follow-up TODOs: 
+  - Determine initial ratification date for constitution
+-->
+
+# OIDLLO Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Schema-First Development
+All Omnis format objects MUST be defined by JSON schemas before implementation. Schema validation MUST pass before any format is accepted. Schema changes require version increments and migration documentation. This ensures consistency and interoperability across all tools.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Round-Trip Fidelity (NON-NEGOTIABLE)
+Export followed by import MUST produce functionally identical Omnis libraries. No data loss, no behavior changes, no structural modifications. This principle is the foundation of trust for version control and collaboration.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Source Control Friendly
+All exported formats MUST be plain text JSON with deterministic ordering, meaningful file names following conventions, and support for incremental changes. Binary data MUST be base64 encoded with clear documentation. This enables effective diff, merge, and review workflows.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Omnis Language Preservation
+The project MUST preserve Omnis programming language semantics exactly. Command text, variable scoping, data types, and control flow MUST match Omnis Studio behavior. Parser implementations MUST handle all documented Omnis constructs. This ensures code portability and developer familiarity.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Modular Architecture
+Components MUST be separable: schema definitions independent of implementation, import/export tools independent of runtime, parsers independent of generators. Each module MUST have clear interfaces and be independently testable.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+## Compatibility Standards
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+### Omnis Version Support
+- Primary target: Omnis Studio 10.x and later
+- Legacy support: Best effort for Omnis 7+ through conversion utilities
+- Forward compatibility: Schema versioning to support future Omnis releases
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+### Platform Requirements
+- JSON Schema: Draft-07 or later
+- Character encoding: UTF-8 throughout
+- Line endings: Normalized to LF in repository, preserved in working copies
+- Path separators: Forward slashes in JSON, platform-specific in tools
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+## Development Workflow
+
+### Schema Changes
+1. Propose change with rationale and impact analysis
+2. Update schema with version increment
+3. Update example files to validate schema
+4. Document migration path for existing projects
+5. Update import/export tools to handle new schema
+
+### Testing Requirements
+- Unit tests for each schema validation
+- Round-trip tests for every format type (window, file, menu, report, search)
+- Integration tests for complete project import/export
+- Regression tests for known edge cases
+- Performance tests for large libraries (>1000 objects)
+
+### Code Review Checklist
+- [ ] Schema validation passes
+- [ ] Round-trip tests pass
+- [ ] Documentation updated
+- [ ] Examples provided
+- [ ] Breaking changes documented
+- [ ] Version numbers updated appropriately
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+### Amendment Procedure
+Constitution amendments require:
+1. Written proposal with rationale
+2. Impact assessment on existing principles
+3. Review period of at least 3 days
+4. Documentation of decision and migration plan
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+### Version Policy
+- MAJOR: Breaking changes to schemas or core principles
+- MINOR: New format support, additional features
+- PATCH: Bug fixes, documentation, non-breaking improvements
+
+### Compliance Verification
+- All pull requests MUST reference relevant principles
+- Schema changes MUST include validation tests
+- Breaking changes MUST include migration documentation
+- Complex features MUST justify complexity against Principle V (Modular Architecture)
+
+### Development Guidance
+Use the documentation index at `/docs/index.md` for understanding the Omnis programming environment. Refer to `/docs/dev/` for developer guides and `/docs/ref/` for command reference when implementing Omnis language features.
+
+**Version**: 1.0.0 | **Ratified**: TODO(RATIFICATION_DATE): Initial adoption date unknown | **Last Amended**: 2025-11-11

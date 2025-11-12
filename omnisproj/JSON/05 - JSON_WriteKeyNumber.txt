@@ -1,6 +1,0 @@
-; JSON_WriteKeyNumber(refnum, key, num)
-Parameter refnum (Long integer)
-Parameter key (Character 255)
-Parameter num (Number)
-Call procedure JSON/2 (refnum, con('"',key,'":',num))
-Quit procedure
