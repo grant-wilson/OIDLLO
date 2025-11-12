@@ -1,0 +1,76 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://oidllo.org/schemas/search.schema.json",
+  "title": "Search",
+  "description": "Schema for Omnis search format",
+  "allOf": [
+    {
+      "$ref": "base/component.schema.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "componentType": {
+          "const": "search"
+        },
+        "attributes": {
+          "type": "object",
+          "properties": {
+            "targetFile": {
+              "type": "string",
+              "pattern": "^[a-zA-Z][a-zA-Z0-9_]{0,31}$",
+              "description": "Name of file/table to search"
+            }
+          },
+          "required": ["targetFile"],
+          "additionalProperties": true
+        },
+        "searchFields": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/searchField"
+          },
+          "minItems": 1,
+          "description": "Array of search field definitions"
+        }
+      },
+      "required": ["searchFields"]
+    }
+  ],
+  "definitions": {
+    "searchField": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "pattern": "^[a-zA-Z][a-zA-Z0-9_]{0,31}$",
+          "description": "Search field name"
+        },
+        "targetField": {
+          "type": "string",
+          "description": "Target file field to search"
+        },
+        "operator": {
+          "type": "string",
+          "enum": ["equals", "notEquals", "greaterThan", "lessThan", "greaterOrEqual", "lessOrEqual", "contains", "startsWith", "endsWith"],
+          "description": "Search operator"
+        },
+        "fieldType": {
+          "type": "string",
+          "enum": ["editfield", "dropdown", "datepicker", "checkbox"],
+          "description": "UI field type for search criteria"
+        },
+        "layout": {
+          "$ref": "base/field-layout.schema.json",
+          "description": "Position and size information"
+        },
+        "attributes": {
+          "type": "object",
+          "description": "Field-specific attributes",
+          "additionalProperties": true
+        }
+      },
+      "required": ["name", "targetField", "operator", "fieldType", "layout"]
+    }
+  }
+}

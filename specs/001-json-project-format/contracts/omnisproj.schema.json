@@ -1,0 +1,95 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://oidllo.org/schemas/omnisproj.schema.json",
+  "title": "OmnisProject",
+  "description": "Root schema for Omnis project format (.omnisproj file)",
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$",
+      "description": "Format version identifier (semantic version)"
+    },
+    "projectName": {
+      "type": "string",
+      "pattern": "^[a-zA-Z][a-zA-Z0-9_]{0,31}$",
+      "description": "Name of the Omnis library (valid identifier)"
+    },
+    "omnisVersion": {
+      "type": "string",
+      "pattern": "^7\\.\\d+$",
+      "description": "Target Omnis Studio version (e.g., '7.0')"
+    },
+    "metadata": {
+      "$ref": "base/metadata.schema.json",
+      "description": "Creation and modification information"
+    },
+    "libraryAttributes": {
+      "type": "object",
+      "description": "Library-level writable attributes",
+      "properties": {
+        "$copyright": {
+          "type": "string",
+          "description": "Copyright information"
+        },
+        "$author": {
+          "type": "string",
+          "description": "Library author"
+        },
+        "$desc": {
+          "type": "string",
+          "description": "Library description"
+        }
+      },
+      "additionalProperties": true
+    },
+    "components": {
+      "type": "object",
+      "description": "References to all component files organized by type",
+      "properties": {
+        "windows": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[^\\\\]+\\.json$"
+          },
+          "description": "Relative paths to window JSON files"
+        },
+        "menus": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[^\\\\]+\\.json$"
+          },
+          "description": "Relative paths to menu JSON files"
+        },
+        "tables": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[^\\\\]+\\.json$"
+          },
+          "description": "Relative paths to table/file JSON files"
+        },
+        "reports": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[^\\\\]+\\.json$"
+          },
+          "description": "Relative paths to report JSON files"
+        },
+        "searches": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[^\\\\]+\\.json$"
+          },
+          "description": "Relative paths to search JSON files"
+        }
+      },
+      "required": ["windows", "menus", "tables", "reports", "searches"]
+    }
+  },
+  "required": ["schemaVersion", "projectName", "omnisVersion", "metadata", "libraryAttributes", "components"]
+}

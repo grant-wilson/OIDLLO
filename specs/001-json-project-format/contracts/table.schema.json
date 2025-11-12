@@ -1,0 +1,143 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://oidllo.org/schemas/table.schema.json",
+  "title": "Table",
+  "description": "Schema for Omnis table/file (data structure definition)",
+  "allOf": [
+    {
+      "$ref": "base/component.schema.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "componentType": {
+          "const": "table"
+        },
+        "attributes": {
+          "type": "object",
+          "properties": {
+            "fileType": {
+              "type": "string",
+              "enum": ["datafile", "memory"],
+              "description": "Type of file"
+            }
+          },
+          "required": ["fileType"],
+          "additionalProperties": true
+        },
+        "tableFields": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/tableField"
+          },
+          "minItems": 1,
+          "description": "Array of field definitions"
+        },
+        "indexes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/indexDefinition"
+          },
+          "description": "Array of index definitions"
+        },
+        "data": {
+          "type": "string",
+          "description": "Optional reference to data export file"
+        }
+      },
+      "required": ["tableFields"]
+    }
+  ],
+  "definitions": {
+    "tableField": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "pattern": "^[a-zA-Z][a-zA-Z0-9_]{0,31}$",
+          "description": "Field name"
+        },
+        "dataType": {
+          "type": "string",
+          "enum": ["kCharacter", "kNumber", "kDate", "kBoolean", "kInteger", "kLongint", "kBinary", "kTime", "kDateTime", "kPicture"],
+          "description": "Omnis data type"
+        },
+        "constraints": {
+          "$ref": "#/definitions/fieldConstraints",
+          "description": "Type-specific constraints"
+        },
+        "attributes": {
+          "type": "object",
+          "description": "Additional field attributes",
+          "additionalProperties": true
+        }
+      },
+      "required": ["name", "dataType", "constraints"]
+    },
+    "fieldConstraints": {
+      "type": "object",
+      "properties": {
+        "maxLength": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Maximum string length (for kCharacter)"
+        },
+        "precision": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Total digits (for kNumber)"
+        },
+        "scale": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Decimal places (for kNumber)"
+        },
+        "maxSize": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Maximum binary size in bytes (for kBinary)"
+        },
+        "required": {
+          "type": "boolean",
+          "description": "Cannot be null"
+        },
+        "unique": {
+          "type": "boolean",
+          "description": "Must be unique"
+        },
+        "defaultValue": {
+          "description": "Default value (type depends on field data type)"
+        }
+      },
+      "additionalProperties": false
+    },
+    "indexDefinition": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "pattern": "^[a-zA-Z][a-zA-Z0-9_]{0,31}$",
+          "description": "Index name"
+        },
+        "fields": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1,
+          "description": "Array of field names in index"
+        },
+        "unique": {
+          "type": "boolean",
+          "description": "Is unique index"
+        },
+        "attributes": {
+          "type": "object",
+          "description": "Additional index attributes",
+          "additionalProperties": true
+        }
+      },
+      "required": ["name", "fields"]
+    }
+  }
+}

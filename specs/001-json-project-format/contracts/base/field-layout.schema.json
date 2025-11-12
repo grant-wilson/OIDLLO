@@ -1,0 +1,35 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://oidllo.org/schemas/base/field-layout.schema.json",
+  "title": "FieldLayout",
+  "description": "Position, size, and z-order of a UI element",
+  "type": "object",
+  "properties": {
+    "x": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Left position in pixels"
+    },
+    "y": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Top position in pixels"
+    },
+    "width": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Width in pixels"
+    },
+    "height": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Height in pixels"
+    },
+    "zOrder": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Stacking order (0 = back, higher = front)"
+    }
+  },
+  "required": ["x", "y", "width", "height", "zOrder"]
+}

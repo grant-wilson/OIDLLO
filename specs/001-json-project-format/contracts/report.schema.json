@@ -1,0 +1,139 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://oidllo.org/schemas/report.schema.json",
+  "title": "Report",
+  "description": "Schema for Omnis report definition",
+  "allOf": [
+    {
+      "$ref": "base/component.schema.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "componentType": {
+          "const": "report"
+        },
+        "attributes": {
+          "type": "object",
+          "properties": {
+            "pageSetup": {
+              "$ref": "#/definitions/pageSetup",
+              "description": "Page layout information"
+            }
+          },
+          "required": ["pageSetup"],
+          "additionalProperties": true
+        },
+        "sections": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/reportSection"
+          },
+          "minItems": 1,
+          "description": "Array of report sections"
+        }
+      },
+      "required": ["sections"]
+    }
+  ],
+  "definitions": {
+    "pageSetup": {
+      "type": "object",
+      "properties": {
+        "pageWidth": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Page width in pixels"
+        },
+        "pageHeight": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Page height in pixels"
+        },
+        "marginTop": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Top margin in pixels"
+        },
+        "marginBottom": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Bottom margin in pixels"
+        },
+        "marginLeft": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Left margin in pixels"
+        },
+        "marginRight": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Right margin in pixels"
+        },
+        "orientation": {
+          "type": "string",
+          "enum": ["portrait", "landscape"],
+          "description": "Page orientation"
+        }
+      },
+      "required": ["pageWidth", "pageHeight", "orientation"]
+    },
+    "reportSection": {
+      "type": "object",
+      "properties": {
+        "sectionType": {
+          "type": "string",
+          "enum": ["reportHeader", "pageHeader", "detail", "pageFooter", "reportFooter", "groupHeader", "groupFooter"],
+          "description": "Type of section"
+        },
+        "height": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Section height in pixels"
+        },
+        "fields": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/reportField"
+          },
+          "description": "Fields in this section"
+        },
+        "attributes": {
+          "type": "object",
+          "description": "Section-specific attributes",
+          "additionalProperties": true
+        }
+      },
+      "required": ["sectionType", "height", "fields"]
+    },
+    "reportField": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "pattern": "^[a-zA-Z][a-zA-Z0-9_]{0,31}$",
+          "description": "Field name"
+        },
+        "fieldType": {
+          "type": "string",
+          "enum": ["text", "data", "calculation", "picture", "line", "box"],
+          "description": "Type of report field"
+        },
+        "layout": {
+          "$ref": "base/field-layout.schema.json",
+          "description": "Position and size information"
+        },
+        "dataBinding": {
+          "type": "string",
+          "description": "Bound variable or expression"
+        },
+        "attributes": {
+          "type": "object",
+          "description": "Field-specific attributes",
+          "additionalProperties": true
+        }
+      },
+      "required": ["name", "fieldType", "layout", "attributes"]
+    }
+  }
+}

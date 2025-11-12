@@ -1,0 +1,30 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://oidllo.org/schemas/menu.schema.json",
+  "title": "Menu",
+  "description": "Schema for Omnis menu - a procedure container where procedure labels become menu items. Procedure 0 label = menu title, Procedures 1-20 labels = menu items (single blank = divider, double blank = end of items), Procedures 21-500 = utility procedures",
+  "allOf": [
+    {
+      "$ref": "base/component.schema.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "componentType": {
+          "const": "menu"
+        },
+        "attributes": {
+          "type": "object",
+          "properties": {
+            "menuType": {
+              "type": "string",
+              "enum": ["main", "popup", "utility"],
+              "description": "Type of menu usage"
+            }
+          },
+          "additionalProperties": true
+        }
+      }
+    }
+  ]
+}

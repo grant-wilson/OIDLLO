@@ -1,0 +1,40 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://oidllo.org/schemas/base/component.schema.json",
+  "title": "Component",
+  "description": "Abstract base schema for all Omnis component types",
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$",
+      "description": "Format version identifier (semantic version)"
+    },
+    "componentType": {
+      "type": "string",
+      "enum": ["window", "menu", "table", "report", "search"],
+      "description": "Type of component"
+    },
+    "name": {
+      "type": "string",
+      "pattern": "^[a-zA-Z][a-zA-Z0-9_]{0,31}$",
+      "description": "Component name (valid Omnis identifier, max 32 chars)"
+    },
+    "metadata": {
+      "$ref": "metadata.schema.json",
+      "description": "Creation and modification information"
+    },
+    "attributes": {
+      "type": "object",
+      "description": "Component-specific writable attributes"
+    },
+    "procedures": {
+      "type": "array",
+      "items": {
+        "$ref": "procedure-ref.schema.json"
+      },
+      "description": "Ordered array of procedure references"
+    }
+  },
+  "required": ["schemaVersion", "componentType", "name", "metadata", "attributes", "procedures"]
+}

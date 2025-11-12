@@ -1,0 +1,167 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://oidllo.org/schemas/window.schema.json",
+  "title": "Window",
+  "description": "Schema for Omnis window class",
+  "allOf": [
+    {
+      "$ref": "base/component.schema.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "componentType": {
+          "const": "window"
+        },
+        "attributes": {
+          "type": "object",
+          "properties": {
+            "windowType": {
+              "type": "string",
+              "enum": ["client", "palette", "modal", "popup"],
+              "description": "Type of window"
+            },
+            "width": {
+              "type": "integer",
+              "minimum": 1,
+              "description": "Window width in pixels"
+            },
+            "height": {
+              "type": "integer",
+              "minimum": 1,
+              "description": "Window height in pixels"
+            },
+            "visible": {
+              "type": "boolean",
+              "description": "Initial visibility state"
+            },
+            "resizable": {
+              "type": "boolean",
+              "description": "Can window be resized"
+            },
+            "$superclass": {
+              "type": "string",
+              "description": "Parent class name for inheritance"
+            }
+          },
+          "required": ["windowType", "width", "height"],
+          "additionalProperties": true
+        },
+        "fields": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/windowField"
+          },
+          "description": "Array of UI field definitions"
+        },
+        "buttons": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/buttonField"
+          },
+          "description": "Array of button definitions"
+        },
+        "variables": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/instanceVariable"
+          },
+          "description": "Instance variable definitions"
+        }
+      },
+      "required": ["fields", "buttons"]
+    }
+  ],
+  "definitions": {
+    "windowField": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "pattern": "^[a-zA-Z][a-zA-Z0-9_]{0,31}$",
+          "description": "Field name"
+        },
+        "fieldType": {
+          "type": "string",
+          "enum": ["editfield", "listbox", "checkbox", "radiobutton", "label", "pushbutton", "pictfield", "datepicker", "dropdown"],
+          "description": "Type of field"
+        },
+        "layout": {
+          "$ref": "base/field-layout.schema.json",
+          "description": "Position and size information"
+        },
+        "dataBinding": {
+          "type": "string",
+          "description": "Bound variable or expression"
+        },
+        "attributes": {
+          "type": "object",
+          "description": "Field-specific attributes",
+          "additionalProperties": true
+        }
+      },
+      "required": ["name", "fieldType", "layout", "attributes"]
+    },
+    "buttonField": {
+      "allOf": [
+        {
+          "$ref": "#/definitions/windowField"
+        },
+        {
+          "properties": {
+            "fieldType": {
+              "const": "pushbutton"
+            },
+            "attributes": {
+              "properties": {
+                "caption": {
+                  "type": "string",
+                  "description": "Button text"
+                },
+                "style": {
+                  "type": "string",
+                  "description": "Button style"
+                },
+                "defaultButton": {
+                  "type": "boolean",
+                  "description": "Is default button"
+                },
+                "cancelButton": {
+                  "type": "boolean",
+                  "description": "Is cancel button"
+                }
+              },
+              "required": ["caption"]
+            }
+          }
+        }
+      ]
+    },
+    "instanceVariable": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "pattern": "^[a-zA-Z][a-zA-Z0-9_]{0,31}$",
+          "description": "Variable name"
+        },
+        "dataType": {
+          "type": "string",
+          "enum": ["kCharacter", "kNumber", "kDate", "kBoolean", "kInteger", "kLongint", "kBinary", "kList", "kRow", "kObject"],
+          "description": "Omnis data type"
+        },
+        "scope": {
+          "type": "string",
+          "enum": ["instance", "class", "task"],
+          "description": "Variable scope"
+        },
+        "attributes": {
+          "type": "object",
+          "description": "Additional variable attributes",
+          "additionalProperties": true
+        }
+      },
+      "required": ["name", "dataType", "scope"]
+    }
+  }
+}
