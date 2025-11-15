@@ -44,3 +44,14 @@ uv.lock
 .DS_Store
 Thumbs.db
 
+# ANTLR4 generated files
+Omnis7*.java
+Omnis7*.class
+Omnis7*.py
+Omnis7*.js
+Omnis7*.cs
+Omnis7*.interp
+Omnis7*.tokens
+*.interp
+*.tokens
+.antlr/
