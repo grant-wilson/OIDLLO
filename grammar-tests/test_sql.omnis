@@ -1,0 +1,57 @@
+; Test file for SQL operations
+; Tests database commands and SQL statements
+
+; Start session and configure
+Set current session {mySession}
+Start session {SQLINK}
+Set database version {ORACLE}
+Set hostname {'localhost'}
+Set username {'admin'}
+Set password {'secret'}
+
+; Simple SQL query
+Perform SQL {SELECT * FROM CUSTOMERS}
+If flag true
+   Set current list #L1
+   Define list {CNAME,CADDRESS,CCITY}
+   Build list from select table
+End If
+
+; SQL with parameters
+Perform SQL {SELECT CNAME,CNUMBER FROM CONTACTS WHERE CITY='London'}
+If flag true
+   Build list from select table
+End If
+
+; Cursor operations
+Declare cursor myCursor
+Open cursor myCursor
+Fetch first row
+While flag true
+   ; Process row
+   Calculate #S1 as CNAME
+   OK message {con('Customer: ', #S1)}
+   Fetch next row
+End While
+Close cursor myCursor
+
+; Transaction management
+Commit current session
+Rollback current session
+
+; SQL script
+Begin SQL script
+Set SQL script {
+   CREATE TABLE TEMP_TABLE (
+      ID INTEGER,
+      NAME VARCHAR(50)
+   )
+}
+Execute SQL script
+End SQL script
+
+; Describe commands
+Describe database
+Describe table
+Describe cursors
+Describe sessions

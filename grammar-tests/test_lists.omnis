@@ -1,0 +1,48 @@
+; Test file for list operations
+; Tests list manipulation commands
+
+Local variable L_LIST (List)
+
+; Set and define list
+Set current list L_LIST
+Define list {NAME,PRICE,QUANTITY,TOTAL}
+
+; Add lines to list
+Calculate NAME as 'Product A'
+Calculate PRICE as 10.50
+Calculate QUANTITY as 5
+Calculate TOTAL as PRICE * QUANTITY
+Add line to list
+
+Calculate NAME as 'Product B'
+Calculate PRICE as 25.00
+Calculate QUANTITY as 3
+Calculate TOTAL as PRICE * QUANTITY
+Add line to list
+
+; Loop through list
+For each line in list from 1 to #LN step 1
+   Load from list
+   OK message {con('Product: ', NAME, ' Total: ', TOTAL)}
+End For
+
+; Select and sort
+Select list line(s) (1)
+Sort list
+
+; Search list
+Calculate #S1 as 'Product A'
+Search list
+
+; Clear and merge operations
+Clear line in list
+Delete line in list
+Insert line in list
+Replace line in list
+
+; Deselect
+Deselect list line(s) (1 to #LN)
+
+; Build list from file
+Set current list #L1
+Build list from file

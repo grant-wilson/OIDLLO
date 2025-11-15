@@ -1,0 +1,68 @@
+; Test file for procedures and windows
+; Tests procedure calls, window operations, and file management
+
+; Call procedures
+Call procedure MyWindow/10 (param1, param2)
+Call procedure Utils/5 (#S1, #1)
+Call procedure with return value DataHandler/3 (input) with return value %result
+
+; Call external
+Call external routine MyDLL (arg1, arg2)
+Call external with return value MyFunc (data) with return value #1
+
+; Window operations
+Open window CustomerEntry
+Open window (maximized) ReportView
+Close window CustomerEntry
+Close top window
+Close all windows
+
+; Field manipulation
+Redraw windows
+Redraw named fields (NAME, ADDRESS, CITY)
+Redraw numbered fields (1, 2, 3)
+Enable fields (NAME, PRICE)
+Disable fields (TOTAL)
+Show fields (#1, #2, #3)
+Hide fields (HIDDEN_FIELD)
+
+; File operations
+Open data file CUSTOMERS
+Set current data file CUSTOMERS
+Set main file CUSTOMERS
+Close data file CUSTOMERS
+Close data file
+Clear main file
+Clear all files
+Create data file NEWFILE
+
+; Data operations
+Find first
+Next
+Previous
+Find last
+Clear data
+Enter data
+Prepare for edit
+Update files
+Delete
+Delete with confirmation
+Prepare for insert
+Prepare for insert with current values
+Flush data
+Flush data now
+
+; Messages
+OK message {'Operation complete'}
+Yes/No message {'Continue?'}
+No/Yes message {'Are you sure?'}
+Working message {'Processing...'}
+Close working message
+Sound bell
+
+; Test commands
+Test for a current record
+Test for window open CustomerEntry
+Test for field enabled NAME
+Test for field visible PRICE
+Test if file exists {'data.dat'}

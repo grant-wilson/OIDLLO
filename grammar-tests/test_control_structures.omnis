@@ -1,0 +1,57 @@
+; Test file for control structures
+; Tests If, While, For, Repeat, and Switch statements
+
+Local variable L_NUM (Integer) = 0
+Local variable L_SUM (Integer) = 0
+
+; Test If-End If
+If L_NUM = 0
+   Calculate L_NUM as 10
+   OK message {'Number set to 10'}
+Else If L_NUM < 10
+   Calculate L_NUM as L_NUM + 1
+Else
+   OK message {'Number is greater than or equal to 10'}
+End If
+
+; Test While-End While
+Calculate L_NUM as 1
+While L_NUM <= 5
+   Calculate L_SUM as L_SUM + L_NUM
+   Calculate L_NUM as L_NUM + 1
+End While
+
+; Test For-End For
+For field value %i from 1 to 10 step 1
+   Calculate %total as %total + %i
+End For
+
+; Test Repeat-Until
+Calculate %count as 0
+Repeat
+   Calculate %count as %count + 1
+Until %count >= 5
+
+; Test Switch-End Switch
+Calculate #1 as 2
+Switch
+   Case 1
+      OK message {'One'}
+   Case 2
+      OK message {'Two'}
+   Case 3
+      OK message {'Three'}
+   Default
+      OK message {'Other'}
+End Switch
+
+; Test break and jump
+While kTrue
+   Calculate %i as %i + 1
+   If %i = 5
+      Jump to start of loop
+   End If
+   If %i = 10
+      Break to end of loop
+   End If
+End While

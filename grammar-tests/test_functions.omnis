@@ -1,0 +1,60 @@
+; Test file for functions
+; Tests string, numeric, date, and other functions
+
+Local variable L_TEXT (Character 100)
+Local variable L_NUM (Number 2 dp)
+Local variable L_DATE (Date 1900)
+
+; String functions
+Calculate L_TEXT as con('Hello', ' ', 'World')
+Calculate L_TEXT as upp(L_TEXT)
+Calculate L_TEXT as low(L_TEXT)
+Calculate L_TEXT as cap(L_TEXT)
+Calculate #1 as len(L_TEXT)
+Calculate L_TEXT as mid(L_TEXT, 1, 5)
+Calculate #1 as pos('World', L_TEXT)
+Calculate #1 as asc(L_TEXT, 1)
+Calculate L_TEXT as chr(72, 101, 108, 108, 111)
+
+; Numeric functions
+Calculate L_NUM as abs(-10.5)
+Calculate L_NUM as int(10.7)
+Calculate L_NUM as rnd(10.567, 2)
+Calculate L_NUM as sqr(5)
+Calculate L_NUM as sqrt(25)
+Calculate #1 as mod(10, 3)
+Calculate L_NUM as max(10, 20, 30)
+Calculate L_NUM as min(10, 20, 30)
+Calculate L_NUM as sin(45)
+Calculate L_NUM as cos(45)
+Calculate L_NUM as tan(45)
+Calculate L_NUM as log(100)
+Calculate L_NUM as exp(2)
+
+; Date functions
+Calculate L_DATE as dat(#D)
+Calculate #1 as year(L_DATE)
+Calculate #1 as month(L_DATE)
+Calculate #1 as day(L_DATE)
+Calculate #1 as hour(#T)
+Calculate #1 as minute(#T)
+Calculate #1 as second(#T)
+
+; Calculation functions
+Calculate #S1 as '10+20'
+Test for valid calculation {eval(#S1)}
+If flag true
+   Calculate #1 as eval(#S1)
+   OK message {con('Result: ', #1)}
+End If
+
+; Field functions
+Calculate #S1 as fld('FIELDNAME')
+
+; List functions
+Calculate %list as lst(col1, col2, col3)
+
+; Check function
+If chk('B', 'A', 'C')
+   OK message {'Check passed'}
+End If
