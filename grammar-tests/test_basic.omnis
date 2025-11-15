@@ -1,0 +1,21 @@
+; Test file for basic Omnis 7 syntax
+; This tests variable declarations and simple calculations
+
+Local variable L_COUNT (Integer) = 0
+Local variable L_NAME (Character 50) = 'John Smith'
+Local variable L_PRICE (Number 2 dp) = 99.99
+Local variable L_DATE (Date 1900) = '01/01/2020'
+Local variable L_FLAG (Boolean) = kTrue
+
+; Simple calculations
+Calculate L_COUNT as L_COUNT + 1
+Calculate L_PRICE as L_PRICE * 1.10
+Calculate L_NAME as con('Mr. ', L_NAME)
+
+; Using hash variables
+Calculate #1 as 100
+Calculate #S1 as 'Hello World'
+Calculate #F as 1
+
+; Test OK message
+OK message {con('Count: ', L_COUNT, ' Price: ', L_PRICE)}
