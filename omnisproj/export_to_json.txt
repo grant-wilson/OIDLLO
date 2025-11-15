@@ -255,7 +255,7 @@ If lvFieldCount>0
     
     Calculate lvResult as con(lvResult,'        {')
     Calculate lvResult as con(lvResult,'"name": "',lvEscapedName,'"')
-    Calculate lvResult as con(lvResult,', "type": ',lvFieldType)
+    Calculate lvResult as con(lvResult,', "type": "',lvFieldType,'"')
     Calculate lvResult as con(lvResult,', "subtype": ',lvFieldSubtype)
     Calculate lvResult as con(lvResult,', "sublen": ',lvFieldSublen)
     Calculate lvResult as con(lvResult,'}')
