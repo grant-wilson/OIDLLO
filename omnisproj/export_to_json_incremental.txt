@@ -1,0 +1,553 @@
+; ==============================================================================
+; OMNIS LIBRARY TO JSON EXPORT SYSTEM (INCREMENTAL VERSION)
+; ==============================================================================
+; This version writes to file incrementally to handle large libraries
+; Each section is written as it's generated to avoid memory issues
+; ==============================================================================
+
+; ==============================================================================
+; PROCEDURE: ExportLibraryToJSONIncremental (Main Entry Point)
+; ==============================================================================
+; Description: Main procedure - exports library to JSON with incremental file writes
+; Parameters: 
+;   #1 (Character) - Output file path for JSON
+; ==============================================================================
+
+; Declare local variables
+Local variable lvOutputPath (Character 10000000)
+Local variable lvError (Long int)
+Local variable lvLibName (Character 255)
+Local variable lvFileRef (Long int)
+Local variable lvLine (Character 10000000)
+
+; Initialize
+Calculate lvOutputPath as #1
+Calculate lvError as 0
+Calculate lvLibName as $clib.$name
+
+; Create and open file
+CreateFile (lvOutputPath) with return value lvError
+If lvError<>0
+  OK message {Error creating file: [lvError]}
+  Quit method
+End If
+
+OpenFile (lvOutputPath,lvFileRef) with return value lvError
+If lvError<>0
+  OK message {Error opening file: [lvError]}
+  Quit method
+End If
+
+; Write JSON opening
+Calculate lvLine as '{'
+WriteFile (lvFileRef,lvLine) with return value lvError
+Calculate lvLine as con(chr(13,10),'  "library": "',JSONEscape(lvLibName),'",')
+WriteFile (lvFileRef,lvLine) with return value lvError
+Calculate lvLine as con(chr(13,10),'  "exportDate": "',dat(1),'",')
+WriteFile (lvFileRef,lvLine) with return value lvError
+Calculate lvLine as con(chr(13,10),'  "exportTime": "',tim(1),'",')
+WriteFile (lvFileRef,lvLine) with return value lvError
+
+; Export each section
+Call procedure $cformat.$procs.WriteLibraryAttributes (lvFileRef)
+Call procedure $cformat.$procs.WriteFileFormats (lvFileRef)
+Call procedure $cformat.$procs.WriteWindowFormats (lvFileRef)
+Call procedure $cformat.$procs.WriteMenuFormats (lvFileRef)
+Call procedure $cformat.$procs.WriteReportFormats (lvFileRef)
+Call procedure $cformat.$procs.WriteSearchFormats (lvFileRef)
+Call procedure $cformat.$procs.WriteLibraryVariables (lvFileRef)
+
+; Write JSON closing
+Calculate lvLine as con(chr(13,10),'}')
+WriteFile (lvFileRef,lvLine) with return value lvError
+
+; Close file
+CloseFile (lvFileRef) with return value lvError
+
+If lvError=0
+  OK message {Export completed successfully to [lvOutputPath]}
+Else
+  OK message {Export completed with errors. Error code: [lvError]}
+End If
+
+Quit procedure
+
+; ==============================================================================
+; PROCEDURE: WriteLibraryAttributes
+; ==============================================================================
+; Description: Writes library attributes directly to file
+; Parameters: #1 - File reference number
+; ==============================================================================
+
+; Declare local variables
+Local variable lvFileRef (Long int)
+Local variable lvLine (Character 10000000)
+Local variable lvError (Long int)
+
+Calculate lvFileRef as #1
+
+; Write section start
+Calculate lvLine as con(chr(13,10),'  "libraryAttributes": {')
+WriteFile (lvFileRef,lvLine) with return value lvError
+
+; Write attributes
+Calculate lvLine as con(chr(13,10),'    "name": "',JSONEscape($clib.$name),'",')
+WriteFile (lvFileRef,lvLine) with return value lvError
+
+Calculate lvLine as con(chr(13,10),'    "pathname": "',JSONEscape($clib.$pathname),'",')
+WriteFile (lvFileRef,lvLine) with return value lvError
+
+Calculate lvLine as con(chr(13,10),'    "disksize": ',$clib.$disksize,',')
+WriteFile (lvFileRef,lvLine) with return value lvError
+
+Calculate lvLine as con(chr(13,10),'    "freesize": ',$clib.$freesize,',')
+WriteFile (lvFileRef,lvLine) with return value lvError
+
+Calculate lvLine as con(chr(13,10),'    "shared": ',BoolToJSON($clib.$shared),',')
+WriteFile (lvFileRef,lvLine) with return value lvError
+
+Calculate lvLine as con(chr(13,10),'    "locked": ',BoolToJSON($clib.$locked),',')
+WriteFile (lvFileRef,lvLine) with return value lvError
+
+Calculate lvLine as con(chr(13,10),'    "extension": ',BoolToJSON($clib.$extension),',')
+WriteFile (lvFileRef,lvLine) with return value lvError
+
+Calculate lvLine as con(chr(13,10),'    "userlevel": ',$clib.$userlevel)
+WriteFile (lvFileRef,lvLine) with return value lvError
+
+; Close section
+Calculate lvLine as con(chr(13,10),'  },')
+WriteFile (lvFileRef,lvLine) with return value lvError
+
+Quit procedure
+
+; ==============================================================================
+; PROCEDURE: WriteFileFormats
+; ==============================================================================
+; Description: Writes file formats directly to file
+; Parameters: #1 - File reference number
+; ==============================================================================
+
+; Declare local variables
+Local variable lvFileRef (Long int)
+Local variable lvCount (Long int)
+Local variable lvLine (Character 10000000)
+Local variable lvError (Long int)
+
+Calculate lvFileRef as #1
+Calculate lvCount as $clib.$files.$count
+
+; Write section start
+Calculate lvLine as con(chr(13,10),'  "fileFormats": [')
+WriteFile (lvFileRef,lvLine) with return value lvError
+
+If lvCount>0
+  ; Get list of file formats
+  Set current list #L1
+  Calculate #L1 as $clib.$files.$makelist($ref.$name,$ref.$desc,$ref.$ident)
+  
+  For each line in list from 1 to lvCount step 1
+    Load from list
+    
+    ; Write comma separator
+    If #L>1
+      Calculate lvLine as ','
+      WriteFile (lvFileRef,lvLine) with return value lvError
+    End If
+    
+    ; Write file format
+    Calculate lvLine as con(chr(13,10),'    {')
+    WriteFile (lvFileRef,lvLine) with return value lvError
+    
+    Calculate lvLine as con(chr(13,10),'      "name": "',JSONEscape(#L1.C1),'",')
+    WriteFile (lvFileRef,lvLine) with return value lvError
+    
+    Calculate lvLine as con(chr(13,10),'      "description": "',JSONEscape(#L1.C2),'",')
+    WriteFile (lvFileRef,lvLine) with return value lvError
+    
+    Calculate lvLine as con(chr(13,10),'      "ident": ',#L1.C3)
+    WriteFile (lvFileRef,lvLine) with return value lvError
+    
+    Calculate lvLine as con(chr(13,10),'    }')
+    WriteFile (lvFileRef,lvLine) with return value lvError
+  End For
+End If
+
+; Close section
+Calculate lvLine as con(chr(13,10),'  ],')
+WriteFile (lvFileRef,lvLine) with return value lvError
+
+Quit procedure
+
+; ==============================================================================
+; PROCEDURE: WriteWindowFormats
+; ==============================================================================
+; Description: Writes window formats directly to file
+; Parameters: #1 - File reference number
+; ==============================================================================
+
+; Declare local variables
+Local variable lvFileRef (Long int)
+Local variable lvCount (Long int)
+Local variable lvLine (Character 10000000)
+Local variable lvError (Long int)
+Local variable lvObjCount (Long int)
+Local variable lvProcCount (Long int)
+
+Calculate lvFileRef as #1
+Calculate lvCount as $clib.$windows.$count
+
+; Write section start
+Calculate lvLine as con(chr(13,10),'  "windowFormats": [')
+WriteFile (lvFileRef,lvLine) with return value lvError
+
+If lvCount>0
+  ; Get list of window formats
+  Set current list #L1
+  Calculate #L1 as $clib.$windows.$makelist($ref.$name,$ref.$desc,$ref.$ident)
+  
+  For each line in list from 1 to lvCount step 1
+    Load from list
+    
+    ; Write comma separator
+    If #L>1
+      Calculate lvLine as ','
+      WriteFile (lvFileRef,lvLine) with return value lvError
+    End If
+    
+    ; Write window format
+    Calculate lvLine as con(chr(13,10),'    {')
+    WriteFile (lvFileRef,lvLine) with return value lvError
+    
+    Calculate lvLine as con(chr(13,10),'      "name": "',JSONEscape(#L1.C1),'",')
+    WriteFile (lvFileRef,lvLine) with return value lvError
+    
+    Calculate lvLine as con(chr(13,10),'      "description": "',JSONEscape(#L1.C2),'",')
+    WriteFile (lvFileRef,lvLine) with return value lvError
+    
+    Calculate lvLine as con(chr(13,10),'      "ident": ',#L1.C3,',')
+    WriteFile (lvFileRef,lvLine) with return value lvError
+    
+    ; Write objects count
+    Calculate lvObjCount as $clib.$windows.[#L1.C1].$objs.$count
+    Calculate lvLine as con(chr(13,10),'      "objectCount": ',lvObjCount,',')
+    WriteFile (lvFileRef,lvLine) with return value lvError
+    
+    ; Write procedures count
+    Calculate lvProcCount as $clib.$windows.[#L1.C1].$procs.$count
+    Calculate lvLine as con(chr(13,10),'      "procedureCount": ',lvProcCount)
+    WriteFile (lvFileRef,lvLine) with return value lvError
+    
+    Calculate lvLine as con(chr(13,10),'    }')
+    WriteFile (lvFileRef,lvLine) with return value lvError
+  End For
+End If
+
+; Close section
+Calculate lvLine as con(chr(13,10),'  ],')
+WriteFile (lvFileRef,lvLine) with return value lvError
+
+Quit procedure
+
+; ==============================================================================
+; PROCEDURE: WriteMenuFormats
+; ==============================================================================
+; Description: Writes menu formats directly to file
+; Parameters: #1 - File reference number
+; ==============================================================================
+
+; Declare local variables
+Local variable lvFileRef (Long int)
+Local variable lvCount (Long int)
+Local variable lvLine (Character 10000000)
+Local variable lvError (Long int)
+Local variable lvProcCount (Long int)
+
+Calculate lvFileRef as #1
+Calculate lvCount as $clib.$menus.$count
+
+; Write section start
+Calculate lvLine as con(chr(13,10),'  "menuFormats": [')
+WriteFile (lvFileRef,lvLine) with return value lvError
+
+If lvCount>0
+  ; Get list of menu formats
+  Set current list #L1
+  Calculate #L1 as $clib.$menus.$makelist($ref.$name,$ref.$desc,$ref.$ident)
+  
+  For each line in list from 1 to lvCount step 1
+    Load from list
+    
+    ; Write comma separator
+    If #L>1
+      Calculate lvLine as ','
+      WriteFile (lvFileRef,lvLine) with return value lvError
+    End If
+    
+    ; Write menu format
+    Calculate lvLine as con(chr(13,10),'    {')
+    WriteFile (lvFileRef,lvLine) with return value lvError
+    
+    Calculate lvLine as con(chr(13,10),'      "name": "',JSONEscape(#L1.C1),'",')
+    WriteFile (lvFileRef,lvLine) with return value lvError
+    
+    Calculate lvLine as con(chr(13,10),'      "description": "',JSONEscape(#L1.C2),'",')
+    WriteFile (lvFileRef,lvLine) with return value lvError
+    
+    Calculate lvLine as con(chr(13,10),'      "ident": ',#L1.C3,',')
+    WriteFile (lvFileRef,lvLine) with return value lvError
+    
+    ; Write procedures count
+    Calculate lvProcCount as $clib.$menus.[#L1.C1].$procs.$count
+    Calculate lvLine as con(chr(13,10),'      "procedureCount": ',lvProcCount)
+    WriteFile (lvFileRef,lvLine) with return value lvError
+    
+    Calculate lvLine as con(chr(13,10),'    }')
+    WriteFile (lvFileRef,lvLine) with return value lvError
+  End For
+End If
+
+; Close section
+Calculate lvLine as con(chr(13,10),'  ],')
+WriteFile (lvFileRef,lvLine) with return value lvError
+
+Quit procedure
+
+; ==============================================================================
+; PROCEDURE: WriteReportFormats
+; ==============================================================================
+; Description: Writes report formats directly to file
+; Parameters: #1 - File reference number
+; ==============================================================================
+
+; Declare local variables
+Local variable lvFileRef (Long int)
+Local variable lvCount (Long int)
+Local variable lvLine (Character 10000000)
+Local variable lvError (Long int)
+
+Calculate lvFileRef as #1
+Calculate lvCount as $clib.$reports.$count
+
+; Write section start
+Calculate lvLine as con(chr(13,10),'  "reportFormats": [')
+WriteFile (lvFileRef,lvLine) with return value lvError
+
+If lvCount>0
+  ; Get list of report formats
+  Set current list #L1
+  Calculate #L1 as $clib.$reports.$makelist($ref.$name,$ref.$desc,$ref.$ident)
+  
+  For each line in list from 1 to lvCount step 1
+    Load from list
+    
+    ; Write comma separator
+    If #L>1
+      Calculate lvLine as ','
+      WriteFile (lvFileRef,lvLine) with return value lvError
+    End If
+    
+    ; Write report format
+    Calculate lvLine as con(chr(13,10),'    {')
+    WriteFile (lvFileRef,lvLine) with return value lvError
+    
+    Calculate lvLine as con(chr(13,10),'      "name": "',JSONEscape(#L1.C1),'",')
+    WriteFile (lvFileRef,lvLine) with return value lvError
+    
+    Calculate lvLine as con(chr(13,10),'      "description": "',JSONEscape(#L1.C2),'",')
+    WriteFile (lvFileRef,lvLine) with return value lvError
+    
+    Calculate lvLine as con(chr(13,10),'      "ident": ',#L1.C3)
+    WriteFile (lvFileRef,lvLine) with return value lvError
+    
+    Calculate lvLine as con(chr(13,10),'    }')
+    WriteFile (lvFileRef,lvLine) with return value lvError
+  End For
+End If
+
+; Close section
+Calculate lvLine as con(chr(13,10),'  ],')
+WriteFile (lvFileRef,lvLine) with return value lvError
+
+Quit procedure
+
+; ==============================================================================
+; PROCEDURE: WriteSearchFormats
+; ==============================================================================
+; Description: Writes search formats directly to file
+; Parameters: #1 - File reference number
+; ==============================================================================
+
+; Declare local variables
+Local variable lvFileRef (Long int)
+Local variable lvCount (Long int)
+Local variable lvLine (Character 10000000)
+Local variable lvError (Long int)
+
+Calculate lvFileRef as #1
+Calculate lvCount as $clib.$searches.$count
+
+; Write section start
+Calculate lvLine as con(chr(13,10),'  "searchFormats": [')
+WriteFile (lvFileRef,lvLine) with return value lvError
+
+If lvCount>0
+  ; Get list of search formats
+  Set current list #L1
+  Calculate #L1 as $clib.$searches.$makelist($ref.$name,$ref.$desc,$ref.$ident)
+  
+  For each line in list from 1 to lvCount step 1
+    Load from list
+    
+    ; Write comma separator
+    If #L>1
+      Calculate lvLine as ','
+      WriteFile (lvFileRef,lvLine) with return value lvError
+    End If
+    
+    ; Write search format
+    Calculate lvLine as con(chr(13,10),'    {')
+    WriteFile (lvFileRef,lvLine) with return value lvError
+    
+    Calculate lvLine as con(chr(13,10),'      "name": "',JSONEscape(#L1.C1),'",')
+    WriteFile (lvFileRef,lvLine) with return value lvError
+    
+    Calculate lvLine as con(chr(13,10),'      "description": "',JSONEscape(#L1.C2),'",')
+    WriteFile (lvFileRef,lvLine) with return value lvError
+    
+    Calculate lvLine as con(chr(13,10),'      "ident": ',#L1.C3)
+    WriteFile (lvFileRef,lvLine) with return value lvError
+    
+    Calculate lvLine as con(chr(13,10),'    }')
+    WriteFile (lvFileRef,lvLine) with return value lvError
+  End For
+End If
+
+; Close section
+Calculate lvLine as con(chr(13,10),'  ],')
+WriteFile (lvFileRef,lvLine) with return value lvError
+
+Quit procedure
+
+; ==============================================================================
+; PROCEDURE: WriteLibraryVariables
+; ==============================================================================
+; Description: Writes library variables directly to file
+; Parameters: #1 - File reference number
+; ==============================================================================
+
+; Declare local variables
+Local variable lvFileRef (Long int)
+Local variable lvCount (Long int)
+Local variable lvLine (Character 10000000)
+Local variable lvError (Long int)
+
+Calculate lvFileRef as #1
+Calculate lvCount as $clib.$libvardefs.$count
+
+; Write section start
+Calculate lvLine as con(chr(13,10),'  "libraryVariables": [')
+WriteFile (lvFileRef,lvLine) with return value lvError
+
+If lvCount>0
+  ; Get list of library variables
+  Set current list #L1
+  Calculate #L1 as $clib.$libvardefs.$makelist($ref.$name,$ref.$type,$ref.$subtype)
+  
+  For each line in list from 1 to lvCount step 1
+    Load from list
+    
+    ; Write comma separator
+    If #L>1
+      Calculate lvLine as ','
+      WriteFile (lvFileRef,lvLine) with return value lvError
+    End If
+    
+    ; Write variable
+    Calculate lvLine as con(chr(13,10),'    {')
+    WriteFile (lvFileRef,lvLine) with return value lvError
+    
+    Calculate lvLine as con(chr(13,10),'      "name": "',JSONEscape(#L1.C1),'",')
+    WriteFile (lvFileRef,lvLine) with return value lvError
+    
+    Calculate lvLine as con(chr(13,10),'      "type": ',#L1.C2,',')
+    WriteFile (lvFileRef,lvLine) with return value lvError
+    
+    Calculate lvLine as con(chr(13,10),'      "subtype": ',#L1.C3)
+    WriteFile (lvFileRef,lvLine) with return value lvError
+    
+    Calculate lvLine as con(chr(13,10),'    }')
+    WriteFile (lvFileRef,lvLine) with return value lvError
+  End For
+End If
+
+; Close section (no trailing comma on last section)
+Calculate lvLine as con(chr(13,10),'  ]')
+WriteFile (lvFileRef,lvLine) with return value lvError
+
+Quit procedure
+
+; ==============================================================================
+; PROCEDURE: JSONEscape
+; ==============================================================================
+; Description: Escapes special characters for JSON
+; Parameters: #1 - String to escape
+; Returns: Escaped string in #1
+; ==============================================================================
+
+; Declare local variables
+Local variable lvInput (Character 10000000)
+Local variable lvOutput (Character 10000000)
+Local variable lvLen (Long int)
+Local variable lvPos (Long int)
+Local variable lvChar (Character 1)
+Local variable lvAsc (Long int)
+
+Calculate lvInput as #1
+Calculate lvOutput as ''
+Calculate lvLen as len(lvInput)
+Calculate lvPos as 1
+
+While lvPos<=lvLen
+  Calculate lvChar as mid(lvInput,lvPos,1)
+  Calculate lvAsc as asc(lvChar,1)
+  
+  If lvChar='"'
+    Calculate lvOutput as con(lvOutput,'\"')
+  Else If lvChar='\'
+    Calculate lvOutput as con(lvOutput,'\\')
+  Else If lvAsc=13
+    Calculate lvOutput as con(lvOutput,'\n')
+  Else If lvAsc=10
+    Calculate lvOutput as con(lvOutput,'\n')
+  Else If lvAsc=9
+    Calculate lvOutput as con(lvOutput,'\t')
+  Else
+    Calculate lvOutput as con(lvOutput,lvChar)
+  End If
+  
+  Calculate lvPos as lvPos+1
+End While
+
+Calculate #1 as lvOutput
+Set return value #1
+Quit procedure
+
+; ==============================================================================
+; PROCEDURE: BoolToJSON
+; ==============================================================================
+; Description: Converts boolean to JSON true/false
+; Parameters: #1 - Boolean value
+; Returns: "true" or "false"
+; ==============================================================================
+
+If #1=kTrue
+  Set return value "true"
+Else
+  Set return value "false"
+End If
+Quit procedure
+
+; ==============================================================================
+; END OF INCREMENTAL EXPORT SYSTEM
+; ==============================================================================

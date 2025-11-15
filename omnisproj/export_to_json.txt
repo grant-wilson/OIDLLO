@@ -1,0 +1,1084 @@
+; ==============================================================================
+; OMNIS LIBRARY TO JSON EXPORT SYSTEM
+; ==============================================================================
+; This set of procedures exports all data from an Omnis library to JSON format
+; Split into multiple procedures due to the ~500 line limit per procedure
+; ==============================================================================
+
+; ==============================================================================
+; PROCEDURE: ExportLibraryToJSON (Main Entry Point)
+; ==============================================================================
+; Description: Main procedure to export entire library to JSON
+; Parameters: 
+;   pOutputPath (Character) - Output file path for JSON
+; ==============================================================================
+
+; Declare parameters
+Parameter pOutputPath (Character 10000000)
+
+; Declare local variables
+Local variable lvError (Long int)
+Local variable lvJSONOutput (Character 10000000)
+Local variable lvLibName (Character 255)
+Local variable lvFileRef (Long int)
+Local variable lvResult (Character 10000000)
+
+; Initialize variables
+Calculate lvError as 0
+Calculate lvJSONOutput as ''
+
+; Get library name
+Calculate lvLibName as $clib().$name
+
+; Start JSON structure
+Calculate lvJSONOutput as '{'
+Calculate lvJSONOutput as con(lvJSONOutput,chr(13,10))
+Calculate lvJSONOutput as con(lvJSONOutput,'  "library": "',lvLibName,'",',chr(13,10))
+Calculate lvJSONOutput as con(lvJSONOutput,'  "exportDate": "',#D,'",',chr(13,10))
+Calculate lvJSONOutput as con(lvJSONOutput,'  "exportTime": "',#T,'",',chr(13,10))
+
+; Export library attributes
+Call procedure $cformat.$procs.ExportLibraryAttributes with return value lvResult
+Calculate lvJSONOutput as con(lvJSONOutput,lvResult)
+
+; Export file formats
+Call procedure $cformat.$procs.ExportFileFormats with return value lvResult
+Calculate lvJSONOutput as con(lvJSONOutput,',',chr(13,10),lvResult)
+
+; Export window formats
+Call procedure $cformat.$procs.ExportWindowFormats with return value lvResult
+Calculate lvJSONOutput as con(lvJSONOutput,',',chr(13,10),lvResult)
+
+; Export menu formats
+Call procedure $cformat.$procs.ExportMenuFormats with return value lvResult
+Calculate lvJSONOutput as con(lvJSONOutput,',',chr(13,10),lvResult)
+
+; Export report formats
+Call procedure $cformat.$procs.ExportReportFormats with return value lvResult
+Calculate lvJSONOutput as con(lvJSONOutput,',',chr(13,10),lvResult)
+
+; Export search formats
+Call procedure $cformat.$procs.ExportSearchFormats with return value lvResult
+Calculate lvJSONOutput as con(lvJSONOutput,',',chr(13,10),lvResult)
+
+; Export library variables
+Call procedure $cformat.$procs.ExportLibraryVariables with return value lvResult
+Calculate lvJSONOutput as con(lvJSONOutput,',',chr(13,10),lvResult)
+
+; Close JSON structure
+Calculate lvJSONOutput as con(lvJSONOutput,chr(13,10),'}')
+
+; Write to file
+CreateFile (pOutputPath) with return value lvError
+If lvError=0
+  OpenFile (pOutputPath,lvFileRef) with return value lvError
+  If lvError=0
+    WriteFile (lvFileRef,lvJSONOutput) with return value lvError
+    CloseFile (lvFileRef) with return value lvError
+    If lvError=0
+      OK message {Export completed successfully to [pOutputPath]}
+    Else
+      OK message {Error writing to file: [lvError]}
+    End If
+  Else
+    OK message {Error opening file: [lvError]}
+  End If
+Else
+  OK message {Error creating file: [lvError]}
+End If
+
+Quit procedure
+
+; ==============================================================================
+; PROCEDURE: ExportLibraryAttributes
+; ==============================================================================
+; Description: Exports library-level attributes
+; Returns: JSON string for library attributes
+; ==============================================================================
+
+; Declare local variables
+Local variable lvResult (Character 10000000)
+Local variable lvName (Character 255)
+Local variable lvPathname (Character 10000000)
+Local variable lvTempName (Character 255)
+Local variable lvTempPathname (Character 10000000)
+
+Calculate lvResult as '  "libraryAttributes": {'
+Calculate lvResult as con(lvResult,chr(13,10))
+
+; Basic attributes - first store in temp variables, then escape
+Calculate lvTempName as $clib().$name
+Calculate lvTempPathname as $clib().$pathname
+Call procedure $cformat.$procs.JSONEscape (lvTempName) with return value lvName
+Call procedure $cformat.$procs.JSONEscape (lvTempPathname) with return value lvPathname
+
+Calculate lvResult as con(lvResult,'    "name": "',lvName,'",',chr(13,10))
+Calculate lvResult as con(lvResult,'    "pathname": "',lvPathname,'",',chr(13,10))
+Calculate lvResult as con(lvResult,'    "disksize": ',$clib().$disksize,',',chr(13,10))
+Calculate lvResult as con(lvResult,'    "freesize": ',$clib().$freesize,',',chr(13,10))
+
+; Handle boolean values
+If $clib().$shared=kTrue
+  Calculate lvResult as con(lvResult,'    "shared": true,',chr(13,10))
+Else
+  Calculate lvResult as con(lvResult,'    "shared": false,',chr(13,10))
+End If
+
+If $clib().$locked=kTrueue
+  Calculate lvResult as con(lvResult,'    "locked": true,',chr(13,10))
+Else
+  Calculate lvResult as con(lvResult,'    "locked": false,',chr(13,10))
+End If
+
+If $clib().$extension=kTrue
+  Calculate lvResult as con(lvResult,'    "extension": true,',chr(13,10))
+Else
+  Calculate lvResult as con(lvResult,'    "extension": false,',chr(13,10))
+End If
+
+Calculate lvResult as con(lvResult,'    "userlevel": ',$clib().$userlevel,chr(13,10))
+Calculate lvResult as con(lvResult,'  }')
+
+Set return value lvResult
+Quit procedure
+
+; ==============================================================================
+; PROCEDURE: ExportFileFormats
+; ==============================================================================
+; Description: Exports all file formats in the library
+; Returns: JSON string for file formats
+; ==============================================================================
+
+; Declare local variables
+Local variable lvResult (Character 10000000)
+Local variable lvFormatList (List)
+Local variable lvFieldDetails (Character 10000000)
+Local variable lvCount (Long int)
+Local variable lvFirst (Boolean)
+Local variable lvEscapedName (Character 255)
+Local variable lvEscapedDesc (Character 10000000)
+Local variable lvName (Character 255)
+Local variable lvDesc (Character 10000000)
+Local variable lvIdent (Long int)
+Local variable lvModDate (Character 255)
+Local variable lvCreateDate (Character 255)
+
+Calculate lvResult as '  "fileFormats": ['
+Calculate lvCount as $clib().$files.$count
+
+If lvCount>0
+  Calculate lvResult as con(lvResult,chr(13,10))
+  Calculate lvFirst as kTrue
+  
+  ; Get list of all file formats
+  Begin reversible block
+    Set current list lvFormatList
+    Calculate lvFormatList as $clib().$files.$makelist($ref.$name,$ref.$desc,$ref.$ident,$ref.$moddate,$ref.$createdate)
+  End reversible block
+  
+  For each line in list from 1 to lvCount step 1
+    Load from list (lvName,lvDesc,lvIdent,lvModDate,lvCreateDate)
+    
+    ; Add comma for subsequent items
+    If lvFirst=kFalse
+      Calculate lvResult as con(lvResult,',',chr(13,10))
+    End If
+    Calculate lvFirst as kFalse
+    
+    ; Escape strings
+    Call procedure $cformat.$procs.JSONEscape (lvName) with return value lvEscapedName
+    Call procedure $cformat.$procs.JSONEscape (lvDesc) with return value lvEscapedDesc
+    
+    ; Start file format object
+    Calculate lvResult as con(lvResult,'    {',chr(13,10))
+    Calculate lvResult as con(lvResult,'      "name": "',lvEscapedName,'",',chr(13,10))
+    Calculate lvResult as con(lvResult,'      "description": "',lvEscapedDesc,'",',chr(13,10))
+    Calculate lvResult as con(lvResult,'      "ident": ',lvIdent,',',chr(13,10))
+    Calculate lvResult as con(lvResult,'      "modDate": "',lvModDate,'",',chr(13,10))
+    Calculate lvResult as con(lvResult,'      "createDate": "',lvCreateDate,'"',chr(13,10))
+    
+    ; Export fields/columns for this file format
+    Call procedure $cformat.$procs.ExportFileFormatDetails (lvName) with return value lvFieldDetails
+    Calculate lvResult as con(lvResult,',',chr(13,10),lvFieldDetails)
+    
+    Calculate lvResult as con(lvResult,chr(13,10),'    }')
+  End For
+  
+  Calculate lvResult as con(lvResult,chr(13,10))
+End If
+
+Calculate lvResult as con(lvResult,'  ]')
+Set return value lvResult
+Quit procedure
+
+; ==============================================================================
+; PROCEDURE: ExportFileFormatDetails
+; ==============================================================================
+; Description: Exports details (fields, indexes) for a specific file format
+; Parameters: pFileName (Character) - File format name
+; Returns: JSON string for file format details
+; ==============================================================================
+
+; Declare parameters
+Parameter pFileName (Character 255)
+
+; Declare local variables
+Local variable lvResult (Character 10000000)
+Local variable lvFieldList (List)
+Local variable lvFieldCount (Long int)
+Local variable lvEscapedName (Character 255)
+Local variable lvFieldName (Character 255)
+Local variable lvFieldType (Long int)
+Local variable lvFieldSubtype (Long int)
+Local variable lvFieldSublen (Long int)
+
+Calculate lvResult as '      "fields": ['
+
+Begin reversible block
+  Set current list lvFieldList
+  Calculate lvFieldList as $clib().$files.[pFileName].$objs.$makelist($ref.$name,$ref.$type,$ref.$subtype,$ref.$sublen)
+  Calculate lvFieldCount as #LN
+End reversible block
+
+If lvFieldCount>0
+  Calculate lvResult as con(lvResult,chr(13,10))
+  
+  For each line in list from 1 to lvFieldCount step 1
+    Load from list (lvFieldName,lvFieldType,lvFieldSubtype,lvFieldSublen)
+    
+    If #L>1
+      Calculate lvResult as con(lvResult,',',chr(13,10))
+    End If
+    
+    ; Escape field name
+    Call procedure $cformat.$procs.JSONEscape (lvFieldName) with return value lvEscapedName
+    
+    Calculate lvResult as con(lvResult,'        {')
+    Calculate lvResult as con(lvResult,'"name": "',lvEscapedName,'"')
+    Calculate lvResult as con(lvResult,', "type": ',lvFieldType)
+    Calculate lvResult as con(lvResult,', "subtype": ',lvFieldSubtype)
+    Calculate lvResult as con(lvResult,', "sublen": ',lvFieldSublen)
+    Calculate lvResult as con(lvResult,'}')
+  End For
+  
+  Calculate lvResult as con(lvResult,chr(13,10),'      ')
+End If
+
+Calculate lvResult as con(lvResult,']')
+
+Set return value lvResult
+Quit procedure
+
+; ==============================================================================
+; PROCEDURE: ExportWindowFormats
+; ==============================================================================
+
+; Declare local variables
+Local variable lvResult (Character 10000000)
+Local variable lvWindowList (List)
+Local variable lvWindowDetails (Character 10000000)
+Local variable lvCount (Long int)
+Local variable lvFirst (Boolean)
+Local variable lvEscapedName (Character 255)
+Local variable lvEscapedDesc (Character 10000000)
+Local variable lvName (Character 255)
+Local variable lvDesc (Character 10000000)
+Local variable lvIdent (Long int)
+Local variable lvModDate (Character 255)
+Local variable lvCreateDate (Character 255)
+
+Calculate lvResult as '  "windowFormats": ['
+Calculate lvCount as $clib().$windows.$count
+
+If lvCount>0
+  Calculate lvResult as con(lvResult,chr(13,10))
+  Calculate lvFirst as kTrue
+  
+  ; Get list of all window formats
+  Begin reversible block
+    Set current list lvWindowList
+    Calculate lvWindowList as $clib().$windows.$makelist($ref.$name,$ref.$desc,$ref.$ident,$ref.$moddate,$ref.$createdate)
+  End reversible block
+  
+  For each line in list from 1 to lvCount step 1
+    Load from list (lvName,lvDesc,lvIdent,lvModDate,lvCreateDate)
+    
+    ; Add comma for subsequent items
+    If lvFirst=kFalse
+      Calculate lvResult as con(lvResult,',',chr(13,10))
+    End If
+    Calculate lvFirst as kFalse
+    
+    ; Escape strings
+    Call procedure $cformat.$procs.JSONEscape (lvName) with return value lvEscapedName
+    Call procedure $cformat.$procs.JSONEscape (lvDesc) with return value lvEscapedDesc
+    
+    ; Start window format object
+    Calculate lvResult as con(lvResult,'    {',chr(13,10))
+    Calculate lvResult as con(lvResult,'      "name": "',lvEscapedName,'",',chr(13,10))
+    Calculate lvResult as con(lvResult,'      "description": "',lvEscapedDesc,'",',chr(13,10))
+    Calculate lvResult as con(lvResult,'      "ident": ',lvIdent,',',chr(13,10))
+    Calculate lvResult as con(lvResult,'      "modDate": "',lvModDate,'",',chr(13,10))
+    Calculate lvResult as con(lvResult,'      "createDate": "',lvCreateDate,'",',chr(13,10))
+    
+    ; Export window objects
+    Call procedure $cformat.$procs.ExportWindowFormatDetails (lvName) with return value lvWindowDetails
+    Calculate lvResult as con(lvResult,lvWindowDetails)
+    
+    Calculate lvResult as con(lvResult,chr(13,10),'    }')
+  End For
+  
+  Calculate lvResult as con(lvResult,chr(13,10))
+End If
+
+Calculate lvResult as con(lvResult,'  ]')
+Set return value lvResult
+Quit procedure
+
+; ==============================================================================
+; PROCEDURE: ExportWindowFormatDetails
+; ==============================================================================
+; Description: Exports details (objects, procedures) for a specific window format
+; Parameters: pWinName (Character) - Window format name
+; Returns: JSON string for window format details
+; ==============================================================================
+
+; Declare parameters
+Parameter pWinName (Character 255)
+
+; Declare local variables
+Local variable lvResult (Character 10000000)
+Local variable lvPart (Character 10000000)
+
+; Export window header
+Call procedure $cformat.$procs.ExportWindowHeader (pWinName) with return value lvResult
+
+; Export window objects
+Call procedure $cformat.$procs.ExportWindowObjects (pWinName) with return value lvPart
+Calculate lvResult as con(lvResult,',',chr(13,10),lvPart)
+
+; Export window procedures
+Call procedure $cformat.$procs.ExportWindowProcedures (pWinName) with return value lvPart
+Calculate lvResult as con(lvResult,',',chr(13,10),lvPart)
+
+Set return value lvResult
+Quit procedure
+
+; ==============================================================================
+; PROCEDURE: ExportWindowHeader
+; ==============================================================================
+; Description: Exports window header attributes
+; Parameters: pWinName (Character) - Window format name
+; Returns: JSON string for window header
+; ==============================================================================
+
+; Declare parameters
+Parameter pWinName (Character 255)
+
+; Declare local variables
+Local variable lvResult (Character 10000000)
+Local variable lvBoolValue (Character 10)
+Local variable lvEscapedTitle (Character 255)
+Local variable lvEscapedStartField (Character 255)
+Local variable lvTitle (Character 255)
+Local variable lvStartField (Character 255)
+
+Calculate lvResult as con('      "windowHeader": {',chr(13,10))
+
+; Get window title and start field, escape them
+Calculate lvTitle as $clib().$windows.[pWinName].$head.$title
+Calculate lvStartField as $clib().$windows.[pWinName].$head.$startfield
+Call procedure $cformat.$procs.JSONEscape (lvTitle) with return value lvEscapedTitle
+Call procedure $cformat.$procs.JSONEscape (lvStartField) with return value lvEscapedStartField
+
+; Position and size
+Calculate lvResult as con(lvResult,'        "top": ',$clib().$windows.[pWinName].$head.$top,',',chr(13,10))
+Calculate lvResult as con(lvResult,'        "left": ',$clib().$windows.[pWinName].$head.$left,',',chr(13,10))
+Calculate lvResult as con(lvResult,'        "height": ',$clib().$windows.[pWinName].$head.$height,',',chr(13,10))
+Calculate lvResult as con(lvResult,'        "width": ',$clib().$windows.[pWinName].$head.$width,',',chr(13,10))
+
+; Window style
+Calculate lvResult as con(lvResult,'        "style": "',$clib().$windows.[pWinName].$head.$style,'",',chr(13,10))
+Calculate lvResult as con(lvResult,'        "title": "',lvEscapedTitle,'",',chr(13,10))
+
+; Control boxes (close, grow, zoom, minimize)
+Call procedure $cformat.$procs.BoolToJSON ($clib().$windows.[pWinName].$head.$closebox) with return value lvBoolValue
+Calculate lvResult as con(lvResult,'        "closebox": ',lvBoolValue,',',chr(13,10))
+Call procedure $cformat.$procs.BoolToJSON ($clib().$windows.[pWinName].$head.$growbox) with return value lvBoolValue
+Calculate lvResult as con(lvResult,'        "growbox": ',lvBoolValue,',',chr(13,10))
+Call procedure $cformat.$procs.BoolToJSON ($clib().$windows.[pWinName].$head.$zoombox) with return value lvBoolValue
+Calculate lvResult as con(lvResult,'        "zoombox": ',lvBoolValue,',',chr(13,10))
+Call procedure $cformat.$procs.BoolToJSON ($clib().$windows.[pWinName].$head.$minimizebox) with return value lvBoolValue
+Calculate lvResult as con(lvResult,'        "minimizebox": ',lvBoolValue,',',chr(13,10))
+
+; Scroll bars
+Call procedure $cformat.$procs.BoolToJSON ($clib().$windows.[pWinName].$head.$horzscroll) with return value lvBoolValue
+Calculate lvResult as con(lvResult,'        "horzscroll": ',lvBoolValue,',',chr(13,10))
+Call procedure $cformat.$procs.BoolToJSON ($clib().$windows.[pWinName].$head.$vertscroll) with return value lvBoolValue
+Calculate lvResult as con(lvResult,'        "vertscroll": ',lvBoolValue,',',chr(13,10))
+
+; Window behavior options
+Call procedure $cformat.$procs.BoolToJSON ($clib().$windows.[pWinName].$head.$showcommands) with return value lvBoolValue
+Calculate lvResult as con(lvResult,'        "showcommands": ',lvBoolValue,',',chr(13,10))
+Call procedure $cformat.$procs.BoolToJSON ($clib().$windows.[pWinName].$head.$clickbehind) with return value lvBoolValue
+Calculate lvResult as con(lvResult,'        "clickbehind": ',lvBoolValue,',',chr(13,10))
+Call procedure $cformat.$procs.BoolToJSON ($clib().$windows.[pWinName].$head.$keepclicks) with return value lvBoolValue
+Calculate lvResult as con(lvResult,'        "keepclicks": ',lvBoolValue,',',chr(13,10))
+Call procedure $cformat.$procs.BoolToJSON ($clib().$windows.[pWinName].$head.$enablemenu) with return value lvBoolValue
+Calculate lvResult as con(lvResult,'        "enablemenu": ',lvBoolValue,',',chr(13,10))
+Call procedure $cformat.$procs.BoolToJSON ($clib().$windows.[pWinName].$head.$bringinfront) with return value lvBoolValue
+Calculate lvResult as con(lvResult,'        "bringinfront": ',lvBoolValue,',',chr(13,10))
+Call procedure $cformat.$procs.BoolToJSON ($clib().$windows.[pWinName].$head.$modelessdata) with return value lvBoolValue
+Calculate lvResult as con(lvResult,'        "modelessdata": ',lvBoolValue,',',chr(13,10))
+Call procedure $cformat.$procs.BoolToJSON ($clib().$windows.[pWinName].$head.$showtitle) with return value lvBoolValue
+Calculate lvResult as con(lvResult,'        "showtitle": ',lvBoolValue,',',chr(13,10))
+
+; Appearance
+Calculate lvResult as con(lvResult,'        "backcolor": ',$clib().$windows.[pWinName].$head.$backcolor,',',chr(13,10))
+Calculate lvResult as con(lvResult,'        "backpattern": ',$clib().$windows.[pWinName].$head.$backpattern,',',chr(13,10))
+
+; Grid settings
+Call procedure $cformat.$procs.BoolToJSON ($clib().$windows.[pWinName].$head.$showgrid) with return value lvBoolValue
+Calculate lvResult as con(lvResult,'        "showgrid": ',lvBoolValue,',',chr(13,10))
+Call procedure $cformat.$procs.BoolToJSON ($clib().$windows.[pWinName].$head.$aligntogrid) with return value lvBoolValue
+Calculate lvResult as con(lvResult,'        "aligntogrid": ',lvBoolValue,',',chr(13,10))
+Call procedure $cformat.$procs.BoolToJSON ($clib().$windows.[pWinName].$head.$sizetogrid) with return value lvBoolValue
+Calculate lvResult as con(lvResult,'        "sizetogrid": ',lvBoolValue,',',chr(13,10))
+Calculate lvResult as con(lvResult,'        "horzgrid": ',$clib().$windows.[pWinName].$head.$horzgrid,',',chr(13,10))
+Calculate lvResult as con(lvResult,'        "vertgrid": ',$clib().$windows.[pWinName].$head.$vertgrid,',',chr(13,10))
+Call procedure $cformat.$procs.BoolToJSON ($clib().$windows.[pWinName].$head.$defaultsizes) with return value lvBoolValue
+Calculate lvResult as con(lvResult,'        "defaultsizes": ',lvBoolValue,',',chr(13,10))
+
+; Start field
+Calculate lvResult as con(lvResult,'        "startfield": "',lvEscapedStartField,'"',chr(13,10))
+Calculate lvResult as con(lvResult,'      }')
+
+Set return value lvResult
+Quit procedure
+
+; ==============================================================================
+; PROCEDURE: ExportWindowObjects
+; ==============================================================================
+; Description: Exports window objects/controls
+; Parameters: pWinName (Character) - Window format name
+; Returns: JSON string for window objects
+; ==============================================================================
+
+; Declare parameters
+Parameter pWinName (Character 255)
+
+; Declare local variables
+Local variable lvResult (Character 10000000)
+Local variable lvObjectList (List)
+Local variable lvObjectAttr (Character 10000000)
+Local variable lvObjCount (Long int)
+Local variable lvObjName (Character 255)
+Local variable lvObjIdent (Long int)
+
+Calculate lvResult as '      "objects": ['
+
+Begin reversible block
+  Set current list lvObjectList
+  
+  ; Build comprehensive list of object attributes
+  Calculate lvObjectList as $clib().$windows.[pWinName].$objs.$makelist($ref.$name,$ref.$ident,$ref.$objtype,$ref.$top,$ref.$left,$ref.$height,$ref.$width,$ref.$fieldname,$ref.$text)
+  Calculate lvObjCount as #LN
+End reversible block
+
+If lvObjCount>0
+  Calculate lvResult as con(lvResult,chr(13,10))
+  
+  ; Local variables for object details
+  Local variable lvObjType (Long int)
+  Local variable lvTop (Long int)
+  Local variable lvLeft (Long int)
+  Local variable lvHeight (Long int)
+  Local variable lvWidth (Long int)
+  Local variable lvFieldName (Character 255)
+  Local variable lvText (Character 10000000)
+  Local variable lvEscapedName (Character 255)
+  Local variable lvEscapedFieldName (Character 255)
+  Local variable lvEscapedText (Character 10000000)
+  
+  For each line in list from 1 to lvObjCount step 1
+    Load from list (lvObjName,lvObjIdent,lvObjType,lvTop,lvLeft,lvHeight,lvWidth,lvFieldName,lvText)
+    
+    If #L>1
+      Calculate lvResult as con(lvResult,',',chr(13,10))
+    End If
+    
+    ; Escape strings
+    Call procedure $cformat.$procs.JSONEscape (lvObjName) with return value lvEscapedName
+    Call procedure $cformat.$procs.JSONEscape (lvFieldName) with return value lvEscapedFieldName
+    Call procedure $cformat.$procs.JSONEscape (lvText) with return value lvEscapedText
+    
+    ; Export this object's attributes
+    Call procedure $cformat.$procs.ExportWindowObjectAttributes (pWinName,lvObjName,lvEscapedName,lvObjIdent,lvObjType,lvTop,lvLeft,lvHeight,lvWidth,lvEscapedFieldName,lvEscapedText) with return value lvObjectAttr
+    Calculate lvResult as con(lvResult,lvObjectAttr)
+  End For
+  
+  Calculate lvResult as con(lvResult,chr(13,10),'      ')
+End If
+
+Calculate lvResult as con(lvResult,']')
+
+Set return value lvResult
+Quit procedure
+
+; ==============================================================================
+; PROCEDURE: ExportWindowObjectAttributes
+; ==============================================================================
+; Description: Exports all attributes for a single window object
+; Parameters: 
+;   pWinName - Window name
+;   pObjName - Object name
+;   pEscapedName - Escaped object name
+;   pObjIdent - Object identifier
+;   pObjType - Object type
+;   pTop, pLeft, pHeight, pWidth - Position and size
+;   pEscapedFieldName - Escaped field name
+;   pEscapedText - Escaped text
+; Returns: JSON string for object attributes
+; ==============================================================================
+
+; Declare parameters
+Parameter pWinName (Character 255)
+Parameter pObjName (Character 255)
+Parameter pEscapedName (Character 255)
+Parameter pObjIdent (Long Integer)
+Parameter pObjType (Long Integer)
+Parameter pTop (Long Integer)
+Parameter pLeft (Long Integer)
+Parameter pHeight (Long Integer)
+Parameter pWidth (Long Integer)
+Parameter pEscapedFieldName (Character 255)
+Parameter pEscapedText (Character 10000000)
+
+; Declare local variables
+Local variable lvResult (Character 10000000)
+Local variable lvBoolValue (Character 10)
+Local variable lvOrder (Long Integer)
+Local variable lvEdgeFloat (Long Integer)
+Local variable lvEffect (Long Integer)
+Local variable lvAlign (Long Integer)
+Local variable lvFont (Long Integer)
+Local variable lvFontSize (Long Integer)
+Local variable lvFontStyle (Long Integer)
+Local variable lvForeColor (Long Integer)
+Local variable lvBackColor (Long Integer)
+Local variable lvBorderColor (Long Integer)
+Local variable lvTextColor (Long Integer)
+Local variable lvBackPattern (Long Integer)
+
+; Get additional attributes for this specific object
+Calculate lvOrder as $clib().$windows.[pWinName].$objs.[pObjName].$order
+Calculate lvEdgeFloat as $clib().$windows.[pWinName].$objs.[pObjName].$edgefloat
+Calculate lvEffect as $clib().$windows.[pWinName].$objs.[pObjName].$effect
+Calculate lvAlign as $clib().$windows.[pWinName].$objs.[pObjName].$align
+Calculate lvFont as $clib().$windows.[pWinName].$objs.[pObjName].$font
+Calculate lvFontSize as $clib().$windows.[pWinName].$objs.[pObjName].$fontsize
+Calculate lvFontStyle as $clib().$windows.[pWinName].$objs.[pObjName].$fontstyle
+Calculate lvForeColor as $clib().$windows.[pWinName].$objs.[pObjName].$forecolor
+Calculate lvBackColor as $clib().$windows.[pWinName].$objs.[pObjName].$backcolor
+Calculate lvBorderColor as $clib().$windows.[pWinName].$objs.[pObjName].$bordercolor
+Calculate lvTextColor as $clib().$windows.[pWinName].$objs.[pObjName].$textcolor
+Calculate lvBackPattern as $clib().$windows.[pWinName].$objs.[pObjName].$backpattern
+
+; Start object
+Calculate lvResult as ''
+Calculate lvResult as con(lvResult,'        {',chr(13,10))
+Calculate lvResult as con(lvResult,'          "name": "',pEscapedName,'",',chr(13,10))
+Calculate lvResult as con(lvResult,'          "ident": ',pObjIdent,',',chr(13,10))
+Calculate lvResult as con(lvResult,'          "objtype": "',pObjType,'",',chr(13,10))
+
+; Position and size
+Calculate lvResult as con(lvResult,'          "top": ',pTop,',',chr(13,10))
+Calculate lvResult as con(lvResult,'          "left": ',pLeft,',',chr(13,10))
+Calculate lvResult as con(lvResult,'          "height": ',pHeight,',',chr(13,10))
+Calculate lvResult as con(lvResult,'          "width": ',pWidth,',',chr(13,10))
+
+; Field binding and text
+Calculate lvResult as con(lvResult,'          "fieldname": "',pEscapedFieldName,'",',chr(13,10))
+Calculate lvResult as con(lvResult,'          "text": "',pEscapedText,'",',chr(13,10))
+
+; Tab order and behavior
+Calculate lvResult as con(lvResult,'          "order": ',lvOrder,',',chr(13,10))
+Calculate lvResult as con(lvResult,'          "edgefloat": "',lvEdgeFloat,'",',chr(13,10))
+Calculate lvResult as con(lvResult,'          "effect": "',lvEffect,'",',chr(13,10))
+Calculate lvResult as con(lvResult,'          "align": "',lvAlign,'",',chr(13,10))
+
+; Font attributes
+Calculate lvResult as con(lvResult,'          "font": ',lvFont,',',chr(13,10))
+Calculate lvResult as con(lvResult,'          "fontsize": ',lvFontSize,',',chr(13,10))
+Calculate lvResult as con(lvResult,'          "fontstyle": ',lvFontStyle,',',chr(13,10))
+
+; Colors
+Calculate lvResult as con(lvResult,'          "forecolor": ',lvForeColor,',',chr(13,10))
+Calculate lvResult as con(lvResult,'          "backcolor": ',lvBackColor,',',chr(13,10))
+Calculate lvResult as con(lvResult,'          "bordercolor": ',lvBorderColor,',',chr(13,10))
+Calculate lvResult as con(lvResult,'          "textcolor": ',lvTextColor,',',chr(13,10))
+Calculate lvResult as con(lvResult,'          "backpattern": ',lvBackPattern,',',chr(13,10))
+
+; Boolean attributes
+Call procedure $cformat.$procs.BoolToJSON ($clib().$windows.[pWinName].$objs.[pObjName].$visible) with return value lvBoolValue
+Calculate lvResult as con(lvResult,'          "visible": ',lvBoolValue,',',chr(13,10))
+Call procedure $cformat.$procs.BoolToJSON ($clib().$windows.[pWinName].$objs.[pObjName].$enabled) with return value lvBoolValue
+Calculate lvResult as con(lvResult,'          "enabled": ',lvBoolValue,',',chr(13,10))
+Call procedure $cformat.$procs.BoolToJSON ($clib().$windows.[pWinName].$objs.[pObjName].$active) with return value lvBoolValue
+Calculate lvResult as con(lvResult,'          "active": ',lvBoolValue,',',chr(13,10))
+Call procedure $cformat.$procs.BoolToJSON ($clib().$windows.[pWinName].$objs.[pObjName].$display) with return value lvBoolValue
+Calculate lvResult as con(lvResult,'          "display": ',lvBoolValue,',',chr(13,10))
+Call procedure $cformat.$procs.BoolToJSON ($clib().$windows.[pWinName].$objs.[pObjName].$calculated) with return value lvBoolValue
+Calculate lvResult as con(lvResult,'          "calculated": ',lvBoolValue,',',chr(13,10))
+Call procedure $cformat.$procs.BoolToJSON ($clib().$windows.[pWinName].$objs.[pObjName].$local) with return value lvBoolValue
+Calculate lvResult as con(lvResult,'          "local": ',lvBoolValue,chr(13,10))
+
+Calculate lvResult as con(lvResult,'        }')
+
+Set return value lvResult
+Quit procedure
+
+; ==============================================================================
+; PROCEDURE: ExportWindowProcedures
+; ==============================================================================
+; Description: Exports procedures for a window format
+; Parameters: pWinName (Character) - Window format name
+; Returns: JSON string for window procedures
+; ==============================================================================
+
+; Declare parameters
+Parameter pWinName (Character 255)
+
+; Declare local variables
+Local variable lvResult (Character 10000000)
+Local variable lvProcList (List)
+Local variable lvProcCount (Long int)
+Local variable lvProcName (Character 255)
+Local variable lvProcText (Character 10000000)
+Local variable lvEscapedName (Character 255)
+Local variable lvEscapedProcText (Character 10000000)
+Local variable lvProcNumber (Long int)
+Local variable lvProcAdded (Boolean)
+
+Calculate lvResult as '      "procedures": ['
+
+Begin reversible block
+  Set current list lvProcList
+  Calculate lvProcList as $clib().$windows.[pWinName].$procs.$makelist($ref.$name)
+  Calculate lvProcCount as #LN
+End reversible block
+
+If lvProcCount>0
+  Calculate lvResult as con(lvResult,chr(13,10))
+  Calculate lvProcAdded as kFalse
+  Calculate lvProcNumber as 0
+  
+  For each line in list from 1 to lvProcCount step 1
+    Load from list (lvProcName)
+    Calculate lvProcNumber as lvProcNumber+1
+    
+    ; Get proc text and skip if empty
+    Calculate lvProcText as $clib().$windows.[pWinName].$procs.[lvProcName].$proctext
+    If len(lvProcText)>0
+      If lvProcAdded=kTrue
+        Calculate lvResult as con(lvResult,',',chr(13,10))
+      End If
+      Calculate lvProcAdded as kTrue
+      
+      ; Escape procedure name and proc text
+      Call procedure $cformat.$procs.JSONEscape (lvProcName) with return value lvEscapedName
+      Call procedure $cformat.$procs.JSONEscape (lvProcText) with return value lvEscapedProcText
+      
+      Calculate lvResult as con(lvResult,'        {',chr(13,10))
+      Calculate lvResult as con(lvResult,'          "name": "',lvEscapedName,'",',chr(13,10))
+      Calculate lvResult as con(lvResult,'          "procNumber": ',lvProcNumber,',',chr(13,10))
+      Calculate lvResult as con(lvResult,'          "procText": "',lvEscapedProcText,'"',chr(13,10))
+      Calculate lvResult as con(lvResult,'        }')
+    End If
+  End For
+  
+  If lvProcAdded=kTrue
+    Calculate lvResult as con(lvResult,chr(13,10),'      ')
+  End If
+End If
+
+Calculate lvResult as con(lvResult,']')
+Set return value lvResult
+Quit procedure
+
+; ==============================================================================
+; PROCEDURE: ExportMenuFormats
+; ==============================================================================
+; Description: Exports all menu formats in the library
+; Returns: JSON string for menu formats
+; ==============================================================================
+
+; Declare local variables
+Local variable lvResult (Character 10000000)
+Local variable lvMenuList (List)
+Local variable lvMenuProcs (Character 10000000)
+Local variable lvCount (Long int)
+Local variable lvFirst (Boolean)
+Local variable lvEscapedName (Character 255)
+Local variable lvEscapedDesc (Character 10000000)
+Local variable lvName (Character 255)
+Local variable lvDesc (Character 10000000)
+Local variable lvIdent (Long int)
+Local variable lvModDate (Character 255)
+Local variable lvCreateDate (Character 255)
+
+Calculate lvResult as '  "menuFormats": ['
+Calculate lvCount as $clib().$menus.$count
+
+If lvCount>0
+  Calculate lvResult as con(lvResult,chr(13,10))
+  Calculate lvFirst as kTrue
+  
+  ; Get list of all menu formats
+  Begin reversible block
+    Set current list lvMenuList
+    Calculate lvMenuList as $clib().$menus.$makelist($ref.$name,$ref.$desc,$ref.$ident,$ref.$moddate,$ref.$createdate)
+  End reversible block
+  
+  For each line in list from 1 to lvCount step 1
+    Load from list (lvName,lvDesc,lvIdent,lvModDate,lvCreateDate)
+    
+    ; Add comma for subsequent items
+    If lvFirst=kFalse
+      Calculate lvResult as con(lvResult,',',chr(13,10))
+    End If
+    Calculate lvFirst as kFalse
+    
+    ; Escape strings
+    Call procedure $cformat.$procs.JSONEscape (lvName) with return value lvEscapedName
+    Call procedure $cformat.$procs.JSONEscape (lvDesc) with return value lvEscapedDesc
+    
+    ; Start menu format object
+    Calculate lvResult as con(lvResult,'    {',chr(13,10))
+    Calculate lvResult as con(lvResult,'      "name": "',lvEscapedName,'",',chr(13,10))
+    Calculate lvResult as con(lvResult,'      "description": "',lvEscapedDesc,'",',chr(13,10))
+    Calculate lvResult as con(lvResult,'      "ident": ',lvIdent,',',chr(13,10))
+    Calculate lvResult as con(lvResult,'      "modDate": "',lvModDate,'",',chr(13,10))
+    Calculate lvResult as con(lvResult,'      "createDate": "',lvCreateDate,'"',chr(13,10))
+    
+    ; Export menu procedures
+    Call procedure $cformat.$procs.ExportMenuProcedures (lvName) with return value lvMenuProcs
+    Calculate lvResult as con(lvResult,',',chr(13,10),lvMenuProcs)
+    
+    Calculate lvResult as con(lvResult,chr(13,10),'    }')
+  End For
+  
+  Calculate lvResult as con(lvResult,chr(13,10))
+End If
+
+Calculate lvResult as con(lvResult,'  ]')
+Set return value lvResult
+Quit procedure
+
+; ==============================================================================
+; PROCEDURE: ExportMenuProcedures
+; ==============================================================================
+; Description: Exports procedures for a specific menu format
+; Parameters: pMenuName (Character) - Menu format name
+; Returns: JSON string for menu procedures
+; ==============================================================================
+
+; Declare parameters
+Parameter pMenuName (Character 255)
+
+; Declare local variables
+Local variable lvResult (Character 10000000)
+Local variable lvProcList (List)
+Local variable lvProcCount (Long int)
+Local variable lvEscapedName (Character 255)
+Local variable lvProcName (Character 255)
+Local variable lvProcText (Character 10000000)
+Local variable lvEscapedProcText (Character 10000000)
+Local variable lvProcNumber (Long int)
+Local variable lvProcAdded (Boolean)
+
+Calculate lvResult as '      "procedures": ['
+
+Begin reversible block
+  Set current list lvProcList
+  Calculate lvProcList as $clib().$menus.[pMenuName].$procs.$makelist($ref.$name)
+  Calculate lvProcCount as #LN
+End reversible block
+
+If lvProcCount>0
+  Calculate lvResult as con(lvResult,chr(13,10))
+  Calculate lvProcAdded as kFalse
+  Calculate lvProcNumber as 0
+  
+  For each line in list from 1 to lvProcCount step 1
+    Load from list (lvProcName)
+    Calculate lvProcNumber as lvProcNumber+1
+    
+    ; Get proc text and skip if empty
+    Calculate lvProcText as $clib().$menus.[pMenuName].$procs.[lvProcName].$proctext
+    If len(lvProcText)>0
+      If lvProcAdded=kTrue
+        Calculate lvResult as con(lvResult,',',chr(13,10))
+      End If
+      Calculate lvProcAdded as kTrue
+      
+      ; Escape procedure name and proc text
+      Call procedure $cformat.$procs.JSONEscape (lvProcName) with return value lvEscapedName
+      Call procedure $cformat.$procs.JSONEscape (lvProcText) with return value lvEscapedProcText
+      
+      Calculate lvResult as con(lvResult,'        {',chr(13,10))
+      Calculate lvResult as con(lvResult,'          "name": "',lvEscapedName,'",',chr(13,10))
+      Calculate lvResult as con(lvResult,'          "procNumber": ',lvProcNumber,',',chr(13,10))
+      Calculate lvResult as con(lvResult,'          "procText": "',lvEscapedProcText,'"',chr(13,10))
+      Calculate lvResult as con(lvResult,'        }')
+    End If
+  End For
+  
+  If lvProcAdded=kTrue
+    Calculate lvResult as con(lvResult,chr(13,10),'      ')
+  End If
+End If
+
+Calculate lvResult as con(lvResult,']')
+
+Set return value lvResult
+Quit procedure
+
+; ==============================================================================
+; PROCEDURE: ExportReportFormats
+; ==============================================================================
+; Description: Exports all report formats in the library
+; Returns: JSON string for report formats
+; ==============================================================================
+
+; Declare local variables
+Local variable lvResult (Character 10000000)
+Local variable lvReportList (List)
+Local variable lvCount (Long int)
+Local variable lvFirst (Boolean)
+Local variable lvEscapedName (Character 255)
+Local variable lvEscapedDesc (Character 10000000)
+Local variable lvName (Character 255)
+Local variable lvDesc (Character 10000000)
+Local variable lvIdent (Long int)
+
+Calculate lvResult as '  "reportFormats": ['
+Calculate lvCount as $clib().$reports.$count
+
+If lvCount>0
+  Calculate lvResult as con(lvResult,chr(13,10))
+  Calculate lvFirst as kTrue
+  
+  ; Get list of all report formats
+  Begin reversible block
+    Set current list lvReportList
+    Calculate lvReportList as $clib().$reports.$makelist($ref.$name,$ref.$desc,$ref.$ident)
+  End reversible block
+  
+  For each line in list from 1 to lvCount step 1
+    Load from list (lvName,lvDesc,lvIdent)
+    
+    ; Add comma for subsequent items
+    If lvFirst=kFalse
+      Calculate lvResult as con(lvResult,',',chr(13,10))
+    End If
+    Calculate lvFirst as kFalse
+    
+    ; Escape strings
+    Call procedure $cformat.$procs.JSONEscape (lvName) with return value lvEscapedName
+    Call procedure $cformat.$procs.JSONEscape (lvDesc) with return value lvEscapedDesc
+    
+    ; Start report format object
+    Calculate lvResult as con(lvResult,'    {',chr(13,10))
+    Calculate lvResult as con(lvResult,'      "name": "',lvEscapedName,'",',chr(13,10))
+    Calculate lvResult as con(lvResult,'      "description": "',lvEscapedDesc,'",',chr(13,10))
+    Calculate lvResult as con(lvResult,'      "ident": ',lvIdent,chr(13,10))
+    Calculate lvResult as con(lvResult,'    }')
+  End For
+  
+  Calculate lvResult as con(lvResult,chr(13,10))
+End If
+
+Calculate lvResult as con(lvResult,'  ]')
+Set return value lvResult
+Quit procedure
+
+; ==============================================================================
+; PROCEDURE: ExportSearchFormats
+; ==============================================================================
+; Description: Exports all search formats in the library
+; Returns: JSON string for search formats
+; ==============================================================================
+
+; Declare local variables
+Local variable lvResult (Character 10000000)
+Local variable lvSearchList (List)
+Local variable lvCount (Long int)
+Local variable lvFirst (Boolean)
+Local variable lvEscapedName (Character 255)
+Local variable lvEscapedDesc (Character 10000000)
+Local variable lvName (Character 255)
+Local variable lvDesc (Character 10000000)
+Local variable lvIdent (Long int)
+
+Calculate lvResult as '  "searchFormats": ['
+Calculate lvCount as $clib().$searches.$count
+
+If lvCount>0
+  Calculate lvResult as con(lvResult,chr(13,10))
+  Calculate lvFirst as kTrue
+  
+  ; Get list of all search formats
+  Begin reversible block
+    Set current list lvSearchList
+    Calculate lvSearchList as $clib().$searches.$makelist($ref.$name,$ref.$desc,$ref.$ident)
+  End reversible block
+  
+  For each line in list from 1 to lvCount step 1
+    Load from list (lvName,lvDesc,lvIdent)
+    
+    ; Add comma for subsequent items
+    If lvFirst=kFalse
+      Calculate lvResult as con(lvResult,',',chr(13,10))
+    End If
+    Calculate lvFirst as kFalse
+    
+    ; Escape strings
+    Call procedure $cformat.$procs.JSONEscape (lvName) with return value lvEscapedName
+    Call procedure $cformat.$procs.JSONEscape (lvDesc) with return value lvEscapedDesc
+    
+    ; Start search format object
+    Calculate lvResult as con(lvResult,'    {',chr(13,10))
+    Calculate lvResult as con(lvResult,'      "name": "',lvEscapedName,'",',chr(13,10))
+    Calculate lvResult as con(lvResult,'      "description": "',lvEscapedDesc,'",',chr(13,10))
+    Calculate lvResult as con(lvResult,'      "ident": ',lvIdent,chr(13,10))
+    Calculate lvResult as con(lvResult,'    }')
+  End For
+  
+  Calculate lvResult as con(lvResult,chr(13,10))
+End If
+
+Calculate lvResult as con(lvResult,'  ]')
+Set return value lvResult
+Quit procedure
+
+; ==============================================================================
+; PROCEDURE: ExportLibraryVariables
+; ==============================================================================
+; Description: Exports all library variables
+; Returns: JSON string for library variables
+; ==============================================================================
+
+; Declare local variables
+Local variable lvResult (Character 10000000)
+Local variable lvVariableList (List)
+Local variable lvCount (Long int)
+Local variable lvEscapedName (Character 255)
+Local variable lvVarName (Character 255)
+Local variable lvVarType (Long int)
+Local variable lvVarSubtype (Long int)
+
+Calculate lvResult as '  "libraryVariables": ['
+Calculate lvCount as $clib().$libvardefs.$count
+
+If lvCount>0
+  Calculate lvResult as con(lvResult,chr(13,10))
+  
+  ; Get list of all library variables
+  Begin reversible block
+    Set current list lvVariableList
+    Calculate lvVariableList as $clib().$libvardefs.$makelist($ref.$name,$ref.$type,$ref.$subtype)
+  End reversible block
+  
+  For each line in list from 1 to lvCount step 1
+    Load from list (lvVarName,lvVarType,lvVarSubtype)
+    
+    If #L>1
+      Calculate lvResult as con(lvResult,',',chr(13,10))
+    End If
+    
+    ; Escape name
+    Call procedure $cformat.$procs.JSONEscape (lvVarName) with return value lvEscapedName
+    
+    Calculate lvResult as con(lvResult,'    {')
+    Calculate lvResult as con(lvResult,'"name": "',lvEscapedName,'"')
+    Calculate lvResult as con(lvResult,', "type": ',lvVarType)
+    Calculate lvResult as con(lvResult,', "subtype": ',lvVarSubtype)
+    Calculate lvResult as con(lvResult,'}')
+  End For
+  
+  Calculate lvResult as con(lvResult,chr(13,10))
+End If
+
+Calculate lvResult as con(lvResult,'  ]')
+Set return value lvResult
+Quit procedure
+
+; ==============================================================================
+; PROCEDURE: JSONEscape
+; ==============================================================================
+; Description: Escapes special characters for JSON string values
+; Parameters: pInput (Character) - String to escape
+; Returns: Escaped string
+; ==============================================================================
+
+; Declare parameters
+Parameter pInput (Character 10000000)
+
+; Declare local variables
+Local variable lvOutput (Character 10000000)
+Local variable lvLen (Long int)
+Local variable lvPos (Long int)
+Local variable lvChar (Character 1)
+Local variable lvAsc (Long int)
+
+Calculate lvOutput as ''
+Calculate lvLen as len(pInput)
+Calculate lvPos as 1
+
+While lvPos<=lvLen
+  Calculate lvChar as mid(pInput,lvPos,1)
+  Calculate lvAsc as asc(lvChar,1)
+  
+  ; Handle special characters
+  If lvChar='"'
+    Calculate lvOutput as con(lvOutput,'\"')
+  Else If lvChar='\'
+    Calculate lvOutput as con(lvOutput,'\\')
+  Else If lvAsc=13
+    Calculate lvOutput as con(lvOutput,'\n')
+  Else If lvAsc=10
+    Calculate lvOutput as con(lvOutput,'\n')
+  Else If lvAsc=9
+    Calculate lvOutput as con(lvOutput,'\t')
+  Else
+    Calculate lvOutput as con(lvOutput,lvChar)
+  End If
+  
+  Calculate lvPos as lvPos+1
+End While
+
+Set return value lvOutput
+Quit procedure
+
+; ==============================================================================
+; PROCEDURE: BoolToJSON
+; ==============================================================================
+; Description: Converts boolean value to JSON true/false
+; Parameters: pValue (Boolean) - Boolean value to convert
+; Returns: "true" or "false"
+; ==============================================================================
+
+; Declare parameters
+Parameter pValue (Boolean)
+
+If pValue=kTrue
+  Set return value "true"
+Else
+  Set return value "false"
+End If
+Quit procedure
+
+; ==============================================================================
+; END OF EXPORT SYSTEM
+; ==============================================================================
