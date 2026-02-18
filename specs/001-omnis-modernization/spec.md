@@ -149,7 +149,7 @@ A stakeholder wants to demonstrate the full pipeline end-to-end. A purpose-built
 - **FR-001**: The import program MUST reconstruct a functionally equivalent Omnis library from a valid `.omnisproj` file, creating all described windows, menus, methods, variables, and SQL definitions.
 - **FR-002**: The import program MUST be bootstrappable—the export program itself MUST be distributable as a `.omnisproj` file that the import program can load into Omnis Studio.
 - **FR-003**: The import program MUST report a schema version mismatch with a descriptive error rather than silently producing a malformed library.
-- **FR-004**: The export program MUST produce a `.omnisproj` JSON file containing all windows, menus, task classes, remote form classes, methods, local and instance variables, global variables, and SQL definitions from the source Omnis library. Method bodies MUST be serialized as an ordered JSON array of raw source strings, one element per line, preserving original line order and content exactly.
+- **FR-004**: The export program MUST produce a `.omnisproj` JSON file containing all window formats, menu formats, file formats, report formats, library variables, and format variables from the source Omnis 7 library. Procedure bodies MUST be serialized as an ordered JSON array of raw source strings, one element per line, preserving original line order and content exactly (including `Parameter`, `Local variable`, and `Format variable` declaration commands). Each procedure MUST record both its canonical number (0–500) and its label.
 - **FR-005**: A round-trip (export → import) MUST preserve all named objects, their properties, and method bodies without data loss.
 - **FR-006**: The export program MUST report unsupported or unrepresentable constructs as warnings rather than silently omitting them.
 
@@ -178,7 +178,7 @@ A stakeholder wants to demonstrate the full pipeline end-to-end. A purpose-built
 **WinForms Target and Runtime**
 
 - **FR-019**: The WinForms emitter MUST implement the core framework's target adapter interface and produce a compilable WinForms solution for any `.omnisproj` validated against the grammar.
-- **FR-020**: Each Omnis window class MUST map to a WinForms Form. Each field control MUST map to a WinForms control of appropriate type using the fixed enum of known Omnis 7 control types. Controls whose `type` value is not in the enum MUST be treated as untranslatable: a `NotImplementedException` stub is emitted and a translation warning is recorded.
+- **FR-020**: Each Omnis window format MUST map to a WinForms Form. Each field control MUST map to a WinForms control of appropriate type using the `OmnisFieldType` enum (`Entry`→TextBox, `Display`→Label, `Pushbutton`→Button, `Check box`→CheckBox, `Radio button`→RadioButton, `List`→ListBox, `Combo Box`→ComboBox, `Table`→DataGridView, `Picture`→PictureBox, `Popup menu`→ContextMenuStrip, and so on). Controls whose `type` value is `Unknown` MUST be treated as untranslatable: a `NotImplementedException` stub is emitted and a translation warning is recorded.
 - **FR-021**: Generated code MUST call into the WinForms runtime library for all Omnis-specific behaviors (window lifecycle, global variable access, SQL execution, menu construction).
 - **FR-022**: A platform-neutral Windows Desktop Core library MUST encapsulate shared behaviors: global variable store, session/application state, and common utility functions. SQL access MUST be exposed through an abstract, engine-agnostic query/command interface; a concrete provider (e.g., ODBC, ADO.NET driver) is registered at application startup and is not hardcoded in the core library.
 - **FR-023**: The WinForms runtime library MUST implement a defined runtime adapter interface, delegating shared behavior to the Windows Desktop Core library.
@@ -192,21 +192,25 @@ A stakeholder wants to demonstrate the full pipeline end-to-end. A purpose-built
 
 ### Key Entities
 
-- **OmnisLibrary**: The top-level container of an Omnis project; has a name, format version, and collections of classes.
-- **WindowClass**: An Omnis window definition; has a name, properties (position, size, title), a collection of fields/controls, and a collection of methods.
-- **Field/Control**: A UI element within a window; has a name, position, and a `type` drawn from a fixed enum of known Omnis 7 control types (e.g., entry field, list, button, push button, combo box, grid, tab control). Unrecognized types are preserved as a raw string and treated as untranslatable.
-- **Method**: A named sequence of Omnis statements; has a name, parameter definitions, local variable declarations, and a body represented as an ordered array of raw source strings (one string per line), preserving original line indices for error reporting.
-- **SQLDefinition**: A named, reusable SQL statement or schema binding; has a name, SQL text, and parameter bindings.
-- **GlobalVariable**: A named variable with a declared type that persists for the lifetime of the application session.
-- **ParseTree**: The ANTLR4-produced structural representation of a single method body; attached to its Method in the object model.
+- **OmnisLibrary**: The top-level container of an Omnis 7 library; has a name, format version, and collections of format objects and library variables.
+- **WindowFormat**: An Omnis window definition; has a name, properties (position, size, title, modal), format variables (instance-scoped), a collection of fields, background objects, and numbered procedures.
+- **MenuFormat**: An Omnis menu definition; has a name, format variables, and numbered procedures. Procedures 1–20 are menu items (empty label = divider). The `STARTUP` menu has special auto-install semantics.
+- **FileFormat**: An Omnis data dictionary object; defines typed fields mapped to a SQL table (or memory-only). Used to declare the shape of result sets and Omnis data file records. No SQL is stored at library level—all SQL is embedded in procedure bodies.
+- **ReportFormat**: An Omnis report definition; treated as untranslatable (preserved as a stub with raw procedure source for round-trip fidelity).
+- **SearchFormat**: A named record filter definition. Contains an ordered list of rows; each row specifies a file format field, a comparison mode (`=`, `>`, `<`, `Begins`, `Contains`, `CAL`, `AND`, `OR`), and a value/expression. Activated at runtime via `Set search name` or `Prompt for search format` in procedure code. Stored as pure data—no procedures.
+- **Field/Control**: A UI element within a window; has a number (1–500, determines tab order), an optional name, and a `type` drawn from the fixed `OmnisFieldType` enum (`Entry`, `Display`, `Check box`, `Radio button`, `Pushbutton`, `Button area`, `List`, `Picture`, `Popup menu`, `Dropdown list`, `Popup list`, `Combo Box`, `Table`, `External area`). Unrecognized types are preserved as a raw string and treated as untranslatable.
+- **Procedure**: A numbered (0–500) Omnis procedural unit within a format object. The number is the canonical identifier; the label is the programmer-assigned name. Procedure 0 is the initialization procedure. Bodies are stored as ordered arrays of raw source strings; `Parameter`, `Local variable`, and `Format variable` declaration commands appear verbatim as the first lines of the body.
+- **LibraryVariable**: A named variable declared at library scope; persists for the lifetime of the library session (analogous to application globals in other languages).
+- **FormatVariable**: A named variable declared at format scope; one instance per open window or menu (analogous to instance variables of a class).
+- **ParseTree**: The ANTLR4-produced structural representation of a single procedure body; attached to its `OmnisProcedure` in the object model.
 - **RuntimeAdapter**: The interface that each target platform runtime must implement; defines the contract for window, variable, SQL, and menu operations.
 - **GeneratedSolution**: The output artifact—a folder structure containing all code files and project files required to build the target application.
 
 ### Compatibility Requirements
 
-- **Omnis Version**: Omnis Studio 10+ (for the export/import programs); source libraries are Omnis 7 format
+- **Omnis Version**: Omnis 7 (legacy source language); Omnis Studio 10+ is the host environment used to run the export/import programs
 - **Schema Version**: `.omnisproj` schema v1.0 for MVP; schema must be versioned to support future evolution
-- **Round-Trip**: All named objects, types, properties, method bodies, and SQL definitions must survive a full export → import cycle without loss or corruption
+- **Round-Trip**: All format objects, procedures, variables, and file/report formats must survive a full export → import cycle without loss or corruption
 
 ---
 
@@ -228,7 +232,7 @@ A stakeholder wants to demonstrate the full pipeline end-to-end. A purpose-built
 
 - Omnis Studio 10+ is available in the development environment for running the export/import programs.
 - The `.omnisproj` JSON schema will be designed and documented as part of this feature (no pre-existing schema exists).
-- WinForms (.NET 6 or later) is the sole target platform for the MVP; other platforms are architectural concerns only in this phase.
+- WinForms (.NET 10 LTS) is the sole target platform for the MVP; other platforms are architectural concerns only in this phase.
 - SQL connectivity in the generated WinForms application uses the Windows Desktop Core's abstract SQL interface; the concrete database provider (matching the source Omnis application's backend) is configured at startup. No DB migration is in scope.
 - The demo Omnis program will be purpose-built for this project; migrating an existing customer application is out of scope for MVP.
 - Omnis 7 `.lbs` binary library files will be loaded into Omnis Studio for export; binary parsing of `.lbs` files outside of Omnis is out of scope.

@@ -31,28 +31,35 @@
 
 ## 2. `.omnisproj` JSON Schema Design
 
-### Decision: Separate typed arrays, `$defs` enum, strict leaf types, `JsonSchema.Net` validator
+### Decision: Faithful Omnis 7 object model — format objects with numbered procedures, format/library variables, file formats, report stubs
 
 | Concern | Decision | Rationale |
 |---|---|---|
 | Schema version location | Top-level `$schema` URI + `"version": "1.0"` string field | `$schema` enables auto-discovery; separate `version` string decouples document versioning from URI path. |
 | Forward compatibility | Non-`required` new fields with explicit `default` values; `additionalProperties: true` on container objects | Older readers tolerate unknown keys; newer readers apply defaults for missing fields. |
 | Breaking changes | Major URI bump (`/v2/`) required; never reuse version string | Enforces clean migration documentation. |
-| Control type enum | `$defs/ControlType` referenced at all usage sites | Single source of truth; surfaces correctly in generated docs and C# codegen from NJsonSchema. |
-| Class structure | Separate typed arrays: `windowClasses`, `menuClasses`, `taskClasses`, `remoteFormClasses` | Better validation error messages than `oneOf` discriminated union; clear diff structure; trivially extensible in v1.1. |
-| Required vs optional | Minimal `required` set (`name`, `type`, structural fields); explicit `default` for all optional fields | `methods[].body` is `required` but allows `[]`; null is never used for "empty" (absent or `[]` only). |
-| Leaf object strictness | `additionalProperties: false` on leaf types (`Parameter`, `LocalVariable`, `Field`) | Catches schema drift and typos early during development. |
-| C# validator | `JsonSchema.Net` (`Gregsdennis.JsonSchema.Net`) | Active maintenance, full Draft-07 support, good error output. Alternative: `NJsonSchema` if C# class generation from schema is desired. |
+| Top-level object kinds | `windowFormats`, `menuFormats`, `fileFormats`, `reportFormats`, `libraryVariables` | Matches actual Omnis 7 library structure. No `taskClasses`, `remoteFormClasses`, or `sqlDefinitions` — those are not Omnis 7 constructs. |
+| Variable scopes | `libraryVariables` at top level; `formatVariables` inside each window/menu; `Local variable`/`Parameter` declarations live verbatim in `Procedure.body` | Three developer-accessible Omnis 7 scopes: Library, Format, Local. Parameters are declared as procedure body commands, not separate metadata. |
+| Procedure identity | `number` (0–500, integer, required) + `label` (string, required) | Number is canonical in Omnis 7. Label is programmer-assigned documentation. Empty label in a menu = divider item. |
+| Menu item model | Menu items are procedures 1–20 by number; label = item text; empty = divider; two consecutive empties end item list | Omnis menus are flat; there is no nested item array. Hierarchy is created at runtime via `Install hierarchical menu`. |
+| Field type enum | `$defs/FieldType` — `Entry`, `Display`, `Check box`, `Radio button`, `Pushbutton`, `Button area`, `List`, `Picture`, `Popup menu`, `Dropdown list`, `Popup list`, `Combo Box`, `Table`, `External area`, `Unknown` | Exact Omnis 7 field type names from the documentation. `Unknown` enables lossless round-trip for forward-compatible types. |
+| Background objects | `$defs/BackgroundObjectType` — `Text`, `Rectangle`, `Rounded rectangle`, `Circle`, `Line`, `Unknown` | Non-interactive static decorations inside a window; stored separately from interactive fields. |
+| File format object | `fileFormats[]` with `fields[]` (`name`, `omnisType`, `sqlColumnName?`) | File formats are a first-class Omnis 7 library object (the data dictionary). Required for correct SQL codegen. |
+| Report format object | `reportFormats[]` stub with `procedures[]` | Reports are first-class library objects but untranslatable; raw source preserved for round-trip. |
+| SQL encoding | No library-level SQL objects. All SQL is in `Procedure.body` lines verbatim. | SQL in Omnis 7 is always embedded in procedure code (`Perform SQL`, `Prepare SQL`, etc.). |
+| Required vs optional | Minimal `required` set; absent preferred over `null` for optional fields | Cleaner diffs; avoids null-handling branches in readers. |
+| Leaf object strictness | `additionalProperties: false` on leaf types | Catches schema drift early. |
+| C# validator | `JsonSchema.Net` (`Gregsdennis.JsonSchema.Net`) | Active maintenance, full Draft-07 support. |
 | Key ordering | Alphabetical | Diff-stable, tool-independent. |
-| Array ordering | Alphabetical by `name` for classes/methods/controls; declaration order for body lines, parameters, SQL bindings | Named objects sort stably; ordered collections preserve semantic order. |
-| Numeric precision | Integer pixels or fixed-precision decimal string for coordinates | Prevents float drift across serialize/deserialize cycles. |
-| Null policy | Absent preferred over `null` for optional fields | Cleaner diffs; no null-handling branches in readers. |
+| Numeric precision | Integer pixels for coordinates | Prevents float drift. |
 | Indentation | 2-space indent, LF line endings | Enforced via `.editorconfig`. |
 
 ### Alternatives Considered
-- Discriminated union (`oneOf` with `type` discriminator): rejected — poor Draft-07 error messages, slow validation on large libraries.
-- `Newtonsoft.Json.Schema`: rejected — commercial license required for production volume.
-- Floating-point coordinates: rejected — `12.500000000001` drift breaks round-trip fidelity.
+- Library-level `sqlDefinitions` array: rejected — no such construct exists in Omnis 7; SQL is always in procedure body.
+- Named methods (no number): rejected — Omnis 7 procedures are numbered, not named; label is optional documentation.
+- Global variables at top level: rejected — "global" is not an Omnis 7 term; correct term is "library variable". Format variables are per-window/menu instance; local variables and parameters are in procedure body.
+- taskClasses / remoteFormClasses: rejected — Omnis Studio modern constructs, not present in Omnis 7.
+- Nested menu item tree: rejected — Omnis menus show items as procedures 1–20; no recursive nested structure in the format.
 
 ---
 
@@ -97,7 +104,8 @@
 
 | Concern | Decision | Rationale |
 |---|---|---|
-| Global variable store | Static singleton `GlobalVariableStore` in `Runtime.Core`; `Dictionary<string, object?>` backing; typed helpers (`GetString`, `GetInt`, etc.) | Matches Omnis app-lifetime single-instance semantics exactly; no DI overhead; thread-safety via `lock` sufficient for WinForms single UI thread. |
+| Global variable store | Static singleton `LibraryVariableStore` in `Runtime.Core`; `Dictionary<string, object?>` backing; typed helpers (`GetString`, `GetInt`, etc.) | Matches Omnis app-lifetime single-instance semantics exactly; no DI overhead; thread-safety via `lock` sufficient for WinForms single UI thread. |
+| Format variable store | Per-window/menu instance `FormatVariableStore`; owned by `OmnisFormBase`/`OmnisMenuBase` | Matches Omnis format variable semantics: one instance per open form, cleared on close. Same API shape as `LibraryVariableStore` but not singleton. |
 | Form parameter passing | Constructor injection: `new MyForm(IReadOnlyDictionary<string, object?> parameters)` | Parameters available before any Form logic runs (matches Omnis "pass at open time"); sealed against external mutation; generation-time verifiable. |
 | Named field value access | `OmnisFormBase.SetFieldValue(string, object?)` / `GetFieldValue(string)` backed by `Dictionary<string, Control>` | Reflection-free; control resolved by name → property accessed by control type; generated typed accessors as optional syntactic sugar only. |
 | Abstract SQL interface | `IQueryRunner` in `Runtime.Core` with `ExecuteReader`, `ExecuteNonQuery`, `ExecuteScalar` methods; `WinFormsQueryRunner` implements via `IDbConnection`/`IDbCommand` | `System.Data` is the universal .NET provider abstraction; `IQueryRunner` narrows the surface to Omnis-relevant operations; mockable in unit tests. |
@@ -121,7 +129,8 @@
 | Grammar type | Combined ANTLR4 grammar, Visitor pattern |
 | Grammar error handling | `DefaultErrorStrategy` + custom `IAntlrErrorListener` |
 | ANTLR4 C# package | `Antlr4.Runtime.Standard 4.13.1` |
-| Schema structure | Separate typed arrays; `$defs/ControlType` enum; strict leaf types |
+| Schema structure | Format objects (`windowFormats`, `menuFormats`, `fileFormats`, `reportFormats`); `$defs/FieldType` enum; strict leaf types |
+| Schema design | Numbered procedures (0–500) + label; menu items = procs 1–20; format/library variable distinction; no taskClasses/sqlDefinitions |
 | Schema validation | `JsonSchema.Net` |
 | JSON determinism | Alphabetical keys; ordered arrays; 2-space LF; no floats; absent not null |
 | IR layer | Explicit semantic IR in `Core.Models`; `UnknownConstruct` for untranslatables |
@@ -129,7 +138,7 @@
 | WinForms code gen | Roslyn `SyntaxFactory` |
 | .NET version | .NET 10 LTS |
 | CLI framework | Spectre.Console.Cli |
-| Global variables | Static singleton `GlobalVariableStore` in `Runtime.Core` |
+| Global variables | Static singleton `LibraryVariableStore` in `Runtime.Core`; per-window `FormatVariableStore` for format-scoped vars |
 | Form parameters | Constructor injection via `IReadOnlyDictionary<string, object?>` |
 | Field access | `OmnisFormBase` dictionary-backed `SetFieldValue`/`GetFieldValue` |
 | SQL abstraction | `IQueryRunner` in core wrapping `System.Data` primitives |

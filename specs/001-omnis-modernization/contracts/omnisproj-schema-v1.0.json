@@ -2,276 +2,374 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "$id": "https://schemas.oidllo.com/omnisproj/v1.0/schema.json",
   "title": "OmnisProj",
-  "description": "Schema for .omnisproj files — serialized Omnis 7 library projects",
+  "description": "Serialized representation of an Omnis 7 library. All objects are as exported from Omnis Studio 10+ running an Omnis 7 library.",
   "type": "object",
-  "required": ["$schema", "version", "name"],
-  "additionalProperties": true,
+  "required": ["$schema", "name", "version"],
+  "additionalProperties": false,
   "properties": {
     "$schema": {
       "type": "string",
-      "format": "uri"
+      "description": "Must be 'https://schemas.oidllo.com/omnisproj/v1.0/schema.json'"
     },
     "version": {
       "type": "string",
-      "description": "Document schema version. Increment minor for additive changes; bump URI major for breaking changes.",
-      "const": "1.0"
+      "description": "Schema version string. '1.0' for this version.",
+      "enum": ["1.0"]
     },
     "name": {
       "type": "string",
-      "description": "Omnis library name"
+      "description": "The Omnis library name."
     },
     "omnisVersion": {
       "type": "string",
-      "description": "Source Omnis Studio version string (informational)"
+      "description": "Informational: the Omnis Studio version used to export this library (e.g. '10.2')."
     },
-    "windowClasses": {
+    "libraryVariables": {
       "type": "array",
+      "description": "Library-scoped variables. Declared with 'Library variable' command; visible to all procedures in the library. Initialized on library open, destroyed on library close. Stored in #LIBVARS. These are what other tools sometimes loosely call 'globals'.",
       "default": [],
-      "items": { "$ref": "#/$defs/WindowClass" }
+      "items": { "$ref": "#/$defs/VariableDecl" }
     },
-    "menuClasses": {
+    "windowFormats": {
       "type": "array",
+      "description": "Window format objects. Each window has a numbered procedure list (0-500), format variables scoped to the window, data fields, and background objects.",
       "default": [],
-      "items": { "$ref": "#/$defs/MenuClass" }
+      "items": { "$ref": "#/$defs/WindowFormat" }
     },
-    "taskClasses": {
+    "menuFormats": {
       "type": "array",
+      "description": "Menu format objects. Each menu has a numbered procedure list (0-500) and format variables. Procedures 0-20 are the menu title and items; 21+ are general subprocedures. A menu named 'STARTUP' is auto-installed on library open.",
       "default": [],
-      "items": { "$ref": "#/$defs/TaskClass" }
+      "items": { "$ref": "#/$defs/MenuFormat" }
     },
-    "remoteFormClasses": {
+    "fileFormats": {
       "type": "array",
+      "description": "File format objects (data dictionary). Define the typed field structure mapped to SQL tables or Omnis data files.",
       "default": [],
-      "items": { "$ref": "#/$defs/RemoteFormClass" }
+      "items": { "$ref": "#/$defs/FileFormat" }
     },
-    "globalVariables": {
+    "reportFormats": {
       "type": "array",
+      "description": "Report format objects. Captured as stubs with procedure bodies for round-trip fidelity. Marked untranslatable in code generation.",
       "default": [],
-      "items": { "$ref": "#/$defs/Variable" }
+      "items": { "$ref": "#/$defs/ReportFormat" }
     },
-    "sqlDefinitions": {
+    "searchFormats": {
       "type": "array",
+      "description": "Search format objects. Each search format is a named filter that restricts the records operated on by print, find, and loop commands. A search format is activated at runtime via 'Set search name' or 'Prompt for search format'. It consists of an ordered list of comparison/calculation/logic rows.",
       "default": [],
-      "items": { "$ref": "#/$defs/SqlDefinition" }
+      "items": { "$ref": "#/$defs/SearchFormat" }
     }
   },
   "$defs": {
-    "ControlType": {
+    "OmnisDataType": {
+      "description": "An Omnis 7 data type string as it appears in variable and field declarations. Examples: 'Character', 'Character 20', 'Number 2 dp', 'Short integer', 'Long integer', 'Boolean', 'Date D/M/Y', 'Short date 1900', 'Short date 1980..2079', 'Time', 'Date time', 'Picture', 'Binary', 'List', 'Field name', 'Sequence', 'Number 0 dp', 'Floating dp'.",
+      "type": "string"
+    },
+    "VariableDecl": {
+      "description": "A named variable with an Omnis 7 data type and optional initial value. Used for library variables, format variables, local variables, and parameters.",
+      "type": "object",
+      "required": ["name", "omnisType"],
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Variable name as it appears in Omnis (no sigil; % prefix is implicit notation not part of the name)."
+        },
+        "omnisType": { "$ref": "#/$defs/OmnisDataType" },
+        "initialValue": {
+          "type": "string",
+          "description": "Optional initial value expression exactly as written in the declaration (raw Omnis string)."
+        }
+      }
+    },
+    "Procedure": {
+      "description": "A numbered procedure within a window or menu format object. The number is the canonical identifier within its format. The label is required: for menus it is the item text (or menu title for #0); for windows it is the programmer-assigned procedure name. The body is the complete source lines including any Parameter, Local variable, and Format variable declaration commands.",
+      "type": "object",
+      "required": ["number", "label", "body"],
+      "additionalProperties": false,
+      "properties": {
+        "number": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 500,
+          "description": "The procedure number within the format object (0-500). Canonical identifier."
+        },
+        "label": {
+          "type": "string",
+          "description": "The procedure label as shown in the procedure editor. For a menu, procedure 0 label is the menu title; procedures 1-20 labels are menu item text (empty string = dividing line). For a window, any programmer-assigned label."
+        },
+        "body": {
+          "type": "array",
+          "description": "Ordered array of raw Omnis source line strings, one element per line, preserving original line content exactly. Includes Parameter, Local variable, and Format variable declaration commands as they appear in the source. May be empty ([]) for an empty procedure.",
+          "items": { "type": "string" },
+          "default": []
+        }
+      }
+    },
+    "FieldType": {
+      "description": "The Omnis 7 window field type as shown in the field type selector. Exactly the types documented in Omnis 7.",
       "type": "string",
-      "description": "Known Omnis 7 control types. Use 'Unknown' for unrecognized types; preserve original string in 'rawType'.",
       "enum": [
-        "EntryField",
-        "TextArea",
-        "PushButton",
-        "CheckBox",
-        "RadioButton",
-        "ComboBox",
-        "DropList",
-        "ListBox",
-        "Grid",
-        "TabControl",
-        "StaticText",
+        "Entry",
+        "Display",
+        "Check box",
+        "Radio button",
+        "Pushbutton",
+        "Button area",
+        "List",
         "Picture",
-        "PagePanel",
-        "ScrollBar",
+        "Popup menu",
+        "Dropdown list",
+        "Popup list",
+        "Combo Box",
+        "Table",
+        "External area",
         "Unknown"
       ]
     },
-    "OmnisType": {
+    "BackgroundObjectType": {
+      "description": "The type of a non-interactive background object on a window.",
       "type": "string",
-      "description": "Omnis data type string (e.g. 'Character', 'Integer', 'Number', 'Boolean', 'Date', 'List')"
+      "enum": [
+        "Text",
+        "Rectangle",
+        "Rounded rectangle",
+        "Circle",
+        "Line",
+        "Unknown"
+      ]
     },
-    "Bounds": {
+    "Field": {
+      "description": "A data-entry or display field placed on a window. Fields are numbered 1-500; the number determines field order (and tab order).",
       "type": "object",
+      "required": ["number", "type"],
       "additionalProperties": false,
       "properties": {
+        "number": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 500,
+          "description": "Field number within the window. Determines field/tab order."
+        },
+        "name": {
+          "type": "string",
+          "description": "The field name. Often the name of the bound file format field; also used as the name referenced in procedure code via #EF/#EN."
+        },
+        "type": { "$ref": "#/$defs/FieldType" },
+        "rawType": {
+          "type": "string",
+          "description": "Present only when type is 'Unknown'. Preserves the original Omnis type string for round-trip fidelity."
+        },
+        "x": { "type": "integer", "description": "Left edge in pixels." },
+        "y": { "type": "integer", "description": "Top edge in pixels." },
+        "width": { "type": "integer" },
+        "height": { "type": "integer" },
+        "label": {
+          "type": "string",
+          "description": "Display label or button caption shown next to or on this field."
+        },
+        "menuName": {
+          "type": "string",
+          "description": "For Popup menu fields: the name of the menu format to install in the popup."
+        }
+      }
+    },
+    "BackgroundObject": {
+      "description": "A non-interactive background object on a window (text label, shape, line). Up to 1500 per window.",
+      "type": "object",
+      "required": ["type"],
+      "additionalProperties": false,
+      "properties": {
+        "type": { "$ref": "#/$defs/BackgroundObjectType" },
+        "rawType": {
+          "type": "string",
+          "description": "Present only when type is 'Unknown'."
+        },
+        "text": {
+          "type": "string",
+          "description": "Display text, for Text background objects."
+        },
         "x": { "type": "integer" },
         "y": { "type": "integer" },
         "width": { "type": "integer" },
         "height": { "type": "integer" }
       }
     },
-    "Variable": {
+    "WindowFormat": {
+      "description": "An Omnis 7 window format object. Contains data fields, background objects, and up to 501 numbered procedures. Procedure 0 is the initialization procedure (runs on window open). Format variables declared in any procedure are scoped to this window.",
       "type": "object",
-      "required": ["name", "omnisType"],
+      "required": ["name", "procedures"],
       "additionalProperties": false,
       "properties": {
-        "name": { "type": "string" },
-        "omnisType": { "$ref": "#/$defs/OmnisType" },
-        "defaultValue": { "type": "string" }
-      }
-    },
-    "Parameter": {
-      "type": "object",
-      "required": ["name", "omnisType"],
-      "additionalProperties": false,
-      "properties": {
-        "name": { "type": "string" },
-        "omnisType": { "$ref": "#/$defs/OmnisType" },
-        "defaultValue": { "type": "string" }
-      }
-    },
-    "Method": {
-      "type": "object",
-      "required": ["name", "body"],
-      "additionalProperties": false,
-      "properties": {
-        "name": { "type": "string" },
-        "parameters": {
-          "type": "array",
-          "default": [],
-          "items": { "$ref": "#/$defs/Parameter" }
-        },
-        "localVariables": {
-          "type": "array",
-          "default": [],
-          "items": { "$ref": "#/$defs/Variable" }
-        },
-        "body": {
-          "type": "array",
-          "description": "Ordered array of raw Omnis source line strings. May be empty. One element per line. Lines are joined with newline before parsing.",
-          "items": { "type": "string" }
-        }
-      }
-    },
-    "Field": {
-      "type": "object",
-      "required": ["name", "type"],
-      "additionalProperties": false,
-      "properties": {
-        "name": { "type": "string" },
-        "type": { "$ref": "#/$defs/ControlType" },
-        "rawType": {
+        "name": {
           "type": "string",
-          "description": "Present only when 'type' is 'Unknown'. Preserves the original Omnis type string for round-trip fidelity."
+          "description": "The window format name. Unique within the library."
+        },
+        "description": { "type": "string" },
+        "title": {
+          "type": "string",
+          "description": "Window title bar text shown to the user."
         },
         "x": { "type": "integer" },
         "y": { "type": "integer" },
         "width": { "type": "integer" },
         "height": { "type": "integer" },
-        "label": { "type": "string" },
-        "dataName": { "type": "string" },
-        "methods": {
+        "modal": {
+          "type": "boolean",
+          "default": false,
+          "description": "True if this window is modal (forces user to close before other actions)."
+        },
+        "palette": {
+          "type": "boolean",
+          "default": false,
+          "description": "True if this is a palette window (always on top of standard windows, narrow title bar)."
+        },
+        "formatVariables": {
           "type": "array",
+          "description": "All format variables declared anywhere within this window's procedures. Scoped to this window; visible to all its procedures. Declared with 'Format variable' command. These are the instance-level variables of the window.",
           "default": [],
-          "items": { "$ref": "#/$defs/Method" }
-        }
-      }
-    },
-    "WindowClass": {
-      "type": "object",
-      "required": ["name"],
-      "additionalProperties": false,
-      "properties": {
-        "name": { "type": "string" },
-        "title": { "type": "string" },
-        "x": { "type": "integer" },
-        "y": { "type": "integer" },
-        "width": { "type": "integer" },
-        "height": { "type": "integer" },
-        "modal": { "type": "boolean", "default": false },
+          "items": { "$ref": "#/$defs/VariableDecl" }
+        },
         "fields": {
           "type": "array",
+          "description": "Data-entry and display fields, sorted by field number (tab order).",
           "default": [],
           "items": { "$ref": "#/$defs/Field" }
         },
-        "methods": {
+        "backgroundObjects": {
           "type": "array",
+          "description": "Non-interactive background objects (text, shapes, lines). Declaration order preserved.",
           "default": [],
-          "items": { "$ref": "#/$defs/Method" }
-        }
-      }
-    },
-    "MenuItem": {
-      "type": "object",
-      "required": ["name"],
-      "additionalProperties": false,
-      "properties": {
-        "name": { "type": "string" },
-        "label": { "type": "string" },
-        "methodName": { "type": "string" },
-        "shortcut": { "type": "string" },
-        "items": {
-          "type": "array",
-          "default": [],
-          "items": { "$ref": "#/$defs/MenuItem" },
-          "description": "Sub-menu items (recursive)"
-        }
-      }
-    },
-    "MenuClass": {
-      "type": "object",
-      "required": ["name"],
-      "additionalProperties": false,
-      "properties": {
-        "name": { "type": "string" },
-        "items": {
-          "type": "array",
-          "default": [],
-          "items": { "$ref": "#/$defs/MenuItem" }
-        }
-      }
-    },
-    "TaskClass": {
-      "type": "object",
-      "required": ["name"],
-      "additionalProperties": true,
-      "properties": {
-        "name": { "type": "string" },
-        "methods": {
-          "type": "array",
-          "default": [],
-          "items": { "$ref": "#/$defs/Method" }
+          "items": { "$ref": "#/$defs/BackgroundObject" }
         },
-        "localVariables": {
+        "procedures": {
           "type": "array",
+          "description": "Numbered procedures sorted by number. Procedure 0 = initialization. Procedures 1-500 = field procedures and subroutines.",
           "default": [],
-          "items": { "$ref": "#/$defs/Variable" }
+          "items": { "$ref": "#/$defs/Procedure" }
         }
       }
     },
-    "RemoteFormClass": {
+    "MenuFormat": {
+      "description": "An Omnis 7 menu format object. Procedure 0 runs when the menu is installed; its label is the menu title. Procedures 1-20 are menu items (label = item text, empty string = dividing line). Two consecutive empty labels end the item list. Procedures 21+ are general subprocedures accessible via 'Call procedure'. A menu named 'STARTUP' is auto-installed when the library opens.",
       "type": "object",
-      "required": ["name"],
-      "additionalProperties": true,
+      "required": ["name", "procedures"],
+      "additionalProperties": false,
       "properties": {
-        "name": { "type": "string" },
+        "name": {
+          "type": "string",
+          "description": "The menu format name. 'STARTUP' has special semantics (auto-installed on library open; STARTUP/0 runs automatically)."
+        },
+        "description": { "type": "string" },
+        "formatVariables": {
+          "type": "array",
+          "description": "Format variables scoped to this menu format.",
+          "default": [],
+          "items": { "$ref": "#/$defs/VariableDecl" }
+        },
+        "procedures": {
+          "type": "array",
+          "description": "Numbered procedures sorted by number. 0 = title/init, 1-20 = menu items, 21+ = subprocedures.",
+          "default": [],
+          "items": { "$ref": "#/$defs/Procedure" }
+        }
+      }
+    },
+    "FileFormatField": {
+      "description": "A single typed field in an Omnis 7 file format (data dictionary entry).",
+      "type": "object",
+      "required": ["name", "omnisType"],
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Field name. Used in Omnis procedure code and as the default SQL column name."
+        },
+        "omnisType": { "$ref": "#/$defs/OmnisDataType" },
+        "description": { "type": "string" },
+        "sqlColumnName": {
+          "type": "string",
+          "description": "SQL column name override. Absent means the column name matches 'name'."
+        }
+      }
+    },
+    "FileFormat": {
+      "description": "An Omnis 7 file format object (data dictionary). Defines the typed fields used in SQL operations, window bindings, and searches. Maps to a SQL table or Omnis data file.",
+      "type": "object",
+      "required": ["name", "fields"],
+      "additionalProperties": false,
+      "properties": {
+        "name": { "type": "string", "description": "The file format name. Unique within the library." },
+        "description": { "type": "string" },
+        "sqlTableName": {
+          "type": "string",
+          "description": "The SQL table this file format maps to. Absent or null means memory-only."
+        },
+        "memoryOnly": {
+          "type": "boolean",
+          "default": false,
+          "description": "True if this is a memory-only file format (no persistent storage; used as structured temporary storage)."
+        },
         "fields": {
           "type": "array",
-          "default": [],
-          "items": { "$ref": "#/$defs/Field" }
-        },
-        "methods": {
-          "type": "array",
-          "default": [],
-          "items": { "$ref": "#/$defs/Method" }
+          "description": "Typed field definitions. Declaration order preserved.",
+          "items": { "$ref": "#/$defs/FileFormatField" },
+          "default": []
         }
       }
     },
-    "SqlParameter": {
+    "SearchFormat": {
+      "description": "A named search format object. Contains an ordered list of rows that together define a record selection condition. Rows may be comparisons (field + mode + value), calculations (CAL mode + expression), or logic connectors (AND/OR). Used via 'Set search name' or 'Prompt for search format' in procedure code.",
       "type": "object",
-      "required": ["index", "name"],
+      "required": ["name", "rows"],
       "additionalProperties": false,
       "properties": {
-        "index": {
-          "type": "integer",
-          "description": "0-based position in the SQL text"
+        "name": {
+          "type": "string",
+          "description": "Search format name as it appears in the Format Browser."
         },
-        "name": { "type": "string" },
-        "omnisType": { "$ref": "#/$defs/OmnisType" }
+        "rows": {
+          "type": "array",
+          "description": "Ordered list of search rows. Each row is a comparison, calculation, or AND/OR connector. Row order is significant.",
+          "items": { "$ref": "#/$defs/SearchRow" },
+          "default": []
+        }
       }
     },
-    "SqlDefinition": {
+    "SearchRow": {
+      "description": "A single row in a search format. field is the file format field name being compared (absent or empty for CAL, AND, OR rows). mode is the comparison operator or row type. value is the comparison string or calculation expression.",
       "type": "object",
-      "required": ["name", "sql"],
+      "required": ["mode"],
+      "additionalProperties": false,
+      "properties": {
+        "field": {
+          "type": "string",
+          "description": "The file format field name being tested. May be omitted for CAL, AND, and OR rows."
+        },
+        "mode": {
+          "type": "string",
+          "description": "Comparison operator or row type. Known values: '=' (Equal to), '<>' (Not equal), '<' (Less than), '>' (Greater than), '<=' (Less or equal), '>=' (Greater or equal), 'Begins' (Begins with), 'Contains', 'CAL' (Calculation), 'AND' (logical AND connector), 'OR' (logical OR connector). Stored as a free string to accommodate operator names as they appear in the Omnis editor."
+        },
+        "value": {
+          "type": "string",
+          "description": "The comparison value string, or the calculation expression for CAL rows. Square-bracket syntax ([FIELD]) is used when the value is evaluated as an expression rather than a literal. Absent for AND/OR connector rows."
+        }
+      }
+    },
+    "ReportFormat": {
+      "description": "An Omnis 7 report format object. Captured as a stub for round-trip fidelity. Code generation marks this as untranslatable and emits a NotImplementedException stub.",
+      "type": "object",
+      "required": ["name"],
       "additionalProperties": false,
       "properties": {
         "name": { "type": "string" },
-        "sql": { "type": "string" },
-        "parameters": {
+        "description": { "type": "string" },
+        "procedures": {
           "type": "array",
+          "description": "Numbered procedures within the report format, sorted by number.",
           "default": [],
-          "items": { "$ref": "#/$defs/SqlParameter" }
+          "items": { "$ref": "#/$defs/Procedure" }
         }
       }
     }

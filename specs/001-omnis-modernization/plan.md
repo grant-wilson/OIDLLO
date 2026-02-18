@@ -23,7 +23,7 @@ Build a system that converts legacy Omnis 7 libraries into modern target-platfor
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-- [x] **Schema-First**: `.omnisproj` JSON Schema Draft-07 defined before import/export implementation; `$defs/ControlType` enum is single source of truth
+- [x] **Schema-First**: `.omnisproj` JSON Schema Draft-07 defined before import/export implementation; `$defs/FieldType` enum is single source of truth for Omnis 7 field types
 - [x] **Round-Trip Fidelity**: Export → Import cycle is FR-005 and SC-004; method bodies stored as raw line arrays (no interpretation); `additionalProperties: false` on leaf types catches drift  
 - [x] **Source Control Friendly**: Deterministic JSON (alphabetical keys, ordered arrays, 2-space indent, LF); integer coordinates (no float drift); absent preferred over null
 - [x] **Omnis Language Preservation**: Grammar consumes raw Omnis source lines unchanged; IR layer preserves Omnis construct names; `UnknownConstruct` nodes prevent silent loss
