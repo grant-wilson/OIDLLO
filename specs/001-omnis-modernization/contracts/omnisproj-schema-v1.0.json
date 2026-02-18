@@ -1,0 +1,279 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://schemas.oidllo.com/omnisproj/v1.0/schema.json",
+  "title": "OmnisProj",
+  "description": "Schema for .omnisproj files — serialized Omnis 7 library projects",
+  "type": "object",
+  "required": ["$schema", "version", "name"],
+  "additionalProperties": true,
+  "properties": {
+    "$schema": {
+      "type": "string",
+      "format": "uri"
+    },
+    "version": {
+      "type": "string",
+      "description": "Document schema version. Increment minor for additive changes; bump URI major for breaking changes.",
+      "const": "1.0"
+    },
+    "name": {
+      "type": "string",
+      "description": "Omnis library name"
+    },
+    "omnisVersion": {
+      "type": "string",
+      "description": "Source Omnis Studio version string (informational)"
+    },
+    "windowClasses": {
+      "type": "array",
+      "default": [],
+      "items": { "$ref": "#/$defs/WindowClass" }
+    },
+    "menuClasses": {
+      "type": "array",
+      "default": [],
+      "items": { "$ref": "#/$defs/MenuClass" }
+    },
+    "taskClasses": {
+      "type": "array",
+      "default": [],
+      "items": { "$ref": "#/$defs/TaskClass" }
+    },
+    "remoteFormClasses": {
+      "type": "array",
+      "default": [],
+      "items": { "$ref": "#/$defs/RemoteFormClass" }
+    },
+    "globalVariables": {
+      "type": "array",
+      "default": [],
+      "items": { "$ref": "#/$defs/Variable" }
+    },
+    "sqlDefinitions": {
+      "type": "array",
+      "default": [],
+      "items": { "$ref": "#/$defs/SqlDefinition" }
+    }
+  },
+  "$defs": {
+    "ControlType": {
+      "type": "string",
+      "description": "Known Omnis 7 control types. Use 'Unknown' for unrecognized types; preserve original string in 'rawType'.",
+      "enum": [
+        "EntryField",
+        "TextArea",
+        "PushButton",
+        "CheckBox",
+        "RadioButton",
+        "ComboBox",
+        "DropList",
+        "ListBox",
+        "Grid",
+        "TabControl",
+        "StaticText",
+        "Picture",
+        "PagePanel",
+        "ScrollBar",
+        "Unknown"
+      ]
+    },
+    "OmnisType": {
+      "type": "string",
+      "description": "Omnis data type string (e.g. 'Character', 'Integer', 'Number', 'Boolean', 'Date', 'List')"
+    },
+    "Bounds": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "x": { "type": "integer" },
+        "y": { "type": "integer" },
+        "width": { "type": "integer" },
+        "height": { "type": "integer" }
+      }
+    },
+    "Variable": {
+      "type": "object",
+      "required": ["name", "omnisType"],
+      "additionalProperties": false,
+      "properties": {
+        "name": { "type": "string" },
+        "omnisType": { "$ref": "#/$defs/OmnisType" },
+        "defaultValue": { "type": "string" }
+      }
+    },
+    "Parameter": {
+      "type": "object",
+      "required": ["name", "omnisType"],
+      "additionalProperties": false,
+      "properties": {
+        "name": { "type": "string" },
+        "omnisType": { "$ref": "#/$defs/OmnisType" },
+        "defaultValue": { "type": "string" }
+      }
+    },
+    "Method": {
+      "type": "object",
+      "required": ["name", "body"],
+      "additionalProperties": false,
+      "properties": {
+        "name": { "type": "string" },
+        "parameters": {
+          "type": "array",
+          "default": [],
+          "items": { "$ref": "#/$defs/Parameter" }
+        },
+        "localVariables": {
+          "type": "array",
+          "default": [],
+          "items": { "$ref": "#/$defs/Variable" }
+        },
+        "body": {
+          "type": "array",
+          "description": "Ordered array of raw Omnis source line strings. May be empty. One element per line. Lines are joined with newline before parsing.",
+          "items": { "type": "string" }
+        }
+      }
+    },
+    "Field": {
+      "type": "object",
+      "required": ["name", "type"],
+      "additionalProperties": false,
+      "properties": {
+        "name": { "type": "string" },
+        "type": { "$ref": "#/$defs/ControlType" },
+        "rawType": {
+          "type": "string",
+          "description": "Present only when 'type' is 'Unknown'. Preserves the original Omnis type string for round-trip fidelity."
+        },
+        "x": { "type": "integer" },
+        "y": { "type": "integer" },
+        "width": { "type": "integer" },
+        "height": { "type": "integer" },
+        "label": { "type": "string" },
+        "dataName": { "type": "string" },
+        "methods": {
+          "type": "array",
+          "default": [],
+          "items": { "$ref": "#/$defs/Method" }
+        }
+      }
+    },
+    "WindowClass": {
+      "type": "object",
+      "required": ["name"],
+      "additionalProperties": false,
+      "properties": {
+        "name": { "type": "string" },
+        "title": { "type": "string" },
+        "x": { "type": "integer" },
+        "y": { "type": "integer" },
+        "width": { "type": "integer" },
+        "height": { "type": "integer" },
+        "modal": { "type": "boolean", "default": false },
+        "fields": {
+          "type": "array",
+          "default": [],
+          "items": { "$ref": "#/$defs/Field" }
+        },
+        "methods": {
+          "type": "array",
+          "default": [],
+          "items": { "$ref": "#/$defs/Method" }
+        }
+      }
+    },
+    "MenuItem": {
+      "type": "object",
+      "required": ["name"],
+      "additionalProperties": false,
+      "properties": {
+        "name": { "type": "string" },
+        "label": { "type": "string" },
+        "methodName": { "type": "string" },
+        "shortcut": { "type": "string" },
+        "items": {
+          "type": "array",
+          "default": [],
+          "items": { "$ref": "#/$defs/MenuItem" },
+          "description": "Sub-menu items (recursive)"
+        }
+      }
+    },
+    "MenuClass": {
+      "type": "object",
+      "required": ["name"],
+      "additionalProperties": false,
+      "properties": {
+        "name": { "type": "string" },
+        "items": {
+          "type": "array",
+          "default": [],
+          "items": { "$ref": "#/$defs/MenuItem" }
+        }
+      }
+    },
+    "TaskClass": {
+      "type": "object",
+      "required": ["name"],
+      "additionalProperties": true,
+      "properties": {
+        "name": { "type": "string" },
+        "methods": {
+          "type": "array",
+          "default": [],
+          "items": { "$ref": "#/$defs/Method" }
+        },
+        "localVariables": {
+          "type": "array",
+          "default": [],
+          "items": { "$ref": "#/$defs/Variable" }
+        }
+      }
+    },
+    "RemoteFormClass": {
+      "type": "object",
+      "required": ["name"],
+      "additionalProperties": true,
+      "properties": {
+        "name": { "type": "string" },
+        "fields": {
+          "type": "array",
+          "default": [],
+          "items": { "$ref": "#/$defs/Field" }
+        },
+        "methods": {
+          "type": "array",
+          "default": [],
+          "items": { "$ref": "#/$defs/Method" }
+        }
+      }
+    },
+    "SqlParameter": {
+      "type": "object",
+      "required": ["index", "name"],
+      "additionalProperties": false,
+      "properties": {
+        "index": {
+          "type": "integer",
+          "description": "0-based position in the SQL text"
+        },
+        "name": { "type": "string" },
+        "omnisType": { "$ref": "#/$defs/OmnisType" }
+      }
+    },
+    "SqlDefinition": {
+      "type": "object",
+      "required": ["name", "sql"],
+      "additionalProperties": false,
+      "properties": {
+        "name": { "type": "string" },
+        "sql": { "type": "string" },
+        "parameters": {
+          "type": "array",
+          "default": [],
+          "items": { "$ref": "#/$defs/SqlParameter" }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,137 @@
+# Research: Omnis 7 Modernization Platform
+
+**Branch**: `001-omnis-modernization` | **Date**: 2026-02-17
+**Purpose**: Resolve all NEEDS CLARIFICATION items from Technical Context before Phase 1 design.
+**Omnis Language Reference**: `docs/` — official Omnis 7 Developer's Guide and Reference (converted from PDF). This is the authoritative source of truth for all Omnis 7 language constructs, commands, functions, and attributes used in grammar and parser implementation.
+
+---
+
+## 1. ANTLR4 Grammar for Omnis 7
+
+### Decision: Combined grammar, Visitor pattern, DefaultErrorStrategy
+
+| Concern | Decision | Rationale |
+|---|---|---|
+| Grammar structure | Single combined `grammar Omnis7;` file | Omnis 7 is a uniform line-oriented language — no lexical modes needed. Single file avoids `import` complexity; grammars-v4 handles VBA/COBOL/Pascal at similar scale in single files. |
+| Traversal pattern | **Visitor** (not Listener) | Code generation requires returning synthesized values up the tree and controlling traversal order — the canonical Visitor use case. Generate with `-visitor -no-listener`. |
+| Error recovery | `DefaultErrorStrategy` (ANTLR4 default) | Performs single-token deletion/insertion, continues parsing, emits `ErrorNode` for recovery points. Always returns a partial tree. Do NOT use `BailErrorStrategy`. |
+| Custom error listener | `IAntlrErrorListener` registered after `RemoveErrorListeners()` | Captures structured `(line, column, message)` tuples without disrupting recovery. Never throw from inside the listener. |
+| C# NuGet package | `Antlr4.Runtime.Standard 4.13.1` | Official ANTLR package. Use `CharStreams.fromString()` (not deprecated `AntlrInputStream`). |
+| Input format | Join line array with `\n`, feed to `CharStreams.fromString()` | ANTLR normalizes line endings; 1-based line numbers from the parser map directly to the source array index. |
+| EOF handling | Last statement's trailing newline is optional in grammar | Prevents parse failures when method body lines lack trailing newline on final entry. |
+| File organization | Single `.g4` file, sectioned with comments | Sections: (1) program structure, (2) statements/control flow, (3) assignments, (4) SQL commands, (5) window commands, (6) procedure calls, (7) expressions, (8) lexer rules. |
+| Test framework | MSTest (`Microsoft.Testing.Platform` + `MSTest.TestFramework`), data-driven `[DataTestMethod]`/`[DataRow]` tests | One test class per construct group. `[TestInitialize]` helper builds lexer/parser. Grammar tests are isolated from visitor/emitter tests. |
+
+### Alternatives Considered
+- Separate lexer+parser grammars: rejected — no lexical modes needed, adds build complexity.
+- Listener pattern: rejected — requires manual stack management for scoping; Visitor returns values naturally.
+- `BailErrorStrategy`: rejected — throws on first error, no partial tree; use only in two-pass fast-fail scenarios.
+
+---
+
+## 2. `.omnisproj` JSON Schema Design
+
+### Decision: Separate typed arrays, `$defs` enum, strict leaf types, `JsonSchema.Net` validator
+
+| Concern | Decision | Rationale |
+|---|---|---|
+| Schema version location | Top-level `$schema` URI + `"version": "1.0"` string field | `$schema` enables auto-discovery; separate `version` string decouples document versioning from URI path. |
+| Forward compatibility | Non-`required` new fields with explicit `default` values; `additionalProperties: true` on container objects | Older readers tolerate unknown keys; newer readers apply defaults for missing fields. |
+| Breaking changes | Major URI bump (`/v2/`) required; never reuse version string | Enforces clean migration documentation. |
+| Control type enum | `$defs/ControlType` referenced at all usage sites | Single source of truth; surfaces correctly in generated docs and C# codegen from NJsonSchema. |
+| Class structure | Separate typed arrays: `windowClasses`, `menuClasses`, `taskClasses`, `remoteFormClasses` | Better validation error messages than `oneOf` discriminated union; clear diff structure; trivially extensible in v1.1. |
+| Required vs optional | Minimal `required` set (`name`, `type`, structural fields); explicit `default` for all optional fields | `methods[].body` is `required` but allows `[]`; null is never used for "empty" (absent or `[]` only). |
+| Leaf object strictness | `additionalProperties: false` on leaf types (`Parameter`, `LocalVariable`, `Field`) | Catches schema drift and typos early during development. |
+| C# validator | `JsonSchema.Net` (`Gregsdennis.JsonSchema.Net`) | Active maintenance, full Draft-07 support, good error output. Alternative: `NJsonSchema` if C# class generation from schema is desired. |
+| Key ordering | Alphabetical | Diff-stable, tool-independent. |
+| Array ordering | Alphabetical by `name` for classes/methods/controls; declaration order for body lines, parameters, SQL bindings | Named objects sort stably; ordered collections preserve semantic order. |
+| Numeric precision | Integer pixels or fixed-precision decimal string for coordinates | Prevents float drift across serialize/deserialize cycles. |
+| Null policy | Absent preferred over `null` for optional fields | Cleaner diffs; no null-handling branches in readers. |
+| Indentation | 2-space indent, LF line endings | Enforced via `.editorconfig`. |
+
+### Alternatives Considered
+- Discriminated union (`oneOf` with `type` discriminator): rejected — poor Draft-07 error messages, slow validation on large libraries.
+- `Newtonsoft.Json.Schema`: rejected — commercial license required for production volume.
+- Floating-point coordinates: rejected — `12.500000000001` drift breaks round-trip fidelity.
+
+---
+
+## 3. C# Code Generation Framework Architecture
+
+### Decision: Two-phase Visitor+Strategy, explicit IR, Roslyn SyntaxFactory, .NET 10, Spectre.Console.Cli
+
+| Concern | Decision | Rationale |
+|---|---|---|
+| Emitter pattern | Two-phase: ANTLR4 Visitor (ANTLR4 parse tree → IR), then Strategy (`ITargetEmitter` — IR → target code) | Decouples traversal from output; emitters consume clean IR, not raw ANTLR4 nodes; adding a new target is just `ITargetEmitter` implementation. |
+| Abstract constructs | Explicit platform-neutral semantic IR (`OmnisWindow`, `OmnisMethod`, `UnknownConstruct`, etc.) | IR is ANTLR4-agnostic, serializable, independently unit-testable. `UnknownConstruct` nodes are the natural source for both the translation report and `NotImplementedException` stubs. |
+| WinForms code generation | Roslyn `SyntaxFactory` (`Microsoft.CodeAnalysis.CSharp`) | Guarantees syntactically valid output; `NormalizeWhitespace()` for formatting; industry standard for programmatic C# generation. T4 and StringBuilder rejected for dynamic structures. |
+| .NET version | **.NET 10 LTS** (released Nov 2025, supported ~Nov 2028) | Current LTS release; WinForms on .NET 10 is mature; C# 14 features useful for IR model. Fallback: .NET 8 LTS if organizational constraint. |
+| CLI framework | **Spectre.Console.Cli** | Rich table/progress output for translation reports; attribute-based command routing; appropriate for a developer-facing tool. `System.CommandLine` is conservative alternative if minimal deps preferred. |
+
+### Project Layout
+
+| Project | Dependencies | Purpose |
+|---|---|---|
+| `Core.Models` | None | Omnis semantic IR types (`OmnisWindow`, `OmnisMethod`, `OmnisField`, `UnknownConstruct`, etc.) |
+| `Core.Grammar` | `Antlr4.Runtime.Standard` | ANTLR4 grammar + generated lexer/parser; referenceable assembly |
+| `Core.Parser` | `Core.Models`, `Core.Grammar` | Walks ANTLR4 parse tree → IR; owns `TranslationReport` builder |
+| `Core.CodeGen` | `Core.Models` | `ITargetEmitter` interface, emitter registry, traversal engine, `TranslationReport` |
+| `Targets.WinForms` | `Core.CodeGen`, `Core.Models`, Roslyn | Implements `ITargetEmitter`; emits C# WinForms solution via `SyntaxFactory` |
+| `Runtime.Core` | `System.Data` | `GlobalVariableStore`, `IWindowManager`, `IQueryRunner`, `RowList`, `TranslationStubException` |
+| `Runtime.WinForms` | `Runtime.Core`, `System.Windows.Forms` | `OmnisFormBase`, `WinFormsWindowManager`, `WinFormsMenuBuilder`, `WinFormsQueryRunner` |
+| `CLI` | `Core.CodeGen`, `Targets.WinForms`, `Core.Parser`, `Spectre.Console.Cli` | `dotnet tool` entry point |
+| `Tests.*` | Respective project + MSTest | Grammar, parser, codegen, emitter tests |
+
+### Alternatives Considered
+- Visitor-per-target (emitter re-implements traversal): rejected — duplicates traversal logic in every target.
+- Pipeline/middleware: rejected — poorly suited to tree-shaped data.
+- Direct `ParseTree` → emitter (no IR): rejected — hard-couples every emitter to ANTLR4 grammar.
+- T4 templates: rejected — poor maintainability for dynamically-structured output.
+- `Cocona` CLI: rejected — convention-magic unsuitable for a non-trivial command surface.
+
+---
+
+## 4. WinForms Runtime Architecture
+
+### Decision: Static singleton global store, constructor parameter injection, dictionary-backed field access, `IQueryRunner` over `System.Data`
+
+| Concern | Decision | Rationale |
+|---|---|---|
+| Global variable store | Static singleton `GlobalVariableStore` in `Runtime.Core`; `Dictionary<string, object?>` backing; typed helpers (`GetString`, `GetInt`, etc.) | Matches Omnis app-lifetime single-instance semantics exactly; no DI overhead; thread-safety via `lock` sufficient for WinForms single UI thread. |
+| Form parameter passing | Constructor injection: `new MyForm(IReadOnlyDictionary<string, object?> parameters)` | Parameters available before any Form logic runs (matches Omnis "pass at open time"); sealed against external mutation; generation-time verifiable. |
+| Named field value access | `OmnisFormBase.SetFieldValue(string, object?)` / `GetFieldValue(string)` backed by `Dictionary<string, Control>` | Reflection-free; control resolved by name → property accessed by control type; generated typed accessors as optional syntactic sugar only. |
+| Abstract SQL interface | `IQueryRunner` in `Runtime.Core` with `ExecuteReader`, `ExecuteNonQuery`, `ExecuteScalar` methods; `WinFormsQueryRunner` implements via `IDbConnection`/`IDbCommand` | `System.Data` is the universal .NET provider abstraction; `IQueryRunner` narrows the surface to Omnis-relevant operations; mockable in unit tests. |
+| Result set (row list) | `RowList` in `Runtime.Core`: eagerly materialized `IReadOnlyList<IReadOnlyDictionary<string, object?>>` | Omnis row lists are fully in-memory; eager materialization closes the `IDataReader` promptly; no WinForms dependency; `foreach` maps directly to Omnis `Loop` constructs. |
+| Core/Adapter boundary | Core: interfaces + data types only. Adapter: `System.Windows.Forms` references, `OmnisFormBase`, concrete manager implementations. | Enforces FR-024 (new runtime = implement interface only, no core changes); zero WinForms imports in `Runtime.Core`. |
+
+### Alternatives Considered
+- DI container for global store: rejected — Omnis globals have no concept of scope registration.
+- Property bag (post-Show property setting): rejected — splits construction from initialization, allows unsynchronized state.
+- Runtime reflection for field access: rejected — fragile, unverifiable at generation time.
+- Dapper / EF Core: rejected — impose conventions conflicting with Omnis dynamic string-keyed SQL model.
+- Lazy `IDataReader` for `RowList`: rejected — requires open connection; conflicts with Omnis "fetch once, act later" semantics.
+
+---
+
+## 5. Summary Decision Index
+
+| Area | Key Decision |
+|---|---|
+| Source language | Omnis 7 (legacy); language reference: `docs/` |
+| Grammar type | Combined ANTLR4 grammar, Visitor pattern |
+| Grammar error handling | `DefaultErrorStrategy` + custom `IAntlrErrorListener` |
+| ANTLR4 C# package | `Antlr4.Runtime.Standard 4.13.1` |
+| Schema structure | Separate typed arrays; `$defs/ControlType` enum; strict leaf types |
+| Schema validation | `JsonSchema.Net` |
+| JSON determinism | Alphabetical keys; ordered arrays; 2-space LF; no floats; absent not null |
+| IR layer | Explicit semantic IR in `Core.Models`; `UnknownConstruct` for untranslatables |
+| Emitter pattern | `ITargetEmitter` Strategy interface driven by framework traversal |
+| WinForms code gen | Roslyn `SyntaxFactory` |
+| .NET version | .NET 10 LTS |
+| CLI framework | Spectre.Console.Cli |
+| Global variables | Static singleton `GlobalVariableStore` in `Runtime.Core` |
+| Form parameters | Constructor injection via `IReadOnlyDictionary<string, object?>` |
+| Field access | `OmnisFormBase` dictionary-backed `SetFieldValue`/`GetFieldValue` |
+| SQL abstraction | `IQueryRunner` in core wrapping `System.Data` primitives |
+| Result sets | Eagerly materialized `RowList` in `Runtime.Core` |
+| Untranslatable constructs | `NotImplementedException` stub + translation warning (1:1 per construct) |
