@@ -14,20 +14,20 @@
 
 **Purpose**: Create the multi-project C# solution structure and Omnis program scaffolding. No code logic yet — just skeletons that compile.
 
-- [ ] T001 Create C# solution file `src/OIDLLOTooling.sln` with all 8 project references
-- [ ] T002 [P] Create `src/Core.Models/Core.Models.csproj` targeting `net10.0` with no external dependencies
-- [ ] T003 [P] Create `src/Core.Grammar/Core.Grammar.csproj` targeting `net10.0`; add `Antlr4.Runtime.Standard 4.13.1` NuGet reference
-- [ ] T004 [P] Create `src/Core.Parser/Core.Parser.csproj` targeting `net10.0`; add project reference to `Core.Models` and `Core.Grammar`
-- [ ] T005 [P] Create `src/Core.CodeGen/Core.CodeGen.csproj` targeting `net10.0`; add project reference to `Core.Models`
-- [ ] T006 [P] Create `src/Targets.WinForms/Targets.WinForms.csproj` targeting `net10.0-windows`; add project references to `Core.CodeGen` and `Core.Models`; add `Microsoft.CodeAnalysis.CSharp` NuGet reference
-- [ ] T007 [P] Create `src/Runtime.Core/Runtime.Core.csproj` targeting `net10.0`; no WinForms references; `System.Data` available via BCL
-- [ ] T008 [P] Create `src/Runtime.WinForms/Runtime.WinForms.csproj` targeting `net10.0-windows`; add project reference to `Runtime.Core`; add `System.Windows.Forms` reference
-- [ ] T009 [P] Create `src/CLI/CLI.csproj` targeting `net10.0`; add project references to `Core.Parser`, `Core.CodeGen`, `Targets.WinForms`; add `Spectre.Console.Cli` NuGet reference; configure as `dotnet tool`
-- [ ] T010 [P] Create MSTest test projects: `tests/Core.Grammar.Tests/`, `tests/Core.Parser.Tests/`, `tests/Core.CodeGen.Tests/`, `tests/Targets.WinForms.Tests/` — each targeting `net10.0`, referencing `Microsoft.Testing.Platform` and `MSTest.TestFramework`, added to solution
-- [ ] T011 [P] Create `omnis/import/` and `omnis/export/` directory scaffolding with placeholder `README.md` files
-- [ ] T012 [P] Create `demo/OmnisDemo/` and `demo/OmnisDemo.Generated/` directories; add `demo/OmnisDemo.Generated/` to `.gitignore`
-- [ ] T013 [P] Create `.editorconfig` at repo root enforcing: `indent_size = 2`, `end_of_line = lf`, `charset = utf-8` for `.json`; standard C# settings for `.cs`
-- [ ] T014 Add `contracts/omnisproj-schema-v1.0.json` (already exists in `specs/`) as a linked build item in `Core.Parser.csproj` so it is copied to output; verify it builds
+- [X] T001 Create C# solution file `src/OIDLLOTooling.sln` with all 8 project references
+- [X] T002 [P] Create `src/Core.Models/Core.Models.csproj` targeting `net10.0` with no external dependencies
+- [X] T003 [P] Create `src/Core.Grammar/Core.Grammar.csproj` targeting `net10.0`; add `Antlr4.Runtime.Standard 4.13.1` NuGet reference
+- [X] T004 [P] Create `src/Core.Parser/Core.Parser.csproj` targeting `net10.0`; add project reference to `Core.Models` and `Core.Grammar`
+- [X] T005 [P] Create `src/Core.CodeGen/Core.CodeGen.csproj` targeting `net10.0`; add project reference to `Core.Models`
+- [X] T006 [P] Create `src/Targets.WinForms/Targets.WinForms.csproj` targeting `net10.0-windows`; add project references to `Core.CodeGen` and `Core.Models`; add `Microsoft.CodeAnalysis.CSharp` NuGet reference
+- [X] T007 [P] Create `src/Runtime.Core/Runtime.Core.csproj` targeting `net10.0`; no WinForms references; `System.Data` available via BCL
+- [X] T008 [P] Create `src/Runtime.WinForms/Runtime.WinForms.csproj` targeting `net10.0-windows`; add project reference to `Runtime.Core`; add `System.Windows.Forms` reference
+- [X] T009 [P] Create `src/CLI/CLI.csproj` targeting `net10.0`; add project references to `Core.Parser`, `Core.CodeGen`, `Targets.WinForms`; add `Spectre.Console.Cli` NuGet reference; configure as `dotnet tool`
+- [X] T010 [P] Create MSTest test projects: `tests/Core.Grammar.Tests/`, `tests/Core.Parser.Tests/`, `tests/Core.CodeGen.Tests/`, `tests/Targets.WinForms.Tests/` — each targeting `net10.0`, referencing `Microsoft.Testing.Platform` and `MSTest.TestFramework`, added to solution
+- [X] T011 [P] Create `omnis/import/` and `omnis/export/` directory scaffolding with placeholder `README.md` files
+- [X] T012 [P] Create `demo/OmnisDemo/` and `demo/OmnisDemo.Generated/` directories; add `demo/OmnisDemo.Generated/` to `.gitignore`
+- [X] T013 [P] Create `.editorconfig` at repo root enforcing: `indent_size = 2`, `end_of_line = lf`, `charset = utf-8` for `.json`; standard C# settings for `.cs`
+- [X] T014 Add `contracts/omnisproj-schema-v1.0.json` (already exists in `specs/`) as a linked build item in `Core.Parser.csproj` so it is copied to output; verify it builds
 
 **Checkpoint**: `cd src ; dotnet build OIDLLOTooling.sln` produces zero errors (empty projects compile).
 
@@ -41,47 +41,47 @@
 
 ### 2a — JSON Schema & Contracts
 
-- [ ] T015 [P] Copy `specs/001-omnis-modernization/contracts/omnisproj-schema-v1.0.json` to `contracts/omnisproj-schema-v1.0.json` at repo root; wire into `Core.Parser` as embedded resource
-- [ ] T016 [P] Add `JsonSchema.Net` NuGet reference to `Core.Parser.csproj`; create `src/Core.Parser/OmnisProjValidator.cs` with `Validate(string jsonPath) -> ValidationResult` using the embedded schema
-- [ ] T017 [P] Add `JsonSchema.Net` NuGet reference to `CLI.csproj`; surface validation errors in the `validate` command
+- [X] T015 [P] Copy `specs/001-omnis-modernization/contracts/omnisproj-schema-v1.0.json` to `contracts/omnisproj-schema-v1.0.json` at repo root; wire into `Core.Parser` as embedded resource
+- [X] T016 [P] Add `JsonSchema.Net` NuGet reference to `Core.Parser.csproj`; create `src/Core.Parser/OmnisProjValidator.cs` with `Validate(string jsonPath) -> ValidationResult` using the embedded schema
+- [X] T017 [P] Add `JsonSchema.Net` NuGet reference to `CLI.csproj`; surface validation errors in the `validate` command
 
 ### 2b — Core.Models IR Types
 
-- [ ] T018 Create `src/Core.Models/OmnisFieldType.cs` — `enum OmnisFieldType` with 14 values matching schema `$defs/FieldType` (`Entry`, `Display`, `CheckBox`, `RadioButton`, `Pushbutton`, `ButtonArea`, `List`, `Picture`, `PopupMenu`, `DropdownList`, `PopupList`, `ComboBox`, `Table`, `ExternalArea`) plus `Unknown`
-- [ ] T019 [P] Create `src/Core.Models/OmnisBounds.cs` — `record OmnisBounds(int X, int Y, int Width, int Height)`
-- [ ] T020 [P] Create `src/Core.Models/OmnisVariable.cs` — `record OmnisVariable` with `Name`, `OmnisType`, `DefaultValue?`, `VariableScope` enum (`Library`, `Format`, `Local`, `Parameter`)
-- [ ] T021 Create `src/Core.Models/OmnisField.cs` — `record OmnisField` with `Number` (int 1–500), `Name?`, `FieldType` (OmnisFieldType), `RawType?`, `Bounds?`, `Label?`, `MenuName?` (depends on T018, T019)
-- [ ] T021b [P] Create `src/Core.Models/OmnisBackgroundObject.cs` — `enum BackgroundObjectType` (`Text`, `Rectangle`, `RoundedRectangle`, `Circle`, `Line`, `Unknown`) + `record OmnisBackgroundObject` with `Type`, `Text?`, `Bounds?`
-- [ ] T022 Create `src/Core.Models/ParseError.cs` — `record ParseError(int Line, int Column, string Message)`
-- [ ] T023 Create `src/Core.Models/OmnisProcedure.cs` — `record OmnisProcedure` with `Number` (int 0–500), `Label` (string), `SourceLines` (IReadOnlyList<string>; includes Parameter/Local variable/Format variable declaration commands verbatim), `ParseTree?`, `ParseErrors` (depends on T022)
-- [ ] T024 Create `src/Core.Models/OmnisWindow.cs` — `record OmnisWindow` with `Name`, `Title`, `Bounds?`, `IsModal`, `IsPalette`, `FormatVariables` (IReadOnlyList<OmnisVariable> scope=Format), `Fields`, `BackgroundObjects`, `Procedures` (depends on T021, T021b, T023)
-- [ ] T024b [P] Create `src/Core.Models/OmnisMenuItem.cs` — `record OmnisMenuItem` with `Number` (int 1–20), `Label` (string), `IsDivider` (bool), `Procedure` (OmnisProcedure) — derived view of menu procedures 1–20
-- [ ] T024c Create `src/Core.Models/OmnisMenu.cs` — `record OmnisMenu` with `Name`, `IsStartup` (bool), `FormatVariables`, `Procedures` (full list), `MenuItems` (derived IReadOnlyList<OmnisMenuItem>; depends on T024b, T023)
-- [ ] T025 [P] Create `src/Core.Models/OmnisFileFormatField.cs` — `record OmnisFileFormatField` with `Name`, `OmnisType`, `SqlColumnName` (defaults to Name)
-- [ ] T026 [P] Create `src/Core.Models/OmnisFileFormat.cs` — `record OmnisFileFormat` with `Name`, `SqlTableName?`, `IsMemoryOnly`, `Fields` (IReadOnlyList<OmnisFileFormatField>; depends on T025)
-- [ ] T027 [P] Create `src/Core.Models/OmnisReport.cs` — `record OmnisReport` with `Name`, `Procedures` (raw source preserved; untranslatable)
-- [ ] T027b [P] Create `src/Core.Models/OmnisSearchFormat.cs` — `record OmnisSearchRow(string? Field, string Mode, string? Value)` + `record OmnisSearchFormat(string Name, IReadOnlyList<OmnisSearchRow> Rows)` — named record filter; no procedures
-- [ ] T028 Create `src/Core.Models/OmnisLibrary.cs` — `record OmnisLibrary` with `Name`, `Version`, `Windows`, `Menus`, `FileFormats`, `Reports`, `SearchFormats`, `LibraryVariables` (IReadOnlyList<OmnisVariable> scope=Library; depends on T024, T024c, T026, T027, T027b)
+- [X] T018 Create `src/Core.Models/OmnisFieldType.cs` — `enum OmnisFieldType` with 14 values matching schema `$defs/FieldType` (`Entry`, `Display`, `CheckBox`, `RadioButton`, `Pushbutton`, `ButtonArea`, `List`, `Picture`, `PopupMenu`, `DropdownList`, `PopupList`, `ComboBox`, `Table`, `ExternalArea`) plus `Unknown`
+- [X] T019 [P] Create `src/Core.Models/OmnisBounds.cs` — `record OmnisBounds(int X, int Y, int Width, int Height)`
+- [X] T020 [P] Create `src/Core.Models/OmnisVariable.cs` — `record OmnisVariable` with `Name`, `OmnisType`, `DefaultValue?`, `VariableScope` enum (`Library`, `Format`, `Local`, `Parameter`)
+- [X] T021 Create `src/Core.Models/OmnisField.cs` — `record OmnisField` with `Number` (int 1–500), `Name?`, `FieldType` (OmnisFieldType), `RawType?`, `Bounds?`, `Label?`, `MenuName?` (depends on T018, T019)
+- [X] T021b [P] Create `src/Core.Models/OmnisBackgroundObject.cs` — `enum BackgroundObjectType` (`Text`, `Rectangle`, `RoundedRectangle`, `Circle`, `Line`, `Unknown`) + `record OmnisBackgroundObject` with `Type`, `Text?`, `Bounds?`
+- [X] T022 Create `src/Core.Models/ParseError.cs` — `record ParseError(int Line, int Column, string Message)`
+- [X] T023 Create `src/Core.Models/OmnisProcedure.cs` — `record OmnisProcedure` with `Number` (int 0–500), `Label` (string), `SourceLines` (IReadOnlyList<string>; includes Parameter/Local variable/Format variable declaration commands verbatim), `ParseTree?`, `ParseErrors` (depends on T022)
+- [X] T024 Create `src/Core.Models/OmnisWindow.cs` — `record OmnisWindow` with `Name`, `Title`, `Bounds?`, `IsModal`, `IsPalette`, `FormatVariables` (IReadOnlyList<OmnisVariable> scope=Format), `Fields`, `BackgroundObjects`, `Procedures` (depends on T021, T021b, T023)
+- [X] T024b [P] Create `src/Core.Models/OmnisMenuItem.cs` — `record OmnisMenuItem` with `Number` (int 1–20), `Label` (string), `IsDivider` (bool), `Procedure` (OmnisProcedure) — derived view of menu procedures 1–20
+- [X] T024c Create `src/Core.Models/OmnisMenu.cs` — `record OmnisMenu` with `Name`, `IsStartup` (bool), `FormatVariables`, `Procedures` (full list), `MenuItems` (derived IReadOnlyList<OmnisMenuItem>; depends on T024b, T023)
+- [X] T025 [P] Create `src/Core.Models/OmnisFileFormatField.cs` — `record OmnisFileFormatField` with `Name`, `OmnisType`, `SqlColumnName` (defaults to Name)
+- [X] T026 [P] Create `src/Core.Models/OmnisFileFormat.cs` — `record OmnisFileFormat` with `Name`, `SqlTableName?`, `IsMemoryOnly`, `Fields` (IReadOnlyList<OmnisFileFormatField>; depends on T025)
+- [X] T027 [P] Create `src/Core.Models/OmnisReport.cs` — `record OmnisReport` with `Name`, `Procedures` (raw source preserved; untranslatable)
+- [X] T027b [P] Create `src/Core.Models/OmnisSearchFormat.cs` — `record OmnisSearchRow(string? Field, string Mode, string? Value)` + `record OmnisSearchFormat(string Name, IReadOnlyList<OmnisSearchRow> Rows)` — named record filter; no procedures
+- [X] T028 Create `src/Core.Models/OmnisLibrary.cs` — `record OmnisLibrary` with `Name`, `Version`, `Windows`, `Menus`, `FileFormats`, `Reports`, `SearchFormats`, `LibraryVariables` (IReadOnlyList<OmnisVariable> scope=Library; depends on T024, T024c, T026, T027, T027b)
 
 ### 2c — Translation Report Types
 
-- [ ] T029 [P] Create `src/Core.Models/WarningSeverity.cs` — `enum WarningSeverity { Warning, Error }`
-- [ ] T030 [P] Create `src/Core.Models/TranslationWarning.cs` — `record TranslationWarning` with `Severity`, `SourcePath`, `OmnisConstruct`, `Message`
-- [ ] T031 [P] Create `src/Core.Models/TranslationReport.cs` — `record TranslationReport` with `Warnings`, `TotalConstructs`, `UntranslatableCount`; factory method `TranslationReport.Empty`
-- [ ] T032 [P] Create `src/Core.Models/UnknownConstruct.cs` — `record UnknownConstruct` with `SourcePath`, `OmnisConstruct` text; used as IR node for untranslatable items
+- [X] T029 [P] Create `src/Core.Models/WarningSeverity.cs` — `enum WarningSeverity { Warning, Error }`
+- [X] T030 [P] Create `src/Core.Models/TranslationWarning.cs` — `record TranslationWarning` with `Severity`, `SourcePath`, `OmnisConstruct`, `Message`
+- [X] T031 [P] Create `src/Core.Models/TranslationReport.cs` — `record TranslationReport` with `Warnings`, `TotalConstructs`, `UntranslatableCount`; factory method `TranslationReport.Empty`
+- [X] T032 [P] Create `src/Core.Models/UnknownConstruct.cs` — `record UnknownConstruct` with `SourcePath`, `OmnisConstruct` text; used as IR node for untranslatable items
 
 ### 2d — Core CodeGen Interface (ITargetEmitter)
 
-- [ ] T033 Create `src/Core.CodeGen/ITargetEmitter.cs` — platform-neutral interface; methods: `EmitLibraryStart(OmnisLibrary)`, `EmitLibraryEnd()`, `EmitWindow(OmnisWindow)`, `EmitField(OmnisField)`, `EmitProcedure(OmnisProcedure, string ownerName)`, `EmitMenu(OmnisMenu)`, `EmitFileFormat(OmnisFileFormat)`, `EmitSearchFormat(OmnisSearchFormat)`, `EmitReport(OmnisReport)`, `EmitUnknownConstruct(UnknownConstruct)`, `EmitLibraryVariable(OmnisVariable)`, `FinalizeOutput(string outputDirectory)`
-- [ ] T034 Create `src/Core.CodeGen/TranslationReportBuilder.cs` — mutable builder accumulating `TranslationWarning` entries; `Build() -> TranslationReport`
-- [ ] T035 Create `src/Core.CodeGen/OmnisLibraryTraversal.cs` — deterministic traversal engine that walks `OmnisLibrary` in defined order (libraryVariables → menus[procedures] → windows[fields → backgroundObjects → procedures] → fileFormats → searchFormats → reports) and dispatches to a registered `ITargetEmitter`; accepts `TranslationReportBuilder`
+- [X] T033 Create `src/Core.CodeGen/ITargetEmitter.cs` — platform-neutral interface; methods: `EmitLibraryStart(OmnisLibrary)`, `EmitLibraryEnd()`, `EmitWindow(OmnisWindow)`, `EmitField(OmnisField)`, `EmitProcedure(OmnisProcedure, string ownerName)`, `EmitMenu(OmnisMenu)`, `EmitFileFormat(OmnisFileFormat)`, `EmitSearchFormat(OmnisSearchFormat)`, `EmitReport(OmnisReport)`, `EmitUnknownConstruct(UnknownConstruct)`, `EmitLibraryVariable(OmnisVariable)`, `FinalizeOutput(string outputDirectory)`
+- [X] T034 Create `src/Core.CodeGen/TranslationReportBuilder.cs` — mutable builder accumulating `TranslationWarning` entries; `Build() -> TranslationReport`
+- [X] T035 Create `src/Core.CodeGen/OmnisLibraryTraversal.cs` — deterministic traversal engine that walks `OmnisLibrary` in defined order (libraryVariables → menus[procedures] → windows[fields → backgroundObjects → procedures] → fileFormats → searchFormats → reports) and dispatches to a registered `ITargetEmitter`; accepts `TranslationReportBuilder`
 
 ### 2e — Runtime.Core Types
 
-- [ ] T036 [P] Create `src/Runtime.Core/IQueryRunner.cs` — interface with `ExecuteReader`, `ExecuteNonQuery`, `ExecuteScalar<T>` methods accepting SQL string + `IDictionary<string, object?>` parameters
-- [ ] T037 [P] Create `src/Runtime.Core/RowList.cs` — `RowList` type; `Row` as `IReadOnlyDictionary<string, object?>`; `RowList.Empty` sentinel; `static RowList FromReader(IDataReader reader)` factory
-- [ ] T038 [P] Create `src/Runtime.Core/LibraryVariableStore.cs` — singleton (`Instance`), `Dictionary<string, object?>` backing, `lock`-protected; `Set`, `Get<T>`, `TryGet<T>` API; `Reset()` for testing
-- [ ] T038b [P] Create `src/Runtime.Core/FormatVariableStore.cs` — per-form/menu instance (not singleton); same API as `LibraryVariableStore`; owned and cleared by `OmnisFormBase`/`OmnisMenuBase`
+- [X] T036 [P] Create `src/Runtime.Core/IQueryRunner.cs` — interface with `ExecuteReader`, `ExecuteNonQuery`, `ExecuteScalar<T>` methods accepting SQL string + `IDictionary<string, object?>` parameters
+- [X] T037 [P] Create `src/Runtime.Core/RowList.cs` — `RowList` type; `Row` as `IReadOnlyDictionary<string, object?>`; `RowList.Empty` sentinel; `static RowList FromReader(IDataReader reader)` factory
+- [X] T038 [P] Create `src/Runtime.Core/LibraryVariableStore.cs` — singleton (`Instance`), `Dictionary<string, object?>` backing, `lock`-protected; `Set`, `Get<T>`, `TryGet<T>` API; `Reset()` for testing
+- [X] T038b [P] Create `src/Runtime.Core/FormatVariableStore.cs` — per-form/menu instance (not singleton); same API as `LibraryVariableStore`; owned and cleared by `OmnisFormBase`/`OmnisMenuBase`
 
 **Checkpoint**: `dotnet build OIDLLOTooling.sln` passes. All IR types and interfaces exist. No user-story logic yet.
 
@@ -93,21 +93,21 @@
 
 **Independent Test**: Hand-author `omnis/export/export-program.omnisproj` (minimal skeleton), import it via the Omnis import program, and verify the resulting Omnis library loads in Omnis Studio without errors.
 
-- [ ] T039 [P] [US1] Design the Omnis 7 import program architecture — document the Omnis commands and data structures available for programmatic library construction in `omnis/import/DESIGN.md` (reference `docs/dev/Omnis Programming - Commands/` and `docs/dev/Library Tools/`)
-- [ ] T040 [US1] Create `omnis/import/import-program.omnisproj` — hand-authored bootstrap `.omnisproj` representing the Omnis import program itself; structure matches schema v1.0; must be a valid, minimal but complete Omnis 7 library
-- [ ] T041 [US1] Implement JSON parsing in the Omnis import program: read top-level `version`, `name`, `windowFormats`, `menuFormats`, `fileFormats`, `reportFormats`, `searchFormats`, `libraryVariables` fields from the `.omnisproj` file
-- [ ] T042 [US1] Implement window construction: for each entry in `windowClasses`, create an Omnis window with matching name, title, position, and size
-- [ ] T043 [US1] Implement field/control construction: for each field in a window's `fields` array, create the corresponding Omnis control using `type` value; log a warning for `Unknown` type values
-- [ ] T044 [US1] Implement procedure construction: for each procedure in a window's or menu's `procedures` array, create the Omnis procedure using the canonical `number` and `label`; populate its body lines from the `body` string array (includes `Parameter`/`Local variable`/`Format variable` declarations verbatim)
-- [ ] T044b [US1] Implement format variable construction: for each entry in a window or menu's `formatVariables`, declare the format variable with correct Omnis type
-- [ ] T045 [US1] Implement library variable construction: for each entry in `libraryVariables`, declare the library variable with the correct Omnis type
-- [ ] T046 [US1] Implement menu construction: for each entry in `menuFormats`, create the Omnis menu with the given `name` and all procedures (items 1–20 become menu items; blank label = divider)
-- [ ] T046b [US1] Implement file format construction: for each entry in `fileFormats`, create the Omnis file format object with its typed fields, SQL table name, and memory-only flag
-- [ ] T046c [US1] Implement report format construction: for each entry in `reportFormats`, create the Omnis report format with preserved procedures (stub; no translation attempted)
-- [ ] T046d [US1] Implement search format construction: for each entry in `searchFormats`, create the Omnis search format with its ordered rows (field + mode + value)
-- [ ] T048 [US1] Implement schema version check: read the `version` field at load time; if version is not `"1.0"`, report a descriptive mismatch error and abort without creating a partial library
-- [ ] T049 [US1] Implement error handling: if JSON is malformed or required fields are missing, report a descriptive error to the user and leave Omnis library state clean (no partial construction)
-- [ ] T050 [US1] Hand-author `omnis/export/export-program.omnisproj` — skeleton of the export program as a `.omnisproj` file; sufficient windows, methods, and globals to be importable and runnable in Omnis Studio
+- [X] T039 [P] [US1] Design the Omnis 7 import program architecture — document the Omnis commands and data structures available for programmatic library construction in `omnis/import/DESIGN.md` (reference `docs/dev/Omnis Programming - Commands/` and `docs/dev/Library Tools/`)
+- [X] T040 [US1] Create `omnis/import/import-program.omnisproj` — hand-authored bootstrap `.omnisproj` representing the Omnis import program itself; structure matches schema v1.0; must be a valid, minimal but complete Omnis 7 library
+- [X] T041 [US1] Implement JSON parsing in the Omnis import program: read top-level `version`, `name`, `windowFormats`, `menuFormats`, `fileFormats`, `reportFormats`, `searchFormats`, `libraryVariables` fields from the `.omnisproj` file
+- [X] T042 [US1] Implement window construction: for each entry in `windowClasses`, create an Omnis window with matching name, title, position, and size
+- [X] T043 [US1] Implement field/control construction: for each field in a window's `fields` array, create the corresponding Omnis control using `type` value; log a warning for `Unknown` type values
+- [X] T044 [US1] Implement procedure construction: for each procedure in a window's or menu's `procedures` array, create the Omnis procedure using the canonical `number` and `label`; populate its body lines from the `body` string array (includes `Parameter`/`Local variable`/`Format variable` declarations verbatim)
+- [X] T044b [US1] Implement format variable construction: for each entry in a window or menu's `formatVariables`, declare the format variable with correct Omnis type
+- [X] T045 [US1] Implement library variable construction: for each entry in `libraryVariables`, declare the library variable with the correct Omnis type
+- [X] T046 [US1] Implement menu construction: for each entry in `menuFormats`, create the Omnis menu with the given `name` and all procedures (items 1–20 become menu items; blank label = divider)
+- [X] T046b [US1] Implement file format construction: for each entry in `fileFormats`, create the Omnis file format object with its typed fields, SQL table name, and memory-only flag
+- [X] T046c [US1] Implement report format construction: for each entry in `reportFormats`, create the Omnis report format with preserved procedures (stub; no translation attempted)
+- [X] T046d [US1] Implement search format construction: for each entry in `searchFormats`, create the Omnis search format with its ordered rows (field + mode + value)
+- [X] T048 [US1] Implement schema version check: read the `version` field at load time; if version is not `"1.0"`, report a descriptive mismatch error and abort without creating a partial library
+- [X] T049 [US1] Implement error handling: if JSON is malformed or required fields are missing, report a descriptive error to the user and leave Omnis library state clean (no partial construction)
+- [X] T050 [US1] Hand-author `omnis/export/export-program.omnisproj` — skeleton of the export program as a `.omnisproj` file; sufficient windows, methods, and globals to be importable and runnable in Omnis Studio
 
 **Checkpoint**: Import `omnis/export/export-program.omnisproj` via the import program in Omnis Studio. The resulting library appears in the Library Manager and opens without errors.
 

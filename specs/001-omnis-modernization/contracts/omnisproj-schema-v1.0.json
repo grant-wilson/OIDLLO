@@ -154,7 +154,11 @@
         },
         "name": {
           "type": "string",
-          "description": "The field name. Often the name of the bound file format field; also used as the name referenced in procedure code via #EF/#EN."
+          "description": "Object Name: the UI object identifier (used in dot-notation as $objs.[name]). Cannot be used as a variable target in Calculate — use dataFieldName for that."
+        },
+        "dataFieldName": {
+          "type": "string",
+          "description": "Data Field Name (Omnis $fieldname attribute): the variable or file format field that backs this UI field. Must be set to bind display/entry fields to data; assigned via $fieldname.$assign() during import."
         },
         "type": { "$ref": "#/$defs/FieldType" },
         "rawType": {

@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>OIDLLO.CLI</RootNamespace>
+    <AssemblyName>oidllo</AssemblyName>
+    <PackageId>OIDLLO.CLI</PackageId>
+    <ToolCommandName>oidllo</ToolCommandName>
+    <PackAsTool>true</PackAsTool>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Core.Parser\Core.Parser.csproj" />
+    <ProjectReference Include="..\Core.CodeGen\Core.CodeGen.csproj" />
+    <ProjectReference Include="..\Targets.WinForms\Targets.WinForms.csproj" />
+    <ProjectReference Include="..\Targets.PlainText\Targets.PlainText.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Spectre.Console.Cli" Version="0.*" />
+  </ItemGroup>
+</Project>

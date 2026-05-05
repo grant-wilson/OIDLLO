@@ -1,0 +1,94 @@
+{
+  "$schema": "https://schemas.oidllo.com/omnisproj/v1.0/schema.json",
+  "name": "ModifyProcDemo",
+  "version": "1.0",
+  "fileFormats": [],
+  "libraryVariables": [],
+  "menuFormats": [
+    {
+      "description": "Minimal program to modify the first procedure of MyMenu in the TEST3 library.",
+      "name": "STARTUP",
+      "procedures": [
+        {
+          "body": [
+            ";; ModifyProcDemo – modifies MyMenu proc 0 in TEST3",
+            "Call procedure STARTUP/10"
+          ],
+          "label": "Modify Proc Demo",
+          "number": 0
+        },
+        {
+          "body": [
+            "Call procedure STARTUP/10"
+          ],
+          "label": "Run\u2026",
+          "number": 1
+        },
+        {
+          "body": [],
+          "label": "",
+          "number": 2
+        },
+        {
+          "body": [
+            "Quit Omnis"
+          ],
+          "label": "Quit",
+          "number": 3
+        },
+        {
+          "body": [
+            ";; ── P_ModifyProc ──────────────────────────────────────────────────────────",
+            ";; Opens TEST3, locates MyMenu procedure 0, changes its title,",
+            ";; and replaces the first line with a comment.",
+            "",
+            "Local variable lProc (Character)",
+            "Local variable lOk (Boolean)",
+            "Local variable lOldText (Character)",
+            "Local variable lNewText (Character)",
+            "",
+            ";; Step 1 – Open the target library",
+            "Open library {TEST3}",
+            "If not(flag true)",
+            "  OK message {'Could not open library TEST3.'}",
+            "  Quit procedure",
+            "End If",
+            "",
+            ";; Step 2 – Get a reference to procedure 0 of MyMenu",
+            "Calculate lProc as $libs.[\"TEST3\"].$menus.[\"MyMenu\"].$procs.[0]",
+            "If lProc=''",
+            "  OK message {'MyMenu procedure 0 not found in TEST3.'}",
+            "  Quit procedure",
+            "End If",
+            "",
+            ";; Step 3 – Change the procedure title",
+            "Calculate lOk as lProc.$name.$assign('Updated Title')",
+            "If not(lOk)",
+            "  OK message {'Failed to rename procedure 0.'}",
+            "  Quit procedure",
+            "End If",
+            "",
+            ";; Step 4 – Replace the procedure body with a single comment line",
+            "Calculate lNewText as '; This procedure was modified by ModifyProcDemo'",
+            "Calculate lOk as lProc.$proctext.$assign(lNewText)",
+            "If not(lOk)",
+            "  OK message {'Failed to set procedure text.'}",
+            "  Quit procedure",
+            "End If",
+            "",
+            ";; Step 5 – Save the format so changes persist",
+            "Set design library {[\"TEST3\"]}",
+            "Save format {[\"MyMenu\"]}",
+            "",
+            "OK message {'Done. MyMenu procedure 0 title and body updated.'}"
+          ],
+          "label": "P_ModifyProc",
+          "number": 10
+        }
+      ]
+    }
+  ],
+  "windowFormats": [],
+  "reportFormats": [],
+  "searchFormats": []
+}

@@ -1,0 +1,166 @@
+{
+  "$schema": "https://schemas.oidllo.com/omnisproj/v1.0/schema.json",
+  "name": "OIDLLOExport",
+  "version": "1.0",
+  "fileFormats": [],
+  "libraryVariables": [
+    { "name": "gErrMsg",     "omnisType": "Character 500" },
+    { "name": "gOutputPath", "omnisType": "Character 500" },
+    { "name": "gSourceLib",  "omnisType": "Character 100" },
+    { "name": "gStatusMsg",  "omnisType": "Character 200" }
+  ],
+  "menuFormats": [
+    {
+      "description": "Auto-installed STARTUP menu for the OIDLLO Export program.",
+      "name": "STARTUP",
+      "procedures": [
+        {
+          "body": [
+            "Open window {W_Export}"
+          ],
+          "label": "OIDLLO Export",
+          "number": 0
+        },
+        {
+          "body": [
+            "Call procedure STARTUP/10"
+          ],
+          "label": "Export library\u2026",
+          "number": 1
+        },
+        {
+          "body": [],
+          "label": "",
+          "number": 2
+        },
+        {
+          "body": [
+            "Quit Omnis"
+          ],
+          "label": "Quit",
+          "number": 3
+        },
+        {
+          "body": [
+            ";; ── P_ExportLibrary ───────────────────────────────────────────────────────",
+            ";; Phase 4 stub. Prompts for the source library and output path, then",
+            ";; serialises the library to a .omnisproj JSON file.",
+            ";; Full implementation delivered in Phase 4 (T051-T062).",
+            "OK message {'Export not yet implemented. Phase 4 stub.'}"
+          ],
+          "label": "P_ExportLibrary",
+          "number": 10
+        }
+      ]
+    }
+  ],
+  "windowFormats": [
+    {
+      "backgroundObjects": [
+        {
+          "height": 24,
+          "text": "OIDLLO Export Utility",
+          "type": "Text",
+          "width": 300,
+          "x": 10,
+          "y": 10
+        },
+        {
+          "height": 1,
+          "type": "Line",
+          "width": 480,
+          "x": 10,
+          "y": 36
+        },
+        {
+          "height": 16,
+          "text": "Source library:",
+          "type": "Text",
+          "width": 100,
+          "x": 10,
+          "y": 52
+        },
+        {
+          "height": 16,
+          "text": "Output path:",
+          "type": "Text",
+          "width": 100,
+          "x": 10,
+          "y": 80
+        }
+      ],
+      "description": "Main window for the OIDLLO Export program.",
+      "fields": [
+        {
+          "height": 20,
+          "label": "Source library name",
+          "name": "FLD_SourceLib",
+          "number": 1,
+          "type": "Entry",
+          "width": 340,
+          "x": 120,
+          "y": 50
+        },
+        {
+          "height": 20,
+          "label": "Output path",
+          "name": "FLD_OutputPath",
+          "number": 2,
+          "type": "Entry",
+          "width": 340,
+          "x": 120,
+          "y": 78
+        },
+        {
+          "height": 24,
+          "label": "Export",
+          "name": "BTN_Export",
+          "number": 3,
+          "type": "Pushbutton",
+          "width": 80,
+          "x": 380,
+          "y": 110
+        },
+        {
+          "height": 20,
+          "label": "Status",
+          "name": "FLD_Status",
+          "number": 4,
+          "type": "Display",
+          "width": 460,
+          "x": 10,
+          "y": 144
+        }
+      ],
+      "height": 180,
+      "modal": false,
+      "name": "W_Export",
+      "procedures": [
+        {
+          "body": [
+            ";; Procedure 0 — initialise window bindings.",
+            "Calculate FLD_SourceLib as gSourceLib",
+            "Calculate FLD_OutputPath as gOutputPath",
+            "Calculate FLD_Status as 'Enter library name and output path, then click Export.'"
+          ],
+          "label": "Initialise",
+          "number": 0
+        },
+        {
+          "body": [
+            ";; BTN_Export click — transfer fields to globals and call export.",
+            "Calculate gSourceLib as FLD_SourceLib",
+            "Calculate gOutputPath as FLD_OutputPath",
+            "Call procedure STARTUP/10"
+          ],
+          "label": "BTN_Export",
+          "number": 3
+        }
+      ],
+      "title": "OIDLLO Export",
+      "width": 500,
+      "x": 100,
+      "y": 80
+    }
+  ]
+}

@@ -1,0 +1,1225 @@
+OIDLLO Plain Text Manual
+Library: OIDLLOImport
+Schema:  1.0
+Date:    2026-02-21
+
+================================================================================
+
+LIBRARY VARIABLES
+─────────────────
+  gAborted                  Boolean
+  gCurrentLib               Character 100
+  gCurrentWin               Character 100
+  gErrMsg                   Character 500
+  gJson                     Character
+  gJsonLen                  Long integer
+  gJsonPos                  Long integer
+  gLastNum                  Long integer
+  gLastStr                  Character
+  gLastSubLen               Long integer
+  gNewObj                   Character
+  gNewProc                  Character
+  gNewVarDef                Character
+  gSaveJson                 Character
+  gSaveLen                  Long integer
+  gSavePos                  Long integer
+  gStatusMsg                Character 200
+  gTargetLib                Character 100
+
+MENU: STARTUP
+─────────────
+  Procedure 0  ──  OIDLLO Import  (title/init)
+  ────────────────────────────────────────────────────────────────────────────
+  Library variable gAborted (Boolean)
+  Library variable gCurrentLib (Character 100)
+  Library variable gErrMsg (Character 500)
+  Library variable gJson (Character)
+  Library variable gJsonLen (Long integer)
+  Library variable gJsonPos (Long integer)
+  Library variable gLastNum (Long integer)
+  Library variable gLastStr (Character)
+  Library variable gLastSubLen (Long integer)
+  Library variable gNewObj (Character)
+  Library variable gNewProc (Character)
+  Library variable gNewVarDef (Character)
+  Library variable gSaveJson (Character)
+  Library variable gSaveLen (Long integer)
+  Library variable gSavePos (Long integer)
+  Library variable gStatusMsg (Character 200)
+  Library variable gTargetLib (Character 100)
+  Library variable gCurrentWin (Character 100)
+  Open window {W_Import}
+
+  Procedure 1  ──  Import .omnisproj…
+  ────────────────────────────────────────────────────────────────────────────
+  Call procedure STARTUP/10
+
+  Procedure 2  ──  (divider)
+  (empty)
+
+  Procedure 3  ──  Quit
+  ────────────────────────────────────────────────────────────────────────────
+  Quit Omnis
+
+  Procedure 10  ──  P_LoadOmnisProj
+  ────────────────────────────────────────────────────────────────────────────
+  ;; -- P_LoadOmnisProj ------------------------------------------------------
+  ;; Orchestrates the import: prompt for file, read JSON, create target
+  ;; library, and dispatch to each section builder.
+  Local variable lVersion (Character 10)
+  Calculate gAborted as kFalse
+  Calculate gErrMsg as ''
+  Calculate gStatusMsg as 'Select .omnisproj file to import…'
+  Call procedure STARTUP/20
+  If gAborted
+    OK message {[con('Error reading file: ',gErrMsg)]}
+    Quit procedure
+  End If
+  ;; Schema version check (T048)
+  Calculate gJsonPos as 1
+  Call procedure STARTUP/24 ('version')
+  If gAborted
+    OK message {[con('JSON parse error: ',gErrMsg)]}
+    Quit procedure
+  End If
+  Calculate lVersion as gLastStr
+  If lVersion<>'1.0'
+    OK message {[con('Unsupported schema version: ',lVersion,'. Expected 1.0.')]}
+    Quit procedure
+  End If
+  ;; Extract library name
+  Calculate gJsonPos as 1
+  Call procedure STARTUP/24 ('name')
+  If gAborted
+    OK message {[con('Error reading library name: ',gErrMsg)]}
+    Quit procedure
+  End If
+  Calculate gTargetLib as gLastStr
+  Calculate gCurrentLib as gTargetLib
+  ;; Create target library
+  Calculate gStatusMsg as con('Creating library: ',gCurrentLib)
+  Create library (Do not close other libraries) {[con(gTargetLib,'.lbr')]/[gTargetLib]}
+  If flag false
+    OK message {[con('Failed to create library: ',gTargetLib)]}
+    Quit procedure
+  End If
+  Set design library {[gCurrentLib]}
+  ;; Build each section � reset parse position before each (T041)
+  Calculate gJsonPos as 1
+  Calculate gStatusMsg as 'Building library variables…'
+  Call procedure STARTUP/40
+  If gAborted
+    OK message {[con('Error in libraryVariables: ',gErrMsg)]}
+    Quit procedure
+  End If
+  Calculate gJsonPos as 1
+  Calculate gStatusMsg as 'Building file formats…'
+  Call procedure STARTUP/80
+  If gAborted
+    OK message {[con('Error in fileFormats: ',gErrMsg)]}
+    Quit procedure
+  End If
+  Calculate gJsonPos as 1
+  Calculate gStatusMsg as 'Building menus…'
+  Call procedure STARTUP/70
+  If gAborted
+    OK message {[con('Error in menuFormats: ',gErrMsg)]}
+    Quit procedure
+  End If
+  Calculate gJsonPos as 1
+  Calculate gStatusMsg as 'Building windows…'
+  Call procedure STARTUP/60
+  If gAborted
+    OK message {[con('Error in windowFormats: ',gErrMsg)]}
+    Quit procedure
+  End If
+  Calculate gJsonPos as 1
+  Calculate gStatusMsg as 'Building search formats…'
+  Call procedure STARTUP/90
+  Calculate gJsonPos as 1
+  Calculate gStatusMsg as 'Building report formats…'
+  Call procedure STARTUP/100
+  Calculate gStatusMsg as con('Done: ',gCurrentLib)
+  OK message {[con('Library imported successfully: ',gCurrentLib)]}
+
+  Procedure 20  ──  P_JsonReadFile
+  ────────────────────────────────────────────────────────────────────────────
+  ;; -- P_JsonReadFile ------------------------------------------------------
+  ;; Reads the selected file line-by-line into gJson.
+  Local variable lLine (Character 2000)
+  Prompt for import file
+  If flag false
+    Call procedure STARTUP/29 ('Import cancelled')
+    Quit procedure
+  End If
+  Calculate gJson as ''
+  While flag true
+    Import field from file into lLine
+    If flag false
+      Break to end of loop
+    End If
+    Calculate gJson as con(gJson,lLine,chr(10))
+  End While
+  Close import file
+  Calculate gJsonLen as len(gJson)
+  Calculate gJsonPos as 1
+
+  Procedure 21  ──  P_JsonSkipWS
+  ────────────────────────────────────────────────────────────────────────────
+  ;; -- P_JsonSkipWS ---------------------------------------------------------
+  ;; Advance gJsonPos past whitespace (space, tab, LF, CR).
+  Local variable lC (Character 1)
+  While gJsonPos<=gJsonLen
+    Calculate lC as mid(gJson,gJsonPos,1)
+    If lC=' ' | lC=chr(9) | lC=chr(10) | lC=chr(13)
+      Calculate gJsonPos as gJsonPos+1
+    Else
+      Break to end of loop
+    End If
+  End While
+
+  Procedure 22  ──  P_JsonReadString
+  ────────────────────────────────────────────────────────────────────────────
+  ;; -- P_JsonReadString ----------------------------------------------------
+  ;; Read a JSON string at gJsonPos; set gLastStr to the value (without quotes).
+  ;; Handles \" and \\ escape sequences.
+  Local variable lStart (Long integer)
+  Local variable lC (Character 1)
+  Call procedure STARTUP/21
+  If mid(gJson,gJsonPos,1)<>'"'
+    Call procedure STARTUP/29 (con('Expected string quote at pos ',gJsonPos))
+    Quit procedure
+  End If
+  Calculate gJsonPos as gJsonPos+1
+  Calculate lStart as gJsonPos
+  Calculate gLastStr as ''
+  While gJsonPos<=gJsonLen
+    Calculate lC as mid(gJson,gJsonPos,1)
+    If lC='"'
+      Calculate gLastStr as mid(gJson,lStart,gJsonPos-lStart)
+      Calculate gJsonPos as gJsonPos+1
+      Quit procedure
+    End If
+    If lC=chr(92)
+      ;; escape: skip next char
+      Calculate gJsonPos as gJsonPos+1
+    End If
+    Calculate gJsonPos as gJsonPos+1
+  End While
+  Call procedure STARTUP/29 ('Unterminated JSON string')
+
+  Procedure 23  ──  P_JsonFindKey
+  ────────────────────────────────────────────────────────────────────────────
+  ;; -- P_JsonFindKey -----------------------------------------------------
+  ;; Scan forward from gJsonPos for "<lKey>":, then position gJsonPos at value.
+  Parameter lKey (Character 200)
+  Local variable lSearch (Character 210)
+  Local variable lPos (Long integer)
+  Calculate lSearch as con('"',lKey,'":')
+  Calculate lPos as pos(lSearch,mid(gJson,gJsonPos,gJsonLen))
+  If lPos>0
+    Calculate lPos as lPos+gJsonPos-1
+  End If
+  If lPos=0
+    Call procedure STARTUP/29 (con('Key not found: ',lKey))
+    Quit procedure
+  End If
+  Calculate gJsonPos as lPos+len(lSearch)
+  Call procedure STARTUP/21
+
+  Procedure 24  ──  P_JsonExtractStrVal
+  ────────────────────────────────────────────────────────────────────────────
+  ;; -- P_JsonExtractStrVal -------------------------------------------------
+  ;; Find key lKey and read its string value into gLastStr.
+  Parameter lKey (Character 200)
+  Call procedure STARTUP/23 (lKey)
+  If gAborted
+    Quit procedure
+  End If
+  Call procedure STARTUP/22
+
+  Procedure 25  ──  P_JsonExtractIntVal
+  ────────────────────────────────────────────────────────────────────────────
+  ;; -- P_JsonExtractIntVal -------------------------------------------------
+  ;; Find key lKey and read its integer value into gLastNum.
+  Parameter lKey (Character 200)
+  Local variable lStart (Long integer)
+  Local variable lC (Character 1)
+  Call procedure STARTUP/23 (lKey)
+  If gAborted
+    Quit procedure
+  End If
+  Call procedure STARTUP/21
+  Calculate lStart as gJsonPos
+  While gJsonPos<=gJsonLen
+    Calculate lC as mid(gJson,gJsonPos,1)
+    If (lC>='0' & lC<='9') | lC='-'
+      Calculate gJsonPos as gJsonPos+1
+    Else
+      Break to end of loop
+    End If
+  End While
+  Calculate gLastNum as num(mid(gJson,lStart,gJsonPos-lStart))
+
+  Procedure 26  ──  P_JsonExtractBoolVal
+  ────────────────────────────────────────────────────────────────────────────
+  ;; -- P_JsonExtractBoolVal ------------------------------------------------
+  ;; Find key lKey and read its boolean value; set gLastNum to 1 (true) or 0.
+  Parameter lKey (Character 200)
+  Local variable lV (Character 5)
+  Call procedure STARTUP/23 (lKey)
+  If gAborted
+    Quit procedure
+  End If
+  Call procedure STARTUP/21
+  Calculate lV as lower(mid(gJson,gJsonPos,4))
+  If lV='true'
+    Calculate gLastNum as 1
+    Calculate gJsonPos as gJsonPos+4
+  Else
+    Calculate gLastNum as 0
+    Calculate gJsonPos as gJsonPos+5
+  End If
+
+  Procedure 27  ──  P_JsonEnterArray
+  ────────────────────────────────────────────────────────────────────────────
+  ;; -- P_JsonEnterArray ----------------------------------------------------
+  ;; Find key lKey and position gJsonPos past the opening [.
+  Parameter lKey (Character 200)
+  Call procedure STARTUP/23 (lKey)
+  If gAborted
+    Quit procedure
+  End If
+  Call procedure STARTUP/21
+  If mid(gJson,gJsonPos,1)<>'['
+    Call procedure STARTUP/29 (con('Expected array [ for key: ',lKey))
+    Quit procedure
+  End If
+  Calculate gJsonPos as gJsonPos+1
+
+  Procedure 28  ──  P_JsonNextObject
+  ────────────────────────────────────────────────────────────────────────────
+  ;; -- P_JsonNextObject ----------------------------------------------------
+  ;; Scan forward from gJsonPos to the next { in an array.
+  ;; Sets gLastStr to the full balanced {...} text; advances gJsonPos past it.
+  ;; Returns gLastStr='' when the array is exhausted (] encountered).
+  Local variable lDepth (Long integer)
+  Local variable lInStr (Boolean)
+  Local variable lC (Character 1)
+  Local variable lStart (Long integer)
+  ;; skip whitespace, commas, skip ] to signal end-of-array
+  While gJsonPos<=gJsonLen
+    Call procedure STARTUP/21
+    Calculate lC as mid(gJson,gJsonPos,1)
+    If lC=']'
+      Calculate gLastStr as ''
+      Calculate gJsonPos as gJsonPos+1
+      Quit procedure
+    End If
+    If lC='{'
+      Break to end of loop
+    End If
+    Calculate gJsonPos as gJsonPos+1
+  End While
+  If gJsonPos>gJsonLen
+    Calculate gLastStr as ''
+    Quit procedure
+  End If
+  ;; extract balanced { ... }
+  Calculate lStart as gJsonPos
+  Calculate lDepth as 1
+  Calculate lInStr as kFalse
+  Calculate gJsonPos as gJsonPos+1
+  While gJsonPos<=gJsonLen & lDepth>0
+    Calculate lC as mid(gJson,gJsonPos,1)
+    If lInStr
+      If lC='"'
+        Calculate lInStr as kFalse
+      Else
+        If lC=chr(92)
+          Calculate gJsonPos as gJsonPos+1
+        End If
+      End If
+    Else
+      If lC='"'
+        Calculate lInStr as kTrue
+      Else
+        If lC='{'
+          Calculate lDepth as lDepth+1
+        Else
+          If lC='}'
+            Calculate lDepth as lDepth-1
+          End If
+        End If
+      End If
+    End If
+    Calculate gJsonPos as gJsonPos+1
+  End While
+  Calculate gLastStr as mid(gJson,lStart,gJsonPos-lStart)
+
+  Procedure 29  ──  P_JsonError
+  ────────────────────────────────────────────────────────────────────────────
+  ;; -- P_JsonError ---------------------------------------------------------
+  ;; Record error and set gAborted. lMsg is appended to gErrMsg.
+  Parameter lMsg (Character 500)
+  Calculate gErrMsg as con(gErrMsg,chr(10),lMsg)
+  Calculate gAborted as kTrue
+
+  Procedure 30  ──  P_SubParse_Begin
+  ────────────────────────────────────────────────────────────────────────────
+  ;; -- P_SubParse_Begin ----------------------------------------------------
+  ;; Save current parse state and redirect gJson to gLastStr for sub-parsing.
+  ;; Call P_SubParse_End to restore.
+  Calculate gSaveJson as gJson
+  Calculate gSaveLen as gJsonLen
+  Calculate gSavePos as gJsonPos
+  Calculate gJson as gLastStr
+  Calculate gJsonLen as len(gLastStr)
+  Calculate gJsonPos as 1
+
+  Procedure 31  ──  P_SubParse_End
+  ────────────────────────────────────────────────────────────────────────────
+  ;; -- P_SubParse_End ------------------------------------------------------
+  ;; Restore parse state saved by P_SubParse_Begin.
+  Calculate gJson as gSaveJson
+  Calculate gJsonLen as gSaveLen
+  Calculate gJsonPos as gSavePos
+
+  Procedure 34  ──  P_ParseInlineStr
+  ────────────────────────────────────────────────────────────────────────────
+  ;; -- P_ParseInlineStr ----------------------------------------------------
+  ;; Extract the string value of lKey from lObjStr WITHOUT modifying gJson state.
+  ;; Sets gLastStr to the found value, or '' if not found.
+  ;; Matches only keys at depth 1 (top level of this object).
+  Parameter lObjStr (Character 32767)
+  Parameter lKey (Character 200)
+  Local variable lSearch (Character 210)
+  Local variable lPos (Long integer)
+  Local variable lEnd (Long integer)
+  Local variable lC (Character 1)
+  Local variable lDepth (Long integer)
+  Local variable lInStr (Boolean)
+  Calculate lSearch as con('"',lKey,'":')
+  Calculate lDepth as 0
+  Calculate lInStr as kFalse
+  Calculate lPos as 1
+  Calculate gLastStr as ''
+  While lPos<=len(lObjStr)
+    Calculate lC as mid(lObjStr,lPos,1)
+    If lInStr
+      If lC='"'
+        Calculate lInStr as kFalse
+      Else
+        If lC=chr(92)
+          Calculate lPos as lPos+1
+        End If
+      End If
+    Else
+      If lC='{'
+        Calculate lDepth as lDepth+1
+      Else
+        If lC='}'
+          Calculate lDepth as lDepth-1
+        Else
+          If lC='"'
+            If lDepth=1 & mid(lObjStr,lPos,len(lSearch))=lSearch
+              Calculate lPos as lPos+len(lSearch)
+              While lPos<=len(lObjStr) & (mid(lObjStr,lPos,1)=' ' | mid(lObjStr,lPos,1)=chr(9) | mid(lObjStr,lPos,1)=chr(10) | mid(lObjStr,lPos,1)=chr(13))
+                Calculate lPos as lPos+1
+              End While
+              If mid(lObjStr,lPos,1)<>'"'
+                Quit procedure
+              End If
+              Calculate lPos as lPos+1
+              Calculate lEnd as lPos
+              While lEnd<=len(lObjStr)
+                Calculate lC as mid(lObjStr,lEnd,1)
+                If lC='"'
+                  Break to end of loop
+                End If
+                If lC=chr(92)
+                  Calculate lEnd as lEnd+1
+                End If
+                Calculate lEnd as lEnd+1
+              End While
+              Calculate gLastStr as mid(lObjStr,lPos,lEnd-lPos)
+              Quit procedure
+            End If
+            Calculate lInStr as kTrue
+          End If
+        End If
+      End If
+    End If
+    Calculate lPos as lPos+1
+  End While
+
+  Procedure 35  ──  P_ParseInlineInt
+  ────────────────────────────────────────────────────────────────────────────
+  ;; -- P_ParseInlineInt ----------------------------------------------------
+  ;; Extract the integer value of lKey from lObjStr WITHOUT modifying gJson state.
+  ;; Sets gLastNum to the found value, or 0 if not found.
+  ;; Matches only keys at depth 1 (top level of this object).
+  Parameter lObjStr (Character 32767)
+  Parameter lKey (Character 200)
+  Local variable lSearch (Character 210)
+  Local variable lPos (Long integer)
+  Local variable lEnd (Long integer)
+  Local variable lC (Character 1)
+  Local variable lDepth (Long integer)
+  Local variable lInStr (Boolean)
+  Calculate lSearch as con('"',lKey,'":')
+  Calculate lDepth as 0
+  Calculate lInStr as kFalse
+  Calculate lPos as 1
+  Calculate gLastNum as 0
+  While lPos<=len(lObjStr)
+    Calculate lC as mid(lObjStr,lPos,1)
+    If lInStr
+      If lC='"'
+        Calculate lInStr as kFalse
+      Else
+        If lC=chr(92)
+          Calculate lPos as lPos+1
+        End If
+      End If
+    Else
+      If lC='{'
+        Calculate lDepth as lDepth+1
+      Else
+        If lC='}'
+          Calculate lDepth as lDepth-1
+        Else
+          If lC='"'
+            If lDepth=1 & mid(lObjStr,lPos,len(lSearch))=lSearch
+              Calculate lPos as lPos+len(lSearch)
+              While lPos<=len(lObjStr) & (mid(lObjStr,lPos,1)=' ' | mid(lObjStr,lPos,1)=chr(9) | mid(lObjStr,lPos,1)=chr(10) | mid(lObjStr,lPos,1)=chr(13))
+                Calculate lPos as lPos+1
+              End While
+              Calculate lEnd as lPos
+              While lEnd<=len(lObjStr)
+                Calculate lC as mid(lObjStr,lEnd,1)
+                If (lC>='0' & lC<='9') | lC='-'
+                  Calculate lEnd as lEnd+1
+                Else
+                  Break to end of loop
+                End If
+              End While
+              Calculate gLastNum as num(mid(lObjStr,lPos,lEnd-lPos))
+              Quit procedure
+            End If
+            Calculate lInStr as kTrue
+          End If
+        End If
+      End If
+    End If
+    Calculate lPos as lPos+1
+  End While
+
+  Procedure 36  ──  P_ParseBodyArray
+  ────────────────────────────────────────────────────────────────────────────
+  ;; -- P_ParseBodyArray ----------------------------------------------------
+  ;; Extract the 'body' array from lObjStr as a single string with chr(13)
+  ;; separating lines. Sets gLastStr to the result.
+  Parameter lObjStr (Character 32767)
+  Local variable lSearch (Character 20)
+  Local variable lPos (Long integer)
+  Local variable lEnd (Long integer)
+  Local variable lC (Character 1)
+  Local variable lLine (Character 2000)
+  Calculate lSearch as '"body":['
+  Calculate lPos as pos(lSearch,lObjStr)
+  If lPos=0
+    Calculate gLastStr as ''
+    Quit procedure
+  End If
+  Calculate lPos as lPos+len(lSearch)
+  Calculate gLastStr as ''
+  ;; iterate string items in the array
+  While lPos<=len(lObjStr)
+    ;; skip whitespace and commas
+    While lPos<=len(lObjStr)
+      Calculate lC as mid(lObjStr,lPos,1)
+      If lC=' ' | lC=chr(9) | lC=chr(10) | lC=chr(13) | lC=','
+        Calculate lPos as lPos+1
+      Else
+        Break to end of loop
+      End If
+    End While
+    If mid(lObjStr,lPos,1)=']'
+      Break to end of loop
+    End If
+    If mid(lObjStr,lPos,1)<>'"'
+      Calculate lPos as lPos+1
+    Else
+      Calculate lPos as lPos+1
+      Calculate lEnd as lPos
+      Calculate lLine as ''
+      While lEnd<=len(lObjStr)
+        Calculate lC as mid(lObjStr,lEnd,1)
+        If lC='"'
+          Break to end of loop
+        End If
+        If lC=chr(92)
+          Calculate lEnd as lEnd+1
+          Calculate lC as mid(lObjStr,lEnd,1)
+          If lC='n'
+            Calculate lLine as con(lLine,chr(10))
+          Else
+            If lC='t'
+              Calculate lLine as con(lLine,chr(9))
+            Else
+              If lC='r'
+                Calculate lLine as con(lLine,chr(13))
+              Else
+                Calculate lLine as con(lLine,lC)
+              End If
+            End If
+          End If
+        Else
+          Calculate lLine as con(lLine,lC)
+        End If
+        Calculate lEnd as lEnd+1
+      End While
+      Calculate lPos as lEnd+1
+      If len(gLastStr)>0
+        Calculate gLastStr as con(gLastStr,chr(13),lLine)
+      Else
+        Calculate gLastStr as lLine
+      End If
+    End If
+  End While
+
+  Procedure 40  ──  P_BuildLibVars
+  ────────────────────────────────────────────────────────────────────────────
+  ;; -- P_BuildLibVars ------------------------------------------------------
+  ;; Build all entries in the libraryVariables array (T045).
+  Local variable lName (Character 100)
+  Local variable lType (Character 100)
+  Local variable lObjStr (Character 2000)
+  Call procedure STARTUP/27 ('libraryVariables')
+  If gAborted
+    ;; array absent or empty � not an error
+    Calculate gAborted as kFalse
+    Calculate gErrMsg as ''
+    Quit procedure
+  End If
+  While flag true
+    Call procedure STARTUP/28
+    If gLastStr='' | gAborted
+      Break to end of loop
+    End If
+    Calculate lObjStr as gLastStr
+    Call procedure STARTUP/34 (lObjStr,'name')
+    Calculate lName as gLastStr
+    Call procedure STARTUP/34 (lObjStr,'omnisType')
+    Calculate lType as gLastStr
+    If len(lName)>0 & len(lType)>0
+      Calculate gLastStr as lType
+      Call procedure STARTUP/50
+      Calculate gNewVarDef as $root.$libs.[gCurrentLib].$libvardefs.$add()
+      Calculate #L1 as gNewVarDef.$name.$assign(lName)
+      Calculate #L1 as gNewVarDef.$objtype.$assign(gLastNum)
+      If gLastSubLen>0
+        Calculate #L1 as gNewVarDef.$objsublen.$assign(gLastSubLen)
+      End If
+    End If
+  End While
+
+  Procedure 50  ──  P_MapOmnisType
+  ────────────────────────────────────────────────────────────────────────────
+  ;; -- P_MapOmnisType ------------------------------------------------------
+  ;; Input:  gLastStr = OmnisDataType string (e.g. 'Character 20', 'Long integer')
+  ;; Output: gLastNum = Omnis type constant; gLastSubLen = sub-length (0 if N/A)
+  Local variable lBase (Character 50)
+  Local variable lSp (Long integer)
+  Calculate gLastSubLen as 0
+  Calculate lSp as pos(' ',gLastStr)
+  If lSp>0
+    Calculate lBase as lower(mid(gLastStr,1,lSp-1))
+    Calculate gLastSubLen as num(mid(gLastStr,lSp+1,len(gLastStr)-lSp))
+  Else
+    Calculate lBase as lower(gLastStr)
+  End If
+  If lBase='character'
+    Calculate gLastNum as kCharacter
+    If gLastSubLen=0
+      Calculate gLastSubLen as 100
+    End If
+  Else
+    If lBase='long'
+      Calculate gLastNum as kLongint
+    Else
+      If lBase='short'
+        Calculate gLastNum as kShortint
+      Else
+        If lBase='number'
+          Calculate gLastNum as kNumber
+        Else
+          If lBase='boolean'
+            Calculate gLastNum as kBoolean
+          Else
+            If lBase='date'
+              Calculate gLastNum as kDate
+            Else
+              If lBase='time'
+                Calculate gLastNum as kTime
+              Else
+                If lBase='picture'
+                  Calculate gLastNum as kPicture
+                Else
+                  If lBase='binary'
+                    Calculate gLastNum as kBinary
+                  Else
+                    If lBase='list'
+                      Calculate gLastNum as kList
+                    Else
+                      If lBase='sequence'
+                        Calculate gLastNum as kSequence
+                      Else
+                        ;; fallback: Character 100
+                        Calculate gLastNum as kCharacter
+                        Calculate gLastSubLen as 100
+                      End If
+                    End If
+                  End If
+                End If
+              End If
+            End If
+          End If
+        End If
+      End If
+    End If
+  End If
+
+  Procedure 60  ──  P_BuildWindow
+  ────────────────────────────────────────────────────────────────────────────
+  ;; -- P_BuildWindow --------------------------------------------------------
+  ;; Build all entries in windowFormats (T042, T043, T044, T044b).
+  ;; Sub-procedures 61/62/63 handle vars, fields, and procs per window.
+  Local variable lWinName (Character 100)
+  Local variable lTitle (Character 200)
+  Local variable lX (Long integer)
+  Local variable lY (Long integer)
+  Local variable lW (Long integer)
+  Local variable lH (Long integer)
+  Local variable lWinObjStr (Character 32767)
+  Call procedure STARTUP/27 ('windowFormats')
+  If gAborted
+    Calculate gAborted as kFalse
+    Calculate gErrMsg as ''
+    Quit procedure
+  End If
+  ;; -- outer loop: one iteration per window --
+  While flag true
+    Call procedure STARTUP/28
+    If gLastStr='' | gAborted
+      Break to end of loop
+    End If
+    Calculate lWinObjStr as gLastStr
+    Call procedure STARTUP/34 (lWinObjStr,'name')
+    Calculate lWinName as gLastStr
+    Call procedure STARTUP/34 (lWinObjStr,'title')
+    Calculate lTitle as gLastStr
+    Call procedure STARTUP/35 (lWinObjStr,'x')
+    Calculate lX as gLastNum
+    Call procedure STARTUP/35 (lWinObjStr,'y')
+    Calculate lY as gLastNum
+    Call procedure STARTUP/35 (lWinObjStr,'width')
+    Calculate lW as gLastNum
+    Call procedure STARTUP/35 (lWinObjStr,'height')
+    Calculate lH as gLastNum
+    If len(lWinName)=0
+      Call procedure STARTUP/29 ('Window object missing name')
+      Break to end of loop
+    End If
+    Calculate gNewVarDef as $libs.[gCurrentLib].$formats.$add(kWindow,lWinName)
+    Calculate #L1 as $libs.[gCurrentLib].$windows.[lWinName].$head.$title.$assign(lTitle)
+    Calculate #L1 as $libs.[gCurrentLib].$windows.[lWinName].$head.$left.$assign(lX)
+    Calculate #L1 as $libs.[gCurrentLib].$windows.[lWinName].$head.$top.$assign(lY)
+    Calculate #L1 as $libs.[gCurrentLib].$windows.[lWinName].$head.$width.$assign(lW)
+    Calculate #L1 as $libs.[gCurrentLib].$windows.[lWinName].$head.$height.$assign(lH)
+    Calculate gCurrentWin as lWinName
+    Call procedure STARTUP/61 (lWinObjStr)
+    Call procedure STARTUP/62 (lWinObjStr)
+    Call procedure STARTUP/63 (lWinObjStr)
+    Save format {[lWinName]}
+  End While
+
+  Procedure 61  ──  P_BuildWin_Vars
+  ────────────────────────────────────────────────────────────────────────────
+  ;; -- P_BuildWin_Vars ----------------------------------------------------
+  ;; Build formatVariables for window gCurrentWin.
+  ;; Called by P_BuildWindow (STARTUP/60). gJson is already the window object.
+  Local variable lVarObjStr (Character 1000)
+  Local variable lVarName (Character 100)
+  Local variable lVarType (Character 100)
+  Calculate gJsonPos as 1
+  Call procedure STARTUP/27 ('formatVariables')
+  If gAborted
+    Calculate gAborted as kFalse
+    Calculate gErrMsg as ''
+    Quit procedure
+  End If
+  While flag true
+    Call procedure STARTUP/28
+    If gLastStr='' | gAborted
+      Break to end of loop
+    End If
+    Calculate lVarObjStr as gLastStr
+    Call procedure STARTUP/34 (lVarObjStr,'name')
+    Calculate lVarName as gLastStr
+    Call procedure STARTUP/34 (lVarObjStr,'omnisType')
+    Calculate lVarType as gLastStr
+    If len(lVarName)>0 & len(lVarType)>0
+      Calculate gLastStr as lVarType
+      Call procedure STARTUP/50
+      Calculate gNewVarDef as $libs.[gCurrentLib].$windows.[gCurrentWin].$fvardefs.$add()
+      Calculate #L1 as gNewVarDef.$name.$assign(lVarName)
+      Calculate #L1 as gNewVarDef.$objtype.$assign(gLastNum)
+      If gLastSubLen>0
+        Calculate #L1 as gNewVarDef.$objsublen.$assign(gLastSubLen)
+      End If
+    End If
+  End While
+
+  Procedure 62  ──  P_BuildWin_Flds
+  ────────────────────────────────────────────────────────────────────────────
+  ;; -- P_BuildWin_Flds ----------------------------------------------------
+  ;; Build fields for window gCurrentWin.
+  ;; Called by P_BuildWindow (STARTUP/60). gJson is already the window object.
+  Local variable lFldObjStr (Character 2000)
+  Local variable lFieldName (Character 100)
+  Local variable lFieldDataName (Character 100)
+  Local variable lFieldNum (Long integer)
+  Local variable lFieldType (Character 100)
+  Local variable lX (Long integer)
+  Local variable lY (Long integer)
+  Local variable lW (Long integer)
+  Local variable lH (Long integer)
+  Calculate gJsonPos as 1
+  Call procedure STARTUP/27 ('fields')
+  If gAborted
+    Calculate gAborted as kFalse
+    Calculate gErrMsg as ''
+    Quit procedure
+  End If
+  While flag true
+    While flag true
+      Call procedure STARTUP/28
+      If gLastStr='' | gAborted
+        Break to end of loop
+      End If
+      Calculate lFldObjStr as gLastStr
+      Call procedure STARTUP/35 (lFldObjStr,'number')
+      Calculate lFieldNum as gLastNum
+      Call procedure STARTUP/34 (lFldObjStr,'name')
+      Calculate lFieldName as gLastStr
+      Call procedure STARTUP/34 (lFldObjStr,'dataFieldName')
+      Calculate lFieldDataName as gLastStr
+      Call procedure STARTUP/34 (lFldObjStr,'type')
+      Calculate lFieldType as gLastStr
+      Call procedure STARTUP/35 (lFldObjStr,'x')
+      Calculate lX as gLastNum
+      Call procedure STARTUP/35 (lFldObjStr,'y')
+      Calculate lY as gLastNum
+      Call procedure STARTUP/35 (lFldObjStr,'width')
+      Calculate lW as gLastNum
+      Call procedure STARTUP/35 (lFldObjStr,'height')
+      Calculate lH as gLastNum
+      If lFieldType='Entry' | lFieldType='Display'
+        Calculate gNewObj as $libs.[gCurrentLib].$windows.[gCurrentWin].$objs.$add(kEntry)
+      Else
+        If lFieldType='Check box'
+          Calculate gNewObj as $libs.[gCurrentLib].$windows.[gCurrentWin].$objs.$add(kCheckbox)
+        Else
+          If lFieldType='Radio button'
+            Calculate gNewObj as $libs.[gCurrentLib].$windows.[gCurrentWin].$objs.$add(kRadio)
+          Else
+            If lFieldType='Pushbutton'
+              Calculate gNewObj as $libs.[gCurrentLib].$windows.[gCurrentWin].$objs.$add(kPushbutton)
+            Else
+              If lFieldType='Button area'
+                Calculate gNewObj as $libs.[gCurrentLib].$windows.[gCurrentWin].$objs.$add(kButtonarea)
+              Else
+                If lFieldType='List'
+                  Calculate gNewObj as $libs.[gCurrentLib].$windows.[gCurrentWin].$objs.$add(kListobj)
+                Else
+                  If lFieldType='Picture'
+                    Calculate gNewObj as $libs.[gCurrentLib].$windows.[gCurrentWin].$objs.$add(kPictureobj)
+                  Else
+                    If lFieldType='Popup menu'
+                      Calculate gNewObj as $libs.[gCurrentLib].$windows.[gCurrentWin].$objs.$add(kPopmenu)
+                    Else
+                      If lFieldType='Dropdown list'
+                        Calculate gNewObj as $libs.[gCurrentLib].$windows.[gCurrentWin].$objs.$add(kDroplist)
+                      Else
+                        If lFieldType='Popup list'
+                          Calculate gNewObj as $libs.[gCurrentLib].$windows.[gCurrentWin].$objs.$add(kPoplist)
+                        Else
+                          If lFieldType='Combo Box'
+                            Calculate gNewObj as $libs.[gCurrentLib].$windows.[gCurrentWin].$objs.$add(kCombo)
+                          Else
+                            If lFieldType='Table'
+                              Calculate gNewObj as $libs.[gCurrentLib].$windows.[gCurrentWin].$objs.$add(kTableobj)
+                            Else
+                              Calculate gNewObj as $libs.[gCurrentLib].$windows.[gCurrentWin].$objs.$add(kEntry)
+                            End If
+                          End If
+                        End If
+                      End If
+                    End If
+                  End If
+                End If
+              End If
+            End If
+          End If
+        End If
+      End If
+      Calculate #L1 as gNewObj.$number.$assign(lFieldNum)
+      Calculate #L1 as gNewObj.$left.$assign(lX)
+      Calculate #L1 as gNewObj.$top.$assign(lY)
+      Calculate #L1 as gNewObj.$width.$assign(lW)
+      Calculate #L1 as gNewObj.$height.$assign(lH)
+      Calculate #L1 as gNewObj.$name.$assign(lFieldName)
+      If len(lFieldDataName)>0
+        Calculate #L1 as gNewObj.$fieldname.$assign(lFieldDataName)
+      End If
+      If lFieldType='Display'
+        Calculate #L1 as gNewObj.$displayonly.$assign(kTrue)
+      End If
+  End While
+
+  Procedure 63  ──  P_BuildWin_Prcs
+  ────────────────────────────────────────────────────────────────────────────
+  ;; -- P_BuildWin_Prcs ----------------------------------------------------
+  ;; Build procedures for window gCurrentWin.
+  ;; Called by P_BuildWindow (STARTUP/60). gJson is already the window object.
+  Local variable lProcObjStr (Character 32767)
+  Local variable lProcNum (Long integer)
+  Local variable lProcLabel (Character 200)
+  Calculate gJsonPos as 1
+  Call procedure STARTUP/27 ('procedures')
+  If gAborted
+    Calculate gAborted as kFalse
+    Calculate gErrMsg as ''
+    Quit procedure
+  End If
+  While flag true
+    Call procedure STARTUP/28
+    If gLastStr='' | gAborted
+      Break to end of loop
+    End If
+    Calculate lProcObjStr as gLastStr
+    Call procedure STARTUP/35 (lProcObjStr,'number')
+    Calculate lProcNum as gLastNum
+    Call procedure STARTUP/34 (lProcObjStr,'label')
+    Calculate lProcLabel as gLastStr
+    Call procedure STARTUP/36 (lProcObjStr)
+    Calculate gNewProc as $libs.[gCurrentLib].$windows.[gCurrentWin].$procs.$add()
+    Calculate #L1 as gNewProc.$number.$assign(lProcNum)
+    Calculate #L1 as gNewProc.$name.$assign(lProcLabel)
+    Calculate #L1 as gNewProc.$proctext.$assign(gLastStr)
+  End While
+
+  Procedure 70  ──  P_BuildMenu
+  ────────────────────────────────────────────────────────────────────────────
+  ;; -- P_BuildMenu ----------------------------------------------------------
+  ;; Build all entries in menuFormats (T046).
+  ;; Procedures 0 = title/init, 1-20 = items, 21+ = subprocedures.
+  Local variable lMenuName (Character 100)
+  Local variable lProcObjStr (Character 32767)
+  Local variable lVarObjStr (Character 1000)
+  Local variable lProcNum (Long integer)
+  Local variable lProcLabel (Character 200)
+  Local variable lVarName (Character 100)
+  Local variable lVarType (Character 100)
+  Call procedure STARTUP/27 ('menuFormats')
+  If gAborted
+    Calculate gAborted as kFalse
+    Calculate gErrMsg as ''
+    Quit procedure
+  End If
+  While flag true
+    Call procedure STARTUP/28
+    If gLastStr='' | gAborted
+      Break to end of loop
+    End If
+    Call procedure STARTUP/30
+    Calculate gJsonPos as 1
+    Call procedure STARTUP/24 ('name')
+    If gAborted
+      Call procedure STARTUP/31
+      Quit procedure
+    End If
+    Calculate lMenuName as gLastStr
+    If len(lMenuName)=0
+      Call procedure STARTUP/29 ('Menu object missing name')
+      Call procedure STARTUP/31
+      Break to end of loop
+    End If
+    Calculate gNewVarDef as $libs.[gCurrentLib].$formats.$add(kMenu,lMenuName)
+    ;; format variables
+    Calculate gJsonPos as 1
+    Call procedure STARTUP/27 ('formatVariables')
+    If gAborted
+      Calculate gAborted as kFalse
+      Calculate gErrMsg as ''
+    Else
+      While flag true
+        Call procedure STARTUP/28
+        If gLastStr='' | gAborted
+          Break to end of loop
+        End If
+        Calculate lVarObjStr as gLastStr
+        Call procedure STARTUP/34 (lVarObjStr,'name')
+        Calculate lVarName as gLastStr
+        Call procedure STARTUP/34 (lVarObjStr,'omnisType')
+        Calculate lVarType as gLastStr
+        If len(lVarName)>0 & len(lVarType)>0
+          Calculate gLastStr as lVarType
+          Call procedure STARTUP/50
+          Calculate gNewVarDef as $libs.[gCurrentLib].$menus.[lMenuName].$fvardefs.$add()
+          Calculate #L1 as gNewVarDef.$name.$assign(lVarName)
+          Calculate #L1 as gNewVarDef.$objtype.$assign(gLastNum)
+          If gLastSubLen>0
+            Calculate #L1 as gNewVarDef.$objsublen.$assign(gLastSubLen)
+          End If
+        End If
+      End While
+    End If
+    ;; procedures (items + subprocedures)
+    Calculate gJsonPos as 1
+    Call procedure STARTUP/27 ('procedures')
+    If gAborted
+      Calculate gAborted as kFalse
+      Calculate gErrMsg as ''
+    Else
+      While flag true
+        Call procedure STARTUP/28
+        If gLastStr='' | gAborted
+          Break to end of loop
+        End If
+        Calculate lProcObjStr as gLastStr
+        Call procedure STARTUP/35 (lProcObjStr,'number')
+        Calculate lProcNum as gLastNum
+        Call procedure STARTUP/34 (lProcObjStr,'label')
+        Calculate lProcLabel as gLastStr
+        Call procedure STARTUP/36 (lProcObjStr)
+        Calculate gNewProc as $libs.[gCurrentLib].$menus.[lMenuName].$procs.$add()
+        Calculate #L1 as gNewProc.$number.$assign(lProcNum)
+        Calculate #L1 as gNewProc.$name.$assign(lProcLabel)
+        Calculate #L1 as gNewProc.$proctext.$assign(gLastStr)
+      End While
+    End If
+    Call procedure STARTUP/31
+    Save format {[lMenuName]}
+  End While
+
+  Procedure 80  ──  P_BuildFileFormat
+  ────────────────────────────────────────────────────────────────────────────
+  ;; -- P_BuildFileFormat ----------------------------------------------------
+  ;; Build all entries in fileFormats (T046b).
+  Local variable lFmtName (Character 100)
+  Local variable lFmtObjStr (Character 32767)
+  Local variable lFldObjStr (Character 2000)
+  Local variable lFldName (Character 100)
+  Local variable lFldType (Character 100)
+  Call procedure STARTUP/27 ('fileFormats')
+  If gAborted
+    Calculate gAborted as kFalse
+    Calculate gErrMsg as ''
+    Quit procedure
+  End If
+  While flag true
+    Call procedure STARTUP/28
+    If gLastStr='' | gAborted
+      Break to end of loop
+    End If
+    Calculate lFmtObjStr as gLastStr
+    Call procedure STARTUP/34 (lFmtObjStr,'name')
+    Calculate lFmtName as gLastStr
+    If len(lFmtName)=0
+      Call procedure STARTUP/29 ('File format object missing name')
+      Break to end of loop
+    End If
+    Calculate gNewVarDef as $libs.[gCurrentLib].$formats.$add(kFile,lFmtName)
+    ;; iterate fields
+    Calculate gLastStr as lFmtObjStr
+    Call procedure STARTUP/30
+    Call procedure STARTUP/27 ('fields')
+    If gAborted
+      Calculate gAborted as kFalse
+      Calculate gErrMsg as ''
+    Else
+      While flag true
+        Call procedure STARTUP/28
+        If gLastStr='' | gAborted
+          Break to end of loop
+        End If
+        Calculate lFldObjStr as gLastStr
+        Call procedure STARTUP/34 (lFldObjStr,'name')
+        Calculate lFldName as gLastStr
+        Call procedure STARTUP/34 (lFldObjStr,'omnisType')
+        Calculate lFldType as gLastStr
+        If len(lFldName)>0 & len(lFldType)>0
+          Calculate gLastStr as lFldType
+          Call procedure STARTUP/50
+          Calculate gNewObj as $libs.[gCurrentLib].$files.[lFmtName].$objs.$add()
+          Calculate #L1 as gNewObj.$name.$assign(lFldName)
+          Calculate #L1 as gNewObj.$objtype.$assign(gLastNum)
+          If gLastSubLen>0
+            Calculate #L1 as gNewObj.$objsublen.$assign(gLastSubLen)
+          End If
+        End If
+      End While
+    End If
+    Call procedure STARTUP/31
+    Save format {[lFmtName]}
+  End While
+
+  Procedure 90  ──  P_BuildSearchFormat
+  ────────────────────────────────────────────────────────────────────────────
+  ;; -- P_BuildSearchFormat --------------------------------------------------
+  ;; Build all entries in searchFormats (T046d).
+  ;; Each search format is created and its rows are added.
+  Local variable lFmtName (Character 100)
+  Local variable lFmtObjStr (Character 32767)
+  Local variable lRowObjStr (Character 1000)
+  Local variable lField (Character 100)
+  Local variable lMode (Character 50)
+  Local variable lValue (Character 500)
+  Call procedure STARTUP/27 ('searchFormats')
+  If gAborted
+    Calculate gAborted as kFalse
+    Calculate gErrMsg as ''
+    Quit procedure
+  End If
+  While flag true
+    Call procedure STARTUP/28
+    If gLastStr='' | gAborted
+      Break to end of loop
+    End If
+    Calculate lFmtObjStr as gLastStr
+    Call procedure STARTUP/34 (lFmtObjStr,'name')
+    Calculate lFmtName as gLastStr
+    If len(lFmtName)=0
+      Break to end of loop
+    End If
+    Calculate gNewVarDef as $libs.[gCurrentLib].$formats.$add(kSearch,lFmtName)
+    ;; iterate rows
+    Calculate gLastStr as lFmtObjStr
+    Call procedure STARTUP/30
+    Call procedure STARTUP/27 ('rows')
+    If gAborted
+      Calculate gAborted as kFalse
+      Calculate gErrMsg as ''
+    Else
+      While flag true
+        Call procedure STARTUP/28
+        If gLastStr='' | gAborted
+          Break to end of loop
+        End If
+        Calculate lRowObjStr as gLastStr
+        Call procedure STARTUP/34 (lRowObjStr,'field')
+        Calculate lField as gLastStr
+        Call procedure STARTUP/34 (lRowObjStr,'mode')
+        Calculate lMode as gLastStr
+        Call procedure STARTUP/34 (lRowObjStr,'value')
+        Calculate lValue as gLastStr
+        Calculate gNewObj as $libs.[gCurrentLib].$searchs.[lFmtName].$rows.$add()
+        Calculate #L1 as gNewObj.$field.$assign(lField)
+        Calculate #L1 as gNewObj.$mode.$assign(lMode)
+        Calculate #L1 as gNewObj.$value.$assign(lValue)
+      End While
+    End If
+    Call procedure STARTUP/31
+    Save format {[lFmtName]}
+  End While
+
+  Procedure 100  ──  P_BuildReport
+  ────────────────────────────────────────────────────────────────────────────
+  ;; -- P_BuildReport --------------------------------------------------------
+  ;; Build all entries in reportFormats (T046c).
+  ;; Reports are created as stubs with their procedure bodies preserved.
+  Local variable lFmtName (Character 100)
+  Local variable lFmtObjStr (Character 32767)
+  Local variable lProcObjStr (Character 32767)
+  Local variable lProcNum (Long integer)
+  Local variable lProcLabel (Character 200)
+  Call procedure STARTUP/27 ('reportFormats')
+  If gAborted
+    Calculate gAborted as kFalse
+    Calculate gErrMsg as ''
+    Quit procedure
+  End If
+  While flag true
+    Call procedure STARTUP/28
+    If gLastStr='' | gAborted
+      Break to end of loop
+    End If
+    Calculate lFmtObjStr as gLastStr
+    Call procedure STARTUP/34 (lFmtObjStr,'name')
+    Calculate lFmtName as gLastStr
+    If len(lFmtName)=0
+      Break to end of loop
+    End If
+    Calculate gNewVarDef as $libs.[gCurrentLib].$formats.$add(kReport,lFmtName)
+    ;; restore procedure bodies for round-trip fidelity
+    Calculate gLastStr as lFmtObjStr
+    Call procedure STARTUP/30
+    Call procedure STARTUP/27 ('procedures')
+    If gAborted
+      Calculate gAborted as kFalse
+      Calculate gErrMsg as ''
+    Else
+      While flag true
+        Call procedure STARTUP/28
+        If gLastStr='' | gAborted
+          Break to end of loop
+        End If
+        Calculate lProcObjStr as gLastStr
+        Call procedure STARTUP/35 (lProcObjStr,'number')
+        Calculate lProcNum as gLastNum
+        Call procedure STARTUP/34 (lProcObjStr,'label')
+        Calculate lProcLabel as gLastStr
+        Call procedure STARTUP/36 (lProcObjStr)
+        Calculate gNewProc as $libs.[gCurrentLib].$reports.[lFmtName].$procs.$add()
+        Calculate #L1 as gNewProc.$number.$assign(lProcNum)
+        Calculate #L1 as gNewProc.$name.$assign(lProcLabel)
+        Calculate #L1 as gNewProc.$proctext.$assign(gLastStr)
+      End While
+    End If
+    Call procedure STARTUP/31
+    Save format {[lFmtName]}
+  End While
+
+
+WINDOW: W_Import
+────────────────
+  Title:    OIDLLO Import
+  Position: x=100, y=80
+  Size:     500 × 180
+  Modal:    No
+
+  Background objects:
+    Text            "OIDLLO Import Utility"           x= 10  y= 10  w=300  h=24
+    Line            Line                              x= 10  y= 36  w=480  h=1
+
+  Format variables:
+    fTimer                  Long integer
+
+  Fields:
+    #  1  FLD_Status            Display         x= 10  y= 46  w=460  h=20
+    #  2  FLD_Messages          Display         x= 10  y= 76  w=460  h=60
+
+  Procedure 0  ──  Initialise
+  ────────────────────────────────────────────────────────────────────────────
+  ;; Procedure 0 � runs when the window opens.
+  ;; gStatusMsg and gErrMsg are library variables that back FLD_Status/FLD_Messages
+  ;; via their $fieldname (Data Field Name) binding set during field creation.
+  Calculate gStatusMsg as 'Ready. Use Import menu to load a .omnisproj file.'
+  Calculate gErrMsg as ''
+
+
+================================================================================
+End of manual: OIDLLOImport

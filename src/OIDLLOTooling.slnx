@@ -1,0 +1,15 @@
+<Solution>
+  <Project Path="../tests/Core.CodeGen.Tests/Core.CodeGen.Tests.csproj" />
+  <Project Path="../tests/Core.Grammar.Tests/Core.Grammar.Tests.csproj" />
+  <Project Path="../tests/Core.Parser.Tests/Core.Parser.Tests.csproj" />
+  <Project Path="../tests/Targets.WinForms.Tests/Targets.WinForms.Tests.csproj" />
+  <Project Path="CLI/CLI.csproj" />
+  <Project Path="Core.CodeGen/Core.CodeGen.csproj" />
+  <Project Path="Core.Grammar/Core.Grammar.csproj" />
+  <Project Path="Core.Models/Core.Models.csproj" />
+  <Project Path="Core.Parser/Core.Parser.csproj" />
+  <Project Path="Runtime.Core/Runtime.Core.csproj" />
+  <Project Path="Runtime.WinForms/Runtime.WinForms.csproj" />
+  <Project Path="Targets.PlainText/Targets.PlainText.csproj" />
+  <Project Path="Targets.WinForms/Targets.WinForms.csproj" />
+</Solution>

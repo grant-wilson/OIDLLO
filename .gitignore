@@ -44,3 +44,13 @@ uv.lock
 .DS_Store
 Thumbs.db
 
+# C#/.NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+*.nupkg
+TestResults/
+demo/OmnisDemo.Generated/
+

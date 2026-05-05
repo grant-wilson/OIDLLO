@@ -220,6 +220,43 @@ OK message { Error: [#ERRTEXT] }
 
 ---
 
+## Omnis 7 Engine Constraints (OIDLLO Project)
+
+> Critical behaviours that differ from intuition. Violating these causes silent failures or runtime errors.
+
+### Format Creation in Another Library
+
+**`New format {Type/Name}` always creates in the running (source) library**, regardless of `Set design library`. To create a format in a different library, use the notation method:
+
+```omnis
+;; Correct — creates the format directly in the target library
+Calculate gNewObj as $libs.[gCurrentLib].$formats.$add(kMenu,'MyMenu')
+```
+
+Valid type constants: `kMenu`, `kWindow`, `kFile`, `kReport`, `kSearch`.
+
+### Unqualified Format Collection References
+
+**Unqualified `$menus.[x]`, `$windows.[x]`, `$files.[x]`, `$searchs.[x]`, `$reports.[x]` resolve to the *design* library**, not the running library. Always qualify with the target library when working across libraries:
+
+```omnis
+;; Wrong — silently targets design library
+Calculate gNewProc as $menus.[lMenuName].$procs.$add()
+
+;; Correct — explicitly targets the intended library
+Calculate gNewProc as $libs.[gCurrentLib].$menus.[lMenuName].$procs.$add()
+```
+
+### `Save format` and the Design Library
+
+`Save format {name}` saves the named format in the **design library**. Call `Set design library {[libName]}` before any `Save format` calls, or — better — always use `$libs.[gCurrentLib]` qualified paths so there is no hidden dependency on the design library setting.
+
+### Procedure Length Limit
+
+**Maximum 120 commands per procedure.** Split longer procedures into numbered sub-procedures called from the parent.
+
+---
+
 ## Best Practices for LLM Assistants
 
 ### When Answering Questions:
